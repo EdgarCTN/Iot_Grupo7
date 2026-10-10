@@ -1,0 +1,181 @@
+# Aire CO₂ — Monitoreo y alerta temprana de la calidad del aire en ambientes cerrados
+
+Universidad Nacional Mayor de San Marcos · Ingeniería de Software · Curso: Internet de las Cosas · **Grupo 07**
+Docente: Ronald Alfonso Melgarejo Solis
+
+**Integrantes:** Espinoza Llacma Karim Andre · Victoria Escudero Raul Antonio · Romani Moscoso Anthony Paolo · Tejeda Navarro Edgar Carlos · Gutierrez Campos Edson Luis · Rojas Huamaní Percy Ares
+
+## Descripción
+
+Parte **nube + dashboard** de un sistema IoT: un ESP32 lee CO₂ (MH-Z19B), temperatura y humedad (DHT22) y, opcionalmente, un MQ-135, y envía JSON por Wi-Fi vía MQTT o HTTP. Este backend valida y filtra las lecturas, calcula la **tendencia** (regresión lineal en ppm/min) y el **tiempo estimado hasta el umbral (ETA)**, clasifica el estado (*Normal*, *En ascenso*, *Alerta temprana*), guarda todo en SQLite y lo muestra en vivo en un dashboard web.
+
+Mientras no haya hardware, funciona con **datos simulados**; para pasar a datos reales solo se cambia una variable de entorno.
+
+```
+ESP32 ──Wi-Fi──▶ MQTT / HTTP ──▶ Backend (Node.js · SQLite) ──WebSocket──▶ Dashboard
+```
+
+## Requisitos
+
+- Node.js **20 o superior** (`node -v`).
+- Navegador moderno. No requiere Internet para el dashboard (Chart.js se sirve localmente).
+- Solo para MQTT real: un broker accesible (p. ej. `broker.hivemq.com` o un Mosquitto local). El proyecto **no incluye broker**.
+
+## Instalación y ejecución
+
+```bash
+npm install
+npm start
+```
+
+Abre <http://localhost:3000>. Sin archivo `.env` arranca con valores por defecto (simulador, puerto 3000). La base de datos `data/app.db` se crea sola y, en el primer arranque, se precargan 24 h de histórico simulado con varias alertas y ventilaciones.
+
+## Configuración (`.env`, opcional)
+
+Copia `.env.example` a `.env` y edita solo lo que necesites.
+
+| Variable | Defecto | Descripción |
+|---|---|---|
+| `PORT` | `3000` | Puerto HTTP/WebSocket |
+| `DATA_SOURCE` | `simulator` | `simulator` \| `mqtt` \| `http` |
+| `DB_PATH` | `data/app.db` | Archivo SQLite |
+| `DEVICE_ID` | `esp32-aula01` | Dispositivo del simulador |
+| `SIM_INTERVAL_SECONDS` | `3` | Segundos reales por lectura simulada (= 5 min simulados) |
+| `SEED` | `true` | Precarga 24 h de histórico en el primer arranque (simulador) |
+| `DEVICE_INTERVAL_SECONDS` | `300` | Intervalo esperado de un ESP32 real; sin datos en 2× ese tiempo = *sin conexión* |
+| `INGEST_TOKEN` | `cambia-este-token` | Token Bearer para `POST /api/ingest` |
+| `MQTT_URL` | `mqtt://broker.hivemq.com:1883` | Broker |
+| `MQTT_TOPIC_BASE` | `iot/grupo07/aire` | Prefijo de tópicos |
+| `MQTT_USERNAME` / `MQTT_PASSWORD` | vacío | Credenciales del broker, si aplica |
+
+## Uso del dashboard
+
+- **Dashboard:** estado en vivo, gráficas con rango 1 h / 6 h / 24 h / 7 d, actuadores virtuales y, en modo simulador, los 4 escenarios (*Vacío*, *Ocupado*, *Ocupado sin ventilación*, *Ventilación*) con pausar/reanudar.
+- **Historial:** tabla paginada con filtros y **Exportar CSV**.
+- **Alertas:** eventos con inicio, fin, duración, CO₂ máximo y ETA inicial.
+- **Indicadores:** variación de CO₂, tasa de incremento, tiempo hasta el umbral, reducción tras ventilar y % de alertas correctas.
+- **Configuración:** umbral y demás parámetros (se guardan en la BD), datos de conexión para el ESP32, arquitectura e integrantes.
+
+> En modo simulador las horas mostradas son **horas simuladas**: cada lectura avanza 5 minutos, por lo que el reloj simulado corre más rápido que el real.
+
+### Reglas de negocio
+
+- **Filtrado:** se descartan lecturas con CO₂ fuera de 400–5000 ppm, temperatura fuera de −10–60 °C o humedad fuera de 0–100 % (quedan registradas: `GET /api/discards`).
+- **Tendencia:** regresión lineal sobre las últimas *N* lecturas (N = 3) con los timestamps reales, en ppm/min.
+- **ETA** = (umbral − CO₂) / tendencia, solo si la tendencia > 0,5 ppm/min.
+- **Estado:** *Normal* (tendencia ≤ 2 y CO₂ < umbral) · *En ascenso* (tendencia > 2) · *Alerta temprana* (ETA ≤ 20 min con tendencia > 2, o CO₂ ≥ umbral). Umbral por defecto: 1000 ppm.
+- **Actuadores virtuales:** LED verde/amarillo/rojo; buzzer solo en alerta; ventilador tras 2 lecturas seguidas en alerta y apagado con CO₂ < 700 ppm.
+- **Alerta correcta (KPI):** se activó con el CO₂ por debajo del umbral y luego lo alcanzó.
+
+## Pasar a datos reales
+
+### Opción A — MQTT
+
+1. En `.env`: `DATA_SOURCE=mqtt`, `MQTT_URL=...` y, **si usas un broker público, un `MQTT_TOPIC_BASE` propio y único** (en `broker.hivemq.com` todos ven los mismos tópicos).
+2. `npm start`. El backend se suscribe a:
+
+| Tópico | QoS | Contenido |
+|---|---|---|
+| `<base>/<device_id>/telemetria` | 0 | JSON de telemetría |
+| `<base>/<device_id>/alerta` | 1 | Alerta local del ESP32 (solo se registra en consola) |
+| `<base>/<device_id>/estado` | 1 | `online` / `offline` (Last Will) |
+
+### Opción B — HTTP
+
+En `.env`: `DATA_SOURCE=http` e `INGEST_TOKEN=<un token propio>`.
+
+```bash
+curl -X POST http://localhost:3000/api/ingest \
+  -H "Authorization: Bearer cambia-este-token" -H "Content-Type: application/json" \
+  -d '{"device_id":"esp32-aula01","co2_ppm":705,"temp_c":22.6,"hum_pct":49,"mq135":195}'
+```
+
+Responde `202` si se aceptó, `422` si la lectura se descartó, `401` con token inválido y `409` si `DATA_SOURCE` no es `http`.
+
+### JSON de telemetría
+
+```json
+{"device_id":"esp32-aula01","ts":"2026-10-10T09:05:00-05:00","co2_ppm":705,"temp_c":22.6,"hum_pct":49,"mq135":195}
+```
+
+`ts` es opcional (si falta o no es válido se usa la hora del servidor); `mq135` es opcional.
+
+## Probar MQTT sin hardware (`mosquitto_pub`)
+
+Con `DATA_SOURCE=mqtt` y el backend corriendo (ajusta host y base a tu `.env`):
+
+```bash
+BASE=iot/grupo07/aire/esp32-aula01
+mosquitto_pub -h broker.hivemq.com -t $BASE/estado -q 1 -m online
+mosquitto_pub -h broker.hivemq.com -t $BASE/telemetria \
+  -m '{"device_id":"esp32-aula01","co2_ppm":705,"temp_c":22.6,"hum_pct":49,"mq135":195}'
+```
+
+Para ver una **alerta temprana** (publica una subida de CO₂ cada 5 s; la tendencia usa la hora real de llegada):
+
+```bash
+for v in 600 680 760 840 920; do
+  mosquitto_pub -h broker.hivemq.com -t $BASE/telemetria \
+    -m "{\"device_id\":\"esp32-aula01\",\"co2_ppm\":$v,\"temp_c\":23,\"hum_pct\":50}"
+  sleep 5
+done
+```
+
+Para ver *sin conexión*: `mosquitto_pub ... -t $BASE/estado -q 1 -m offline`, o deja de publicar durante 2× `DEVICE_INTERVAL_SECONDS`.
+
+## Documentos de apoyo
+
+- `docs/MANUAL_WINDOWS_GITBASH.md`: manual paso a paso para Windows con Git Bash.
+- `docs/GUION_DEMO.md`: guion de demostración de 3 minutos con tiempos, qué mostrar y qué decir.
+- `docs/firmware_esp32_ejemplo.ino`: firmware del ESP32.
+
+## Pruebas
+
+```bash
+npm test
+```
+
+26 pruebas con el runner nativo `node:test`: filtrado, tendencia, estado, alertas, actuadores, KPIs, API REST, ingesta HTTP y modo simulador con histórico.
+
+## API
+
+`GET /api/health` · `/api/devices` · `/api/readings` (`device_id`, `from`, `to`, `last_minutes`, `status`, `limit`, `offset`, `order`) · `/api/readings/latest` · `/api/alerts` · `/api/kpis` · `/api/export.csv` · `/api/settings` (GET/PUT) · `/api/connection` · `/api/discards` · `POST /api/ingest` · `POST /api/simulator/scenario` (`{"scenario":"ocupado","paused":false}`) · `GET /api/simulator/status`.
+WebSocket `/ws` emite `{type, data}` con `type` ∈ `reading`, `alert`, `device_status`, `settings`.
+
+## Firmware del ESP32
+
+`docs/firmware_esp32_ejemplo.ino` (MH-Z19B por UART2 GPIO16/17, DHT22 GPIO4, MQ-135 GPIO34, LED GPIO27, buzzer GPIO26, relé GPIO25). Librerías de Arduino: *PubSubClient*, *DHT sensor library* y *Adafruit Unified Sensor*. Edita Wi-Fi, broker y `TOPIC_BASE` (debe coincidir con el `.env`). El MH-Z19B necesita ~3 min de calentamiento: el firmware no publica antes. `PubSubClient` publica solo con QoS 0, por lo que `/alerta` y `/estado` salen con QoS 0; el Last Will sí usa QoS 1.
+
+## Lista de verificación: qué debo ver en pantalla
+
+**Modo simulador (`npm start`)**
+- [ ] Indicador superior “Tiempo real” en verde y “Fuente: Simulador”.
+- [ ] El dashboard muestra datos y una gráfica de CO₂ ya poblada (24 h de histórico) que sigue avanzando cada ~3 s.
+- [ ] Al pulsar **Ocupado sin ventilación**: el CO₂ sube, el estado pasa a *En ascenso* y luego a **Alerta temprana** (insignia roja, banner con ETA, LED rojo, buzzer “Sonando”); tras 2 lecturas en alerta el **ventilador** pasa a “Encendido”.
+- [ ] Al pulsar **Ventilación**: el CO₂ baja, vuelve a *Normal* (LED verde, buzzer en silencio) y el ventilador se apaga por debajo de 700 ppm.
+- [ ] **Pausar**: el dispositivo pasa a “Sin conexión” a los pocos segundos; **Reanudar** lo devuelve a “En línea”.
+- [ ] **Historial** lista lecturas con filtros y paginación; **Exportar CSV** descarga el archivo.
+- [ ] **Alertas** muestra eventos cerrados y, durante una alerta, uno “En curso”.
+- [ ] **Indicadores** muestra las 6 tarjetas con valores numéricos.
+- [ ] **Configuración**: cambiar el umbral (p. ej. 800) y guardar mueve la línea de umbral de la gráfica; el botón de tema alterna claro/oscuro.
+
+**Modo MQTT/HTTP**
+- [ ] Tras `DATA_SOURCE=mqtt` (o `http`) el indicador dice “Fuente: MQTT” (o “HTTP”) y el panel del simulador desaparece.
+- [ ] Con el broker alcanzable, `GET /api/health` muestra `"connected": true`.
+- [ ] Un mensaje de `mosquitto_pub` (o el ESP32) aparece en segundos como última lectura; los valores fuera de rango no aparecen y se cuentan en `/api/discards`.
+- [ ] Si el ESP32 se apaga, el estado `offline` (Last Will) o 2× el intervalo sin datos lo marca “Sin conexión”.
+
+## Solución de problemas
+
+| Síntoma | Causa y solución |
+|---|---|
+| `Segmentation fault` al hacer `npm start`, o `exitCode: 3221225477` en `npm test` | Es el módulo `better-sqlite3` incompatible con tu versión de Node. Solución: `npm install better-sqlite3@12` (funciona con Node 20, 22 y superiores) y vuelve a `npm start`. Alternativa: pasar a Node 22 (`nvm install 22` y `nvm use 22`), luego `rm -rf node_modules` y `npm install`. |
+| `npm install` falla en `better-sqlite3` (`node-gyp`) | El proyecto no incluye `package-lock.json` a propósito: con un lockfile presente, algunas versiones de npm intentan compilar `better-sqlite3` en lugar de usar su binario precompilado. Si ves ese error, borra `node_modules` y `package-lock.json` y repite `npm install`. Usa Node 20+. Si no hay binario precompilado para tu sistema, instala herramientas de compilación (Windows: *Build Tools for Visual Studio*; Linux: `build-essential` y `python3`). |
+| “Puerto en uso” | Cambia `PORT` en `.env`. |
+| Dashboard vacío en modo MQTT/HTTP | No hay histórico precargado: llegarán datos cuando el dispositivo publique. Revisa `GET /api/health` (`source.connected`) y la consola del backend. |
+| Llegan datos ajenos o mezclados en MQTT | El broker público es compartido: usa un `MQTT_TOPIC_BASE` único. |
+| `401` en `/api/ingest` | El token del `Authorization: Bearer` no coincide con `INGEST_TOKEN`. |
+| `409` en `/api/ingest` o `/api/simulator/scenario` | `DATA_SOURCE` no es `http` / `simulator`. |
+| Lecturas que no aparecen | Revisa `GET /api/discards`: el motivo (esquema o rango) queda registrado. |
+| Horas raras en el dashboard | En simulador son horas simuladas. Con ESP32 real, sincroniza la hora por NTP o no envíes `ts`. |
+| Quiero empezar de cero | Detén el servidor y borra `data/app.db*`. |
