@@ -1,0 +1,49 @@
+import { readFileSync, existsSync } from 'node:fs';
+import { resolve, dirname, isAbsolute } from 'node:path';
+import { fileURLToPath } from 'node:url';
+
+export const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), '..');
+const SOURCES = ['simulator', 'mqtt', 'http'];
+
+function parseEnvFile(path) {
+  const out = {};
+  if (!existsSync(path)) return out;
+  for (const line of readFileSync(path, 'utf8').split(/\r?\n/)) {
+    const m = line.match(/^\s*([A-Za-z_][A-Za-z0-9_]*)\s*=\s*(.*?)\s*$/);
+    if (!m) continue;
+    out[m[1]] = m[2].replace(/\s+#.*$/, '').replace(/^(['"])(.*)\1$/, '$2');
+  }
+  return out;
+}
+
+export function loadConfig(overrides = {}) {
+  const env = { ...parseEnvFile(resolve(ROOT, '.env')), ...process.env };
+  const num = (k, d) => {
+    const v = Number(env[k]);
+    return env[k] !== undefined && env[k] !== '' && Number.isFinite(v) && v > 0 ? v : d;
+  };
+  const dataSource = (env.DATA_SOURCE || 'simulator').toLowerCase();
+  if (!SOURCES.includes(dataSource)) throw new Error(`DATA_SOURCE invalido: "${dataSource}" (usa ${SOURCES.join(' | ')})`);
+
+  const base = {
+    port: num('PORT', 3000),
+    dataSource,
+    dbPath: env.DB_PATH || 'data/app.db',
+    deviceId: env.DEVICE_ID || 'esp32-aula01',
+    simIntervalSeconds: num('SIM_INTERVAL_SECONDS', 3),
+    simStepMinutes: 5,
+    seed: env.SEED !== 'false',
+    deviceIntervalSeconds: num('DEVICE_INTERVAL_SECONDS', 300),
+    ingestToken: env.INGEST_TOKEN || 'cambia-este-token',
+    quiet: false,
+    mqtt: {
+      url: env.MQTT_URL || 'mqtt://broker.hivemq.com:1883',
+      base: (env.MQTT_TOPIC_BASE || 'iot/grupo07/aire').replace(/\/+$/, ''),
+      username: env.MQTT_USERNAME || undefined,
+      password: env.MQTT_PASSWORD || undefined,
+    },
+  };
+  const cfg = { ...base, ...overrides, mqtt: { ...base.mqtt, ...overrides.mqtt } };
+  if (cfg.dbPath !== ':memory:' && !isAbsolute(cfg.dbPath)) cfg.dbPath = resolve(ROOT, cfg.dbPath);
+  return cfg;
+}

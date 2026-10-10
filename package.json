@@ -1,0 +1,22 @@
+{
+  "name": "aire-co2",
+  "version": "1.0.0",
+  "description": "Monitoreo y alerta temprana de CO2 en ambientes cerrados (IoT) - Grupo 07 UNMSM",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "start": "node src/server.js",
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "better-sqlite3": "12.9.0",
+    "chart.js": "^4.5.1",
+    "express": "^5.3.0",
+    "mqtt": "^5.16.0",
+    "ws": "^8.22.0",
+    "zod": "^4.6.5"
+  }
+}
