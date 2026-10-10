@@ -1,13 +1,22 @@
-# Aire CO₂ — Monitoreo y alerta temprana de la calidad del aire en ambientes cerrados
+# Aire CO₂ - Monitoreo y alerta temprana de la calidad del aire en ambientes cerrados
 
-Universidad Nacional Mayor de San Marcos · Ingeniería de Software · Curso: Internet de las Cosas · **Grupo 07**
+· Universidad Nacional Mayor de San Marcos 
+· Ingeniería de Software 
+· Curso: Internet de las Cosas 
+· Grupo: 07
 Docente: Ronald Alfonso Melgarejo Solis
 
-**Integrantes:** Espinoza Llacma Karim Andre · Victoria Escudero Raul Antonio · Romani Moscoso Anthony Paolo · Tejeda Navarro Edgar Carlos · Gutierrez Campos Edson Luis · Rojas Huamaní Percy Ares
+**Integrantes:** 
+· Espinoza Llacma Karim Andre 
+· Victoria Escudero Raul Antonio 
+· Romani Moscoso Anthony Paolo 
+· Tejeda Navarro Edgar Carlos 
+· Gutierrez Campos Edson Luis 
+· Rojas Huamaní Percy Ares
 
 ## Descripción
 
-Parte **nube + dashboard** de un sistema IoT: un ESP32 lee CO₂ (MH-Z19B), temperatura y humedad (DHT22) y, opcionalmente, un MQ-135, y envía JSON por Wi-Fi vía MQTT o HTTP. Este backend valida y filtra las lecturas, calcula la **tendencia** (regresión lineal en ppm/min) y el **tiempo estimado hasta el umbral (ETA)**, clasifica el estado (*Normal*, *En ascenso*, *Alerta temprana*), guarda todo en SQLite y lo muestra en vivo en un dashboard web.
+Parte **nube + dashboard** de un sistema IoT: un ESP32 lee CO₂ (MH-Z19B), temperatura y humedad (DHT22) y, opcionalmente, un MQ-135, y envía JSON por Wi-Fi vía MQTT o HTTP. Este backend valida y filtra las lecturas, calcula la **tendencia** (regresión lineal en ppm/min) y el tiempo estimado hasta el umbral (ETA), clasifica el estado (*Normal*, *En ascenso*, *Alerta temprana*), guarda todo en SQLite y lo muestra en vivo en un dashboard web.
 
 Mientras no haya hardware, funciona con **datos simulados**; para pasar a datos reales solo se cambia una variable de entorno.
 
@@ -17,7 +26,7 @@ ESP32 ──Wi-Fi──▶ MQTT / HTTP ──▶ Backend (Node.js · SQLite) ─
 
 ## Requisitos
 
-- Node.js **20 o superior** (`node -v`).
+- Node.js 20 o superior (`node -v`).
 - Navegador moderno. No requiere Internet para el dashboard (Chart.js se sirve localmente).
 - Solo para MQTT real: un broker accesible (p. ej. `broker.hivemq.com` o un Mosquitto local). El proyecto **no incluye broker**.
 
