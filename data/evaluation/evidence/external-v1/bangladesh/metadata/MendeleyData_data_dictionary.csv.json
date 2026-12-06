@@ -1,0 +1,12 @@
+{
+  "name": "MendeleyData_data_dictionary.csv",
+  "url": "https://data.mendeley.com/public-files/datasets/dhgv95vfgf/files/6ba4c89f-2fc9-4938-90dc-a33c4c6ed6d2/file_downloaded",
+  "size": 618,
+  "checksum": "sha256:c897b4d4a5f36fb8638273380fb35d8ac89a37eec9d64a56fae00079b5187c68",
+  "doi": "10.17632/dhgv95vfgf.1",
+  "version": "1",
+  "license": "CC-BY-4.0",
+  "reference": "T. H. Zihan, N. Islam, H. Mahir, N.-E. Sadman, F. Zahid and M. Hasan, Classroom Indoor Air Quality Time Series — Bangladesh, 2024–2025, Mendeley Data, 2025.",
+  "sha256": "c897b4d4a5f36fb8638273380fb35d8ac89a37eec9d64a56fae00079b5187c68",
+  "downloaded_at_utc": "2026-12-06T17:18:59.989293+00:00"
+}

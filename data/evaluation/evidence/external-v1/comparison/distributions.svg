@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="780" height="360" viewBox="0 0 780 360" role="img">
+<title>CO₂ real y simulado — descripción por fuente</title>
+<rect width="780" height="360" fill="white"/>
+<g font-family="sans-serif" fill="#182638" font-size="12">
+<text x="72" y="23" font-size="17">CO₂ real y simulado — descripción por fuente</text>
+<line x1="72" y1="290.0" x2="742" y2="290.0" stroke="#d6dee6"/>
+<text x="65" y="294.0" text-anchor="end">0</text>
+<text x="72.0" y="309" text-anchor="middle">0</text>
+<line x1="72" y1="241.0" x2="742" y2="241.0" stroke="#d6dee6"/>
+<text x="65" y="245.0" text-anchor="end">20</text>
+<text x="206.0" y="309" text-anchor="middle">1000</text>
+<line x1="72" y1="192.0" x2="742" y2="192.0" stroke="#d6dee6"/>
+<text x="65" y="196.0" text-anchor="end">40</text>
+<text x="340.0" y="309" text-anchor="middle">2000</text>
+<line x1="72" y1="143.0" x2="742" y2="143.0" stroke="#d6dee6"/>
+<text x="65" y="147.0" text-anchor="end">60</text>
+<text x="474.0" y="309" text-anchor="middle">3000</text>
+<line x1="72" y1="94.0" x2="742" y2="94.0" stroke="#d6dee6"/>
+<text x="65" y="98.0" text-anchor="end">80</text>
+<text x="608.0" y="309" text-anchor="middle">4000</text>
+<line x1="72" y1="45.0" x2="742" y2="45.0" stroke="#d6dee6"/>
+<text x="65" y="49.0" text-anchor="end">100</text>
+<text x="742.0" y="309" text-anchor="middle">5000</text>
+<polyline points="72.00,290.00 125.60,274.95 152.40,277.67 172.50,283.10 185.90,283.78 199.30,283.45 206.00,282.13 212.70,213.64 273.00,199.00 407.00,267.29" fill="none" stroke="#075985" stroke-width="2"/>
+<text x="74" y="347" fill="#075985">simulated:principal</text>
+<polyline points="72.00,290.00 125.60,179.48 152.40,189.95 172.50,263.30 185.90,282.29 199.30,289.98 206.00,290.00 212.70,290.00 273.00,290.00 407.00,290.00" fill="none" stroke="#a33a08" stroke-width="2"/>
+<text x="240" y="347" fill="#a33a08">simulated:carga-baja</text>
+<polyline points="72.00,286.42 125.60,127.27 152.40,274.57 172.50,282.66 185.90,284.10 199.30,287.51 206.00,287.55 212.70,271.40 273.00,268.32 407.00,285.20" fill="none" stroke="#167451" stroke-width="2"/>
+<text x="406" y="347" fill="#167451">real:bangladesh</text>
+<polyline points="72.00,271.83 125.60,79.82 152.40,279.71 172.50,287.60 185.90,288.48 199.30,289.52 206.00,289.66 212.70,288.63 273.00,289.75 407.00,290.00" fill="none" stroke="#713b82" stroke-width="2"/>
+<text x="572" y="347" fill="#713b82">real:castellon</text>
+<text x="405" y="328" text-anchor="middle">Límite inferior (ppm)</text>
+<text x="12" y="172" transform="rotate(-90 12 172)" text-anchor="middle">% por intervalo</text>
+</g></svg>

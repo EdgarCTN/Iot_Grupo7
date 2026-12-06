@@ -1,0 +1,8 @@
+building_id,classroom_id,device_id,lag_min,pairs,pearson
+iub,lecture-room,2,5,51852,0.9946043063
+iub,lecture-room,2,10,51629,0.9831303151
+iub,lecture-room,2,15,51459,0.9683326469
+iub,lecture-room,2,20,51327,0.9516278887
+iub,lecture-room,2,30,51095,0.9155094745
+iub,lecture-room,2,60,50516,0.8156073984
+iub,lecture-room,2,120,49596,0.6709928538

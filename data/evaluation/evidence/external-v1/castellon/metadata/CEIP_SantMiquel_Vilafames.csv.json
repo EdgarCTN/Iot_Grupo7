@@ -1,0 +1,13 @@
+{
+  "name": "CEIP_SantMiquel_Vilafames.csv",
+  "building": "vilafames",
+  "url": "https://zenodo.org/records/5062837/files/CEIP_SantMiquel_Vilafames.csv?download=1",
+  "size": 4737570,
+  "checksum": "md5:57c0602051696393521f1b335a8d05dd",
+  "doi": "10.5281/zenodo.5062837",
+  "version": "0.0.1 (cita del artículo; registro 5062837)",
+  "license": "CC-BY-4.0",
+  "reference": "S. Trilles, CO2 concentration, temperature and humidity in primary classrooms during the Covid-19 Safety Measures in Spain, Zenodo, 2021. Artículo: 10.1016/j.dib.2021.107489.",
+  "sha256": "6670fcf85d3de8c098b033a3aedcb1af248415c4b2aafca4e1736bcbbcb5fc58",
+  "downloaded_at_utc": "2026-12-06T17:19:16.891302+00:00"
+}

@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="780" height="360" viewBox="0 0 780 360" role="img">
+<title>Distribución observada de CO₂</title>
+<rect width="780" height="360" fill="white"/>
+<g font-family="sans-serif" fill="#182638" font-size="12">
+<text x="72" y="23" font-size="17">Distribución observada de CO₂</text>
+<line x1="72" y1="290.0" x2="742" y2="290.0" stroke="#d6dee6"/>
+<text x="65" y="294.0" text-anchor="end">0</text>
+<text x="72.0" y="309" text-anchor="middle">0</text>
+<line x1="72" y1="241.0" x2="742" y2="241.0" stroke="#d6dee6"/>
+<text x="65" y="245.0" text-anchor="end">17.16</text>
+<text x="206.0" y="309" text-anchor="middle">1000</text>
+<line x1="72" y1="192.0" x2="742" y2="192.0" stroke="#d6dee6"/>
+<text x="65" y="196.0" text-anchor="end">34.32</text>
+<text x="340.0" y="309" text-anchor="middle">2000</text>
+<line x1="72" y1="143.0" x2="742" y2="143.0" stroke="#d6dee6"/>
+<text x="65" y="147.0" text-anchor="end">51.47</text>
+<text x="474.0" y="309" text-anchor="middle">3000</text>
+<line x1="72" y1="94.0" x2="742" y2="94.0" stroke="#d6dee6"/>
+<text x="65" y="98.0" text-anchor="end">68.63</text>
+<text x="608.0" y="309" text-anchor="middle">4000</text>
+<line x1="72" y1="45.0" x2="742" y2="45.0" stroke="#d6dee6"/>
+<text x="65" y="49.0" text-anchor="end">85.79</text>
+<text x="742.0" y="309" text-anchor="middle">5000</text>
+<polyline points="72.00,268.82 125.60,45.00 152.40,278.00 172.50,287.21 185.90,288.22 199.30,289.44 206.00,289.61 212.70,288.41 273.00,289.71 407.00,290.00" fill="none" stroke="#075985" stroke-width="2"/>
+<text x="74" y="347" fill="#075985">Intervalos</text>
+<text x="405" y="328" text-anchor="middle">Límite inferior del intervalo (ppm)</text>
+<text x="12" y="172" transform="rotate(-90 12 172)" text-anchor="middle">% de lecturas</text>
+</g></svg>

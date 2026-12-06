@@ -1,0 +1,13 @@
+{
+  "name": "CEIP_LAlbea_ValldAbav2.csv",
+  "building": "vall-d-alba",
+  "url": "https://zenodo.org/records/5062837/files/CEIP_LAlbea_ValldAbav2.csv?download=1",
+  "size": 3824935,
+  "checksum": "md5:ab271a9b62c704b42478ad8c925f250b",
+  "doi": "10.5281/zenodo.5062837",
+  "version": "0.0.1 (cita del artículo; registro 5062837)",
+  "license": "CC-BY-4.0",
+  "reference": "S. Trilles, CO2 concentration, temperature and humidity in primary classrooms during the Covid-19 Safety Measures in Spain, Zenodo, 2021. Artículo: 10.1016/j.dib.2021.107489.",
+  "sha256": "147f898b1e80ab2c07b6dc806e7470ca4fbd0fd7691359937ce6a15d74ce8186",
+  "downloaded_at_utc": "2026-12-06T17:19:07.692281+00:00"
+}

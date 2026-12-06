@@ -1,0 +1,13 @@
+{
+  "inputs": {
+    "phase3_archive": "999796697c980a79d631ac67734a50125792974cd709372f9caca1545ff7b133",
+    "bangladesh": "735a517fb016c4d44bb80543869c1772b451067cdae896a1e28ba1ebcef02e12",
+    "castellon": "732162e7251ba9169b42df0c33930ff7f8c74bde71bfcdd65dbcf22eb0dae1dc"
+  },
+  "script": "b1e048fbf62c3a3f42b1e42dc8c0088782dc46ec78b38d2a81d7736c7fafaac7",
+  "outputs": {
+    "distributions.svg": "3dc4bb86f02f13a4f86a37761448c3e597555e72b85daa9bea013535669dab89",
+    "histograms.csv": "5fe04a0f6f3853b15c37201be2b6a11708d8387f0ddd4d8b838231cf6c9d30a9",
+    "summary.csv": "f2575b47b2a423a6d0bc5336b6e49e28225ad7516a31f5794158cb09889366f1"
+  }
+}
