@@ -18,7 +18,9 @@ Docente: Ronald Alfonso Melgarejo Solis
 
 AulaCO₂ es el framework de dos capas: aviso local por umbral y alerta remota basada en tendencia. **Aire CO₂** implementa la capa remota: valida y filtra telemetría, estima la tendencia y el tiempo al umbral, clasifica estados y muestra lecturas y alertas en un dashboard con persistencia en SQLite.
 
-La demostración usa **datos simulados**. Se incluye un firmware ESP32 de referencia; el nodo físico no se ha ensamblado ni validado. El backend admite fuentes MQTT y HTTP para una futura integración.
+La demostración usa **simulación sintética** o **reproducción de mediciones de terceros**. Se incluye un firmware ESP32 de referencia; el nodo físico no se ha ensamblado ni validado. El backend admite fuentes MQTT y HTTP para una futura integración.
+
+Ridge Regression se ejecuta en JavaScript **en paralelo** con la tendencia. Sus pronósticos y propuestas aparecen en el dashboard, pero la alerta convencional y el aviso reactivo conservan el control. [Cierre y guía de demostración de Fase 6](docs/audit/FASE_6_CIERRE.md) · [Ficha del modelo](docs/audit/FASE_5_MODEL_CARD.md).
 
 ```
 ESP32 ──Wi-Fi──▶ MQTT / HTTP ──▶ Backend (Node.js · SQLite) ──WebSocket──▶ Dashboard
@@ -53,10 +55,11 @@ Copia `.env.example` a `.env` y edita solo lo que necesites.
 | Variable | Defecto | Descripción |
 |---|---|---|
 | `PORT` | `3000` | Puerto HTTP/WebSocket |
-| `DATA_SOURCE` | `simulator` | `simulator` \| `mqtt` \| `http` |
+| `DATA_SOURCE` | `simulator` | `simulator` \| `mqtt` \| `http` \| `replay` |
+| `REPLAY_FILE` | sin valor | Extracto CSV local, obligatorio para `replay`; usa SQLite en memoria |
 | `DB_PATH` | `data/app.db` | Archivo SQLite |
 | `DEVICE_ID` | `esp32-aula01` | Dispositivo del simulador |
-| `SIM_INTERVAL_SECONDS` | `3` | Segundos reales por lectura simulada (= 5 min simulados) |
+| `SIM_INTERVAL_SECONDS` | `3` | Segundos reales por paso de cinco minutos de simulación/reproducción |
 | `SEED` | `true` | Precarga 24 h de histórico en el primer arranque (simulador) |
 | `DEVICE_INTERVAL_SECONDS` | `300` | Intervalo esperado de un ESP32 real; sin datos en 2× ese tiempo = *sin conexión* |
 | `INGEST_TOKEN` | sin valor | Credencial obligatoria en modo HTTP, fuera del navegador |
@@ -66,7 +69,7 @@ Copia `.env.example` a `.env` y edita solo lo que necesites.
 
 ## Uso del dashboard
 
-- **Dashboard:** estado en vivo, gráficas con rango 1 h / 6 h / 24 h / 7 d, actuadores virtuales y, en modo simulador, los 4 escenarios (*Vacío*, *Ocupado*, *Ocupado sin ventilación*, *Ventilación*) con pausar/reanudar.
+- **Dashboard:** estado en vivo e histórico de CO₂, tendencias futuras y Ridge experimental a 5/10/15/20 min, ETA por método, vigencia y diagnóstico de ventana. Conserva actuadores virtuales, rangos 1 h / 6 h / 24 h / 7 d y controles de los escenarios clásicos y ambientales.
 - **Historial:** tabla paginada con filtros y **Exportar CSV**.
 - **Alertas:** eventos con inicio, fin, duración, CO₂ máximo y ETA inicial.
 - **Indicadores:** variación de CO₂, tasa de incremento, tiempo hasta el umbral, reducción tras ventilar y % de alertas correctas.
