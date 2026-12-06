@@ -16,3 +16,6 @@
 
 # Phase 4 manifests hash the Python preparation sources and configurations.
 /ml/** text eol=lf
+
+# Keep the Phase 6 parity fixture's published checksum stable.
+/test/fixtures/phase6-parity.json text eol=lf

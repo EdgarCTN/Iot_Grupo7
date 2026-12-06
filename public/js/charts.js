@@ -48,6 +48,7 @@ const trim = (arr, minX) => { while (arr.length && arr[0].x < minX) arr.shift();
 
 export function makeCo2Chart(canvas) {
   const opts = baseOptions();
+  opts.normalized = false;
   opts.scales.y = yScale('ppm', { suggestedMin: 400 });
   const co2 = [];
   const chart = new Chart(canvas, {
@@ -55,26 +56,43 @@ export function makeCo2Chart(canvas) {
     data: {
       datasets: [
         {
-          label: 'CO₂ (ppm)', data: co2, borderWidth: 2, pointRadius: 0, tension: 0.25, borderColor: css('--accent'),
+          label: 'CO₂ observado', data: co2, borderWidth: 2, pointRadius: 0, tension: 0, borderColor: css('--accent'),
           segment: {
             borderColor: (c) => statusColor(co2[c.p1DataIndex]?.s),
             borderDash: (c) => co2[c.p1DataIndex]?.gap ? [4, 5] : undefined,
           },
         },
-        { label: 'Umbral', data: [], borderWidth: 1.5, borderDash: [6, 4], pointRadius: 0, borderColor: css('--bad') },
+        { label: 'Referencia 1.000 ppm', data: [], borderWidth: 1.5, borderDash: [2, 4], pointRadius: 0, borderColor: css('--bad') },
+        { label: 'Proyección lineal', data: [], borderWidth: 2, borderDash: [3, 4], pointRadius: 3, borderColor: css('--c-hum') },
+        { label: 'Ridge experimental', data: [], borderWidth: 2, borderDash: [8, 4], pointStyle: 'triangle', pointRadius: 4, borderColor: css('--c-temp') },
+        { label: 'Umbral operativo', data: [], borderWidth: 1.5, borderDash: [10, 4, 2, 4], pointRadius: 0, borderColor: css('--muted') },
       ],
     },
     options: opts,
   });
-  const setThreshold = (thr) => {
-    chart.data.datasets[1].data = co2.length ? [{ x: co2[0].x, y: thr }, { x: co2.at(-1).x, y: thr }] : [];
-    chart.options.scales.y.suggestedMax = thr * 1.15;
+  let threshold = 1000;
+  const setThreshold = (thr = threshold) => {
+    threshold = thr;
+    const datasets = chart.data.datasets;
+    const end = Math.max(co2.at(-1)?.x ?? -Infinity, datasets[2].data.at(-1)?.x ?? -Infinity,
+      datasets[3].data.at(-1)?.x ?? -Infinity);
+    const horizontal = (y) => (co2.length && end > co2[0].x) ? [{ x: co2[0].x, y }, { x: end, y }] : [];
+    datasets[1].data = horizontal(1000);
+    datasets[4].data = thr === 1000 ? [] : horizontal(thr);
+    datasets[4].hidden = thr === 1000;
+    chart.options.scales.y.suggestedMax = Math.max(1000, thr) * 1.15;
   };
   return {
     setData(points, thr) { co2.length = 0; co2.push(...points); setThreshold(thr); chart.update('none'); },
     push(p, thr, minX) { co2.push(p); trim(co2, minX); setThreshold(thr); chart.update('none'); },
     setThreshold(thr) { setThreshold(thr); chart.update('none'); },
-    applyTheme: () => retheme(chart, [[0, '--accent'], [1, '--bad']]),
+    setProjections(linear, ridge) {
+      chart.data.datasets[2].data = linear;
+      chart.data.datasets[3].data = ridge;
+      setThreshold();
+      chart.update('none');
+    },
+    applyTheme: () => retheme(chart, [[0, '--accent'], [1, '--bad'], [2, '--c-hum'], [3, '--c-temp'], [4, '--muted']]),
     destroy: () => chart.destroy(),
   };
 }

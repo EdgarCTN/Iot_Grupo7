@@ -22,7 +22,7 @@ export const fmtDur = (min) => {
   return m < 60 ? `${m} min` : `${Math.floor(m / 60)} h ${String(m % 60).padStart(2, '0')} min`;
 };
 export const STATUS_CLASS = { Normal: 'ok', 'En ascenso': 'warn', 'Alerta temprana': 'bad' };
-export const SOURCE_LABEL = { simulator: 'Simulador', mqtt: 'MQTT', http: 'HTTP' };
+export const SOURCE_LABEL = { simulator: 'Simulador', replay: 'Reproducción de terceros', mqtt: 'MQTT', http: 'HTTP' };
 export const badge = (s) => `<span class="badge ${STATUS_CLASS[s] ?? 'idle'}">${esc(s)}</span>`;
 
 export function toast(msg, kind = 'ok') {

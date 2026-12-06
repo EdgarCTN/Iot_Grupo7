@@ -2,6 +2,7 @@ import { store, esc, fmtDate, num, STATUS_CLASS, SOURCE_LABEL, toast } from '../
 import { api } from '../api.js';
 import { makeCo2Chart, makeEnvChart } from '../charts.js';
 import { mergeLive } from '../live-data.js';
+import { HORIZONS, comparisonText, predictionView } from '../predictions.js';
 
 const RANGES = [['1 h', 60], ['6 h', 360], ['24 h', 1440], ['7 d', 10080]];
 const SCEN = [
@@ -38,10 +39,10 @@ export function mount(root) {
   </section>
   <section class="cards">
     ${card('co2', 'CO₂', 'ppm')}${card('temp', 'Temperatura', '°C')}${card('hum', 'Humedad relativa', '%')}
-    ${card('mq', 'MQ-135 (analógico)', '')}${card('trend', 'Tendencia', 'ppm/min')}${card('eta', 'ETA al umbral', '')}
+    ${card('mq', 'MQ-135 (analógico)', '')}${card('trend', 'Tendencia operativa', 'ppm/min')}${card('eta', 'ETA operativa', '')}
   </section>
   <div class="grid2">
-    <section class="panel"><h3>CO₂ en el tiempo</h3><div class="chart-box"><canvas id="co2" aria-label="Serie de CO₂ y umbral"></canvas></div><p class="hint">El trazo discontinuo de la serie indica un hueco o reinicio.</p><div id="chartMsg" class="state-box hidden"></div></section>
+    <section class="panel"><h3>CO₂ observado y proyecciones</h3><div class="chart-box"><canvas id="co2" role="img" aria-label="Histórico de CO₂, proyecciones y umbrales" aria-describedby="chart-note prediction-status"></canvas></div><p class="hint" id="chart-note">El histórico muestra lecturas; la proyección lineal y Ridge se extienden desde la última lectura con trazos distintos. Un hueco en el histórico se marca con un trazo discontinuo.</p><div id="chartMsg" class="state-box hidden" role="status"></div></section>
     <section class="panel">
       <h3>Actuadores virtuales</h3>
       <div class="act"><span>LED</span><span class="leds"><i class="led g" id="led-verde" title="Verde"></i><i class="led y" id="led-amarillo" title="Amarillo"></i><i class="led r" id="led-rojo" title="Rojo"></i></span></div>
@@ -50,6 +51,27 @@ export function mount(root) {
       <p class="hint" id="fan-rule"></p>
     </section>
   </div>
+  <section class="panel" aria-labelledby="prediction-title">
+    <div class="eyebrow">AulaCO₂ · Aire CO₂</div>
+    <h3 id="prediction-title">Pronóstico de CO₂</h3>
+    <p id="prediction-status" role="status"></p>
+    <p class="hint" id="prediction-comparison" aria-live="polite"></p>
+    <table class="forecast-table">
+      <caption>Concentración futura (ppm). Ridge es experimental y no controla actuadores.</caption>
+      <thead><tr><th scope="col">Horizonte</th><th scope="col">Tendencia lineal</th><th scope="col">Ridge</th></tr></thead>
+      <tbody>${HORIZONS.map((h) => `<tr><th scope="row">${h} min</th><td id="linear-${h}">—</td><td id="ridge-${h}">—</td></tr>`).join('')}
+        <tr><th scope="row">ETA estimada</th><td id="linear-eta">—</td><td id="ridge-eta">—</td></tr></tbody>
+    </table>
+    <details class="model-evidence">
+      <summary>Evidencia científica de la Fase 5</summary>
+      <p>Ridge Regression · 15 min de historial · 5, 10, 15 y 20 min de pronóstico. Evaluación retrospectiva de terceros a 20 min:</p>
+      <ul>
+        <li>Bangladesh, prueba: MAE 60,91 ppm; 30/40 episodios detectados frente a 27/40 de la tendencia original.</li>
+        <li>Castellón, evaluación externa: MAE 27,65 ppm (persistencia: 19,73); 26/41 episodios con ambos métodos de alerta. Anticipación mediana: 9,61 min de Ridge frente a 14,57 de la tendencia original.</li>
+      </ul>
+      <p class="hint">Resultados históricos, no KPIs actuales ni evidencia física propia. La transferencia entre aulas fue parcial; no valida el desempeño en Perú.</p>
+    </details>
+  </section>
   <div class="grid2">
     <section class="panel"><h3>Temperatura y humedad</h3><div class="chart-box"><canvas id="env"></canvas></div></section>
     <section class="panel" id="side"></section>
@@ -62,6 +84,40 @@ export function mount(root) {
   const point = (r) => ({ x: Date.parse(r.ts), y: r.co2_ppm, s: r.status, gap: r.temporal_quality === 'gap' });
   const envPoint = (r) => ({ x: Date.parse(r.ts), t: r.temp_c, h: r.hum_pct });
   const device = () => S.devices.find((d) => d.device_id === S.deviceId);
+  let projectionKey;
+  let expiryTimer;
+
+  function renderPrediction() {
+    clearTimeout(expiryTimer);
+    const r = latest;
+    const forecast = r?.forecast;
+    const ridge = forecast?.ridge;
+    const now = Date.now();
+    const connected = !!S.ws && !!device()?.online;
+    const linear = predictionView(r, forecast, now, connected);
+    const experimental = predictionView(r, ridge, now, connected);
+    const update = (sel, text) => { if ($(sel).textContent !== text) $(sel).textContent = text; };
+    const version = ridge?.version ?? S.health?.ridge?.version ?? 'sin versión';
+    const points = ridge ? ` · ${ridge.window_points}/4 lecturas · calidad ${r.temporal_quality}` : '';
+    update('#prediction-status', !r ? 'Sin lecturas para pronosticar.' :
+      `Tendencia operativa: ${linear.state} · Ridge ${version}: ${experimental.state}${points}.`);
+    update('#prediction-comparison', comparisonText(forecast?.comparison, !!forecast?.comparison && experimental.points.length > 0));
+    for (const [i, h] of HORIZONS.entries()) {
+      update(`#linear-${h}`, Number.isFinite(linear.values[i]) ? num(linear.values[i], 1) : '—');
+      update(`#ridge-${h}`, Number.isFinite(experimental.values[i]) ? num(experimental.values[i], 1) : '—');
+    }
+    const eta = (v) => v === null ? '—' : v === 0 ? 'Umbral alcanzado' : `${num(v, 1)} min`;
+    update('#linear-eta', eta(linear.eta));
+    update('#ridge-eta', eta(experimental.eta));
+    const key = JSON.stringify([linear.points, experimental.points]);
+    if (projectionKey !== key) {
+      co2Chart.setProjections(linear.points, experimental.points);
+      projectionKey = key;
+    }
+    const nextExpiry = Math.min(linear.points.length ? forecast.display_valid_until : Infinity,
+      experimental.points.length ? ridge.display_valid_until : Infinity);
+    if (Number.isFinite(nextExpiry)) expiryTimer = setTimeout(renderPrediction, nextExpiry - now);
+  }
 
   function renderDevice() {
     const sel = $('#dev');
@@ -109,16 +165,12 @@ export function mount(root) {
       set('mq', r.mq135 ?? '—', 'Valor crudo ADC');
       set('trend', `${t > 0 ? '+' : ''}${num(t, 2)}`, t > 0.5 ? '↑ subiendo' : t < -0.5 ? '↓ bajando' : '→ estable');
       set('eta', r.eta_min === null ? '—' : r.eta_min === 0 ? 'Superado' : `${Math.round(r.eta_min)} min`, r.eta_min === null ? 'Sin tendencia al alza' : `hasta ${thr()} ppm`);
-      const provenance = r.simulation
+      const provenance = r.replay ? `Reproducción de terceros: ${r.replay.dataset_id} · ${r.replay.series_id} · observada ${fmtDate(r.replay.observed_at, true)}` : r.simulation
         ? `Simulación ambiental: ${r.simulation.scenario.replaceAll('_', ' ')} · ${r.simulation.mode === 'closed' ? 'lazo cerrado' : 'lazo abierto'}`
         : isSim ? 'Simulación' : `Telemetría vía ${SOURCE_LABEL[r.source] ?? r.source} · origen físico no verificado`;
-      const intervalMs = S.conn.reading_interval_s * 1000;
-      const forecast = r.forecast?.available && S.ws && device()?.online
-        && Date.now() - Date.parse(r.received_at) < intervalMs
-        ? 'Tendencia convencional disponible' : 'Pronóstico no disponible o desactualizado';
       const environment = r.simulation
         ? ` Latente ${num(r.simulation.latent_ppm, 1)} ppm; renovación ${num(r.simulation.controls.ach, 2)} h⁻¹; aporte virtual ${r.simulation.fan_applied ? 'aplicado' : 'inactivo'}.` : '';
-      $('#meta').textContent = `Última lectura: ${fmtDate(r.ts, true)} · ${provenance}. ${forecast}.${environment}`;
+      $('#meta').textContent = `Última lectura: ${fmtDate(r.ts, true)} · ${provenance}.${environment}`;
     }
     const a = r?.actuators;
     ['verde', 'amarillo', 'rojo'].forEach((c) => $(`#led-${c}`).classList.toggle('on', a?.led === c));
@@ -129,12 +181,17 @@ export function mount(root) {
     fan.classList.toggle('on', !!a?.fan);
     fan.lastElementChild.textContent = a?.fan ? 'Encendido' : 'Apagado';
     renderBanner();
+    renderPrediction();
   }
 
   function renderSide() {
     const side = $('#side');
     if (!isSim) {
       const c = S.health?.source;
+      if (S.health?.data_source === 'replay') {
+        side.innerHTML = `<h3>Reproducción cronológica</h3><p>Extracto de ${esc(c?.dataset_id ?? 'datos de terceros')} (CC BY 4.0) reproducido en una base temporal. Los actuadores son virtuales.</p>`;
+        return;
+      }
       side.innerHTML = `<h3>Fuente de datos</h3><p>Modo <strong>${esc(SOURCE_LABEL[S.health?.data_source])}</strong>. ${S.health?.data_source === 'mqtt' ? `Broker: <code>${esc(c?.url ?? '')}</code> (${c?.connected ? 'conectado' : 'sin conexión'}).` : 'Los datos llegan por <code>POST /api/ingest</code>.'}</p><p class="hint">Los datos de conexión para el ESP32 están en Configuración.</p>`;
       return;
     }
@@ -213,7 +270,16 @@ export function mount(root) {
     }
   }
 
-  $('#dev').onchange = (e) => { store.state.deviceId = e.target.value; latest = S.latest[S.deviceId] ?? null; renderDevice(); loadSeries(); };
+  $('#dev').onchange = (e) => {
+    store.state.deviceId = e.target.value;
+    latest = S.latest[S.deviceId] ?? null;
+    series = [];
+    co2Chart.setData([], thr());
+    envChart.setData([]);
+    renderDevice();
+    renderLatest();
+    loadSeries();
+  };
   $('#ranges').onclick = (e) => {
     const m = Number(e.target.dataset.m);
     if (!m) return;
@@ -241,7 +307,7 @@ export function mount(root) {
       $('#chartMsg').className = 'hidden';
       renderLatest();
     }),
-    store.on('device_status', () => { renderDevice(); renderBanner(); }),
+    store.on('device_status', () => { renderDevice(); renderLatest(); }),
     store.on('state', renderLatest),
     store.on('resync', () => { renderDevice(); loadSeries(); }),
     store.on('settings', () => { co2Chart.setThreshold(thr()); renderLatest(); }),
@@ -264,13 +330,14 @@ export function mount(root) {
       else renderSimEvent();
     } catch { /* the connection pill exposes connectivity */ }
   }, 5000);
-  const refreshFreshness = setInterval(renderLatest, 2000);
+  document.addEventListener('visibilitychange', renderLatest);
 
   return () => {
     active = false;
     seq++;
     clearInterval(refreshSim);
-    clearInterval(refreshFreshness);
+    clearTimeout(expiryTimer);
+    document.removeEventListener('visibilitychange', renderLatest);
     offs.forEach((f) => f());
     co2Chart.destroy();
     envChart.destroy();
