@@ -1,0 +1,208 @@
+{
+  "campaign": "new_evidence_not_historical_replication",
+  "code": {
+    "git_head": "bca2c095cdd48fc924737497ee1d9b345c28259c",
+    "working_tree": [
+      "?? Articulo_G7_IoT_CO2.docx",
+      "?? docs/audit/FASE_1_1_CIERRE.md",
+      "?? docs/audit/FASE_2_PROTOCOLO_PROPUESTO.md",
+      "?? evaluation/README.md",
+      "?? evaluation/checks/evaluation-checks.mjs",
+      "?? evaluation/configs/PROTOCOLO_V1.md",
+      "?? evaluation/configs/aulaco2-v1.json",
+      "?? evaluation/reference/oracle.py",
+      "?? evaluation/src/detectors.js",
+      "?? evaluation/src/files.js",
+      "?? evaluation/src/metrics.js",
+      "?? evaluation/src/oracle.js",
+      "?? evaluation/src/reports.js",
+      "?? evaluation/src/run.js",
+      "?? evaluation/src/series.js",
+      "?? evaluation/src/verify.js",
+      "?? evaluation/test/check_artifacts.py"
+    ],
+    "status_excludes": [
+      "data/evaluation/simulation/"
+    ],
+    "files": {
+      "docs/audit/FASE_1_1_CIERRE.md": "f28fac4619c6a364bd20e9b0313dc786d13797d8a9905772d3c396ade8869746",
+      "docs/audit/FASE_2_PROTOCOLO_PROPUESTO.md": "3474bc4eec8742ad93ce43a47c96d0b2955fe5a9981f8a0baf57f25c4351b936",
+      "evaluation/README.md": "58753854002adbd0eddfe6e4ff05840c37b8427f67ca38bb08de8899ed4d4c49",
+      "evaluation/checks/evaluation-checks.mjs": "e3f74baf0f5d760650542f35eedd5fee027bb3ab56715fdc92d96260da813716",
+      "evaluation/configs/PROTOCOLO_V1.md": "89a93dbdcdbaee08e914c390535974ecdb200cd76279eb2346c7ff1db411fc5b",
+      "evaluation/configs/aulaco2-v1.json": "0c82cbf366417ffc4b4c3e6bec01a9157a58e4c3ab72b597ee548e5bdf0c789d",
+      "evaluation/reference/oracle.py": "a8b35b09b10b3e1173087a2e89c9a2fe24465812d2b83332e6f8ed59e0c50412",
+      "evaluation/src/detectors.js": "6ec8b0175b25f30a0d75b261e883a78c34af0f16590817af616a5525ab4b002d",
+      "evaluation/src/files.js": "62188d5549cc0dd7030b977fea4044424f75c7c18928227a30e505b7a69d3f0d",
+      "evaluation/src/metrics.js": "61a505e768bda7042e579228ae298b6db278c192940e02f806687d72a765bfce",
+      "evaluation/src/oracle.js": "8434363688cc582e5f4c81d9f8fc7cf104d9259372688c739d938b83f90098e5",
+      "evaluation/src/reports.js": "ed399e22ccc2c73314ad9e2166a4ef5c32974320d4eba517dc80ff7bbe44e4e1",
+      "evaluation/src/run.js": "05482922f754b62e3c36c3bec964d7973bdee80596a707978466abdb780bd562",
+      "evaluation/src/series.js": "cff0140637bc5100e476549e229eb7185d083c3b99d2635429a20d3074b34153",
+      "evaluation/src/verify.js": "c3bf17553d12cf6e9f2308f33f7730436ba7d716ed2393dc2b37d27456bdeb3d",
+      "evaluation/test/check_artifacts.py": "d06f897a667fecc0c9bce0911a94041201a9890f61b69abfc1a5143cfc7cedaf",
+      "package.json": "11f6b0e55f33f3f220dc75ce4c9191249a62dd040826c9676def0b7e22fc7a09",
+      "src/core/status.js": "7297fe0b0ec56625e3477116bbcf54b40783a2a854c6fc6a39f97b59a7426b8d",
+      "src/core/trend.js": "5cca69f0f2470c0476a6328ac4824448f7090059fdbd721683127d762f1b8d8e",
+      "src/pipeline.js": "2be8f25a019e36ccb51383db12733e25e1d0e92f618eeca766ceabba9b87b5bd"
+    }
+  },
+  "manuscript": [
+    {
+      "path": "Articulo_G7_IoT_CO2.docx",
+      "sha256": "27ad2a66acfb2f90f3cf054637899149740e902e40b80c9673f82c8dcfd1987f"
+    }
+  ],
+  "environment": {
+    "node": "v22.20.0",
+    "v8": "12.4.254.21-node.33",
+    "python": "Python 3.12.10",
+    "os": "win32",
+    "os_release": "10.0.26200",
+    "architecture": "x64"
+  },
+  "configuration": {
+    "version": "aulaco2-conventional-v1",
+    "master_seed": 42,
+    "initial_ppm": 450,
+    "target_ppm": 1000,
+    "preventive_ppm": 800,
+    "step_min": 5,
+    "positive_followup_min": 20,
+    "plateau_observed_min": 150,
+    "replicates": 200,
+    "positive_rates": [
+      3,
+      6,
+      9,
+      12,
+      15,
+      20
+    ],
+    "negative_rates": [
+      3,
+      6,
+      12
+    ],
+    "caps_ppm": [
+      750,
+      850,
+      950
+    ],
+    "sigmas_ppm": [
+      4,
+      8,
+      12
+    ],
+    "baseline_sigma_ppm": 4,
+    "trend": {
+      "n": 3,
+      "rise": 2,
+      "horizon": 20,
+      "eta_min_slope": 0.5
+    },
+    "preventive_horizons_min": [
+      20,
+      30,
+      60
+    ],
+    "sensitivity": [
+      {
+        "id": "N4",
+        "n": 4
+      },
+      {
+        "id": "N5",
+        "n": 5
+      },
+      {
+        "id": "mr1",
+        "rise": 1
+      },
+      {
+        "id": "mr3",
+        "rise": 3
+      },
+      {
+        "id": "Ta10",
+        "horizon": 10
+      },
+      {
+        "id": "Ta30",
+        "horizon": 30
+      }
+    ],
+    "criteria": {
+      "lead_min": 10,
+      "alert_accuracy": 0.7,
+      "eta_mae_min": 5
+    },
+    "oracle": {
+      "replicates_per_rate": 10,
+      "absolute_tolerance": 1e-9,
+      "relative_tolerance": 1e-10
+    },
+    "figure": {
+      "rates": [
+        6,
+        12
+      ],
+      "replicate": 1
+    }
+  },
+  "protocol": "evaluation/configs/PROTOCOLO_V1.md",
+  "seed_derivation": "SHA-256 UTF-8 version|master_seed|stable_session_key; excludes sigma",
+  "prng": "SHA-256 counter mode over seed bytes || uint32be(sample index), two 52-bit open uniforms",
+  "gaussian": "Box–Muller cosine; observed = latent + sigma*z",
+  "duration": "positive ceil_to_grid(theoretical_cross+20); negative first_grid_plateau_sample+150",
+  "profiles": {
+    "article": "full OLS window, literal ETA",
+    "backend": "partial OLS window, clamped ETA rounded to 0.1 before classification"
+  },
+  "metrics": {
+    "temporal_reference": "first interpolated observed crossing; theoretical contrast retained",
+    "alert_accuracy": "correct/(correct+beyond_horizon+false_alarm)",
+    "timely_detection": "correct/valid observed positives",
+    "coverage": "(correct+beyond_horizon)/valid observed positives",
+    "false_alarm_rate": "false_alarm/evaluable observed negatives",
+    "excluded": "invalid grid or insufficient followup",
+    "quantile": "linear type 7",
+    "eta": "before observed crossing, first contiguous preventive episode, reading and session weights"
+  },
+  "numerics_and_export": "float64; round-trip decimal CSV, UTF-8 LF; empty cells are not applicable or not evaluable",
+  "canonical_manifest_excludes": [
+    "run_directory",
+    "started_at_utc",
+    "elapsed_ms"
+  ],
+  "counts_by_sigma": {
+    "4": {
+      "positive": 1200,
+      "negative": 1800,
+      "readings": 109000,
+      "observed_disagreements": 0,
+      "invalid": 0
+    },
+    "8": {
+      "positive": 1200,
+      "negative": 1800,
+      "readings": 109000,
+      "observed_disagreements": 0,
+      "invalid": 0
+    },
+    "12": {
+      "positive": 1200,
+      "negative": 1800,
+      "readings": 109000,
+      "observed_disagreements": 0,
+      "invalid": 0
+    }
+  },
+  "unique_base_seeds": 3000,
+  "oracle": {
+    "campaign_series": 60,
+    "deterministic_fixtures": 9,
+    "reading_profile_pairs": 2528,
+    "mismatches": 0
+  }
+}

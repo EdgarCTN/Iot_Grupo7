@@ -16,13 +16,19 @@ Docente: Ronald Alfonso Melgarejo Solis
 
 ## Descripción
 
-Parte **nube + dashboard** de un sistema IoT: un ESP32 lee CO₂ (MH-Z19B), temperatura y humedad (DHT22) y, opcionalmente, un MQ-135, y envía JSON por Wi-Fi vía MQTT o HTTP. Este backend valida y filtra las lecturas, calcula la **tendencia** (regresión lineal en ppm/min) y el tiempo estimado hasta el umbral (ETA), clasifica el estado (*Normal*, *En ascenso*, *Alerta temprana*), guarda todo en SQLite y lo muestra en vivo en un dashboard web.
+AulaCO₂ es el framework de dos capas: aviso local por umbral y alerta remota basada en tendencia. **Aire CO₂** implementa la capa remota: valida y filtra telemetría, estima la tendencia y el tiempo al umbral, clasifica estados y muestra lecturas y alertas en un dashboard con persistencia en SQLite.
 
-Mientras no haya hardware, funciona con **datos simulados**; para pasar a datos reales solo se cambia una variable de entorno.
+La demostración usa **datos simulados**. Se incluye un firmware ESP32 de referencia; el nodo físico no se ha ensamblado ni validado. El backend admite fuentes MQTT y HTTP para una futura integración.
 
 ```
 ESP32 ──Wi-Fi──▶ MQTT / HTTP ──▶ Backend (Node.js · SQLite) ──WebSocket──▶ Dashboard
 ```
+
+## Evaluación científica
+
+- [Estado del proyecto](PROGRESS.md) y [cierre de la Fase 2](docs/audit/FASE_2_CIERRE.md).
+- [Ejecutar una campaña nueva](evaluation/README.md) y [recuperar y verificar la evidencia canónica desde un clon](docs/audit/CONSERVACION_EVIDENCIA_FASE_2.md).
+- La campaña compara métodos convencionales sobre 9.000 sesiones simuladas. Las cifras históricas de 194/200 y 926/926 siguen sin verificarse. La suite de integración del producto y la validación física permanecen pendientes.
 
 ## Requisitos
 
