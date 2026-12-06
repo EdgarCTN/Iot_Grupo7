@@ -2,3 +2,13 @@ node_modules/
 data/*.db*
 .env
 package-lock.json
+
+# Local Python and Word artifacts.
+__pycache__/
+.venv/
+~$*.docx
+/Articulo_G7_IoT_CO2.docx
+
+# Original local runs preserved separately from the published evidence bundle.
+/data/evaluation/simulation/convencionales-v1-a/
+/data/evaluation/simulation/convencionales-v1-final/

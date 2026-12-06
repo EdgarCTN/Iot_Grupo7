@@ -1,0 +1,8 @@
+# Preserve the exact published evidence bytes across checkouts.
+/data/evaluation/evidence/** -text
+/data/evaluation/evidence/*.zip binary
+
+# These experimental inputs were hashed with LF in the campaign manifest.
+/evaluation/** text eol=lf
+/docs/audit/FASE_1_1_CIERRE.md text eol=lf
+/docs/audit/FASE_2_PROTOCOLO_PROPUESTO.md text eol=lf
