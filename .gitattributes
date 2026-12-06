@@ -13,3 +13,6 @@
 /src/sources/random.js text eol=lf
 /src/core/status.js text eol=crlf
 /src/core/trend.js text eol=crlf
+
+# Phase 4 manifests hash the Python preparation sources and configurations.
+/ml/** text eol=lf

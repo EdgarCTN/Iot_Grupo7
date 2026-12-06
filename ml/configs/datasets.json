@@ -1,0 +1,55 @@
+{
+  "bangladesh": {
+    "role": "temporal",
+    "doi": "10.17632/dhgv95vfgf.1",
+    "version": "1",
+    "license": "CC-BY-4.0",
+    "reference": "T. H. Zihan, N. Islam, H. Mahir, N.-E. Sadman, F. Zahid and M. Hasan, Classroom Indoor Air Quality Time Series — Bangladesh, 2024–2025, Mendeley Data, 2025.",
+    "timezone": "Asia/Dhaka",
+    "timestamp": "Timestamp",
+    "device": "deviceId",
+    "co2": "CO2",
+    "temperature": "air_temperature",
+    "humidity": "humidity",
+    "sensor_limit_ppm": 5000,
+    "grid_offset_seconds": 0,
+    "files": [
+      {
+        "name": "device2_air_quality_2024-09-25_to_2025-04-07.csv", "building": "iub", "classroom": "lecture-room",
+        "url": "https://data.mendeley.com/public-files/datasets/dhgv95vfgf/files/f8a38b7b-0568-4327-a0d5-35da5266b453/file_downloaded",
+        "size": 3475079, "checksum": "sha256:1f5490e1236ca13850cb4be2d0f3eaba8fb89d5dbc5e54cd1706c320bbb72f09"
+      },
+      {
+        "name": "MendeleyData_data_dictionary.csv",
+        "url": "https://data.mendeley.com/public-files/datasets/dhgv95vfgf/files/6ba4c89f-2fc9-4938-90dc-a33c4c6ed6d2/file_downloaded",
+        "size": 618, "checksum": "sha256:c897b4d4a5f36fb8638273380fb35d8ac89a37eec9d64a56fae00079b5187c68"
+      }
+    ]
+  },
+  "castellon": {
+    "role": "external",
+    "doi": "10.5281/zenodo.5062837",
+    "version": "0.0.1 (cita del artículo; registro 5062837)",
+    "license": "CC-BY-4.0",
+    "reference": "S. Trilles, CO2 concentration, temperature and humidity in primary classrooms during the Covid-19 Safety Measures in Spain, Zenodo, 2021. Artículo: 10.1016/j.dib.2021.107489.",
+    "timestamp": "published_at",
+    "device": "sensor_id",
+    "co2": "co2",
+    "temperature": "temp",
+    "humidity": "hum",
+    "sensor_limit_ppm": 40000,
+    "grid_offset_seconds": 30,
+    "files": [
+      {
+        "name": "CEIP_LAlbea_ValldAbav2.csv", "building": "vall-d-alba",
+        "url": "https://zenodo.org/records/5062837/files/CEIP_LAlbea_ValldAbav2.csv?download=1",
+        "size": 3824935, "checksum": "md5:ab271a9b62c704b42478ad8c925f250b"
+      },
+      {
+        "name": "CEIP_SantMiquel_Vilafames.csv", "building": "vilafames", "nested_csv": true,
+        "url": "https://zenodo.org/records/5062837/files/CEIP_SantMiquel_Vilafames.csv?download=1",
+        "size": 4737570, "checksum": "md5:57c0602051696393521f1b335a8d05dd"
+      }
+    ]
+  }
+}

@@ -14,3 +14,6 @@ __pycache__/
 /data/evaluation/simulation/convencionales-v1-final/
 /data/evaluation/advanced/aulaco2-v1-a/
 /data/evaluation/advanced/aulaco2-low-v1-a/
+
+# Phase 4: local originals and reproducible outputs; closure evidence is separate.
+/data/evaluation/external/
