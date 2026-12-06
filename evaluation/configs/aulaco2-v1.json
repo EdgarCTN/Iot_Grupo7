@@ -1,0 +1,29 @@
+{
+  "version": "aulaco2-conventional-v1",
+  "master_seed": 42,
+  "initial_ppm": 450,
+  "target_ppm": 1000,
+  "preventive_ppm": 800,
+  "step_min": 5,
+  "positive_followup_min": 20,
+  "plateau_observed_min": 150,
+  "replicates": 200,
+  "positive_rates": [3, 6, 9, 12, 15, 20],
+  "negative_rates": [3, 6, 12],
+  "caps_ppm": [750, 850, 950],
+  "sigmas_ppm": [4, 8, 12],
+  "baseline_sigma_ppm": 4,
+  "trend": { "n": 3, "rise": 2, "horizon": 20, "eta_min_slope": 0.5 },
+  "preventive_horizons_min": [20, 30, 60],
+  "sensitivity": [
+    { "id": "N4", "n": 4 },
+    { "id": "N5", "n": 5 },
+    { "id": "mr1", "rise": 1 },
+    { "id": "mr3", "rise": 3 },
+    { "id": "Ta10", "horizon": 10 },
+    { "id": "Ta30", "horizon": 30 }
+  ],
+  "criteria": { "lead_min": 10, "alert_accuracy": 0.7, "eta_mae_min": 5 },
+  "oracle": { "replicates_per_rate": 10, "absolute_tolerance": 1e-9, "relative_tolerance": 1e-10 },
+  "figure": { "rates": [6, 12], "replicate": 1 }
+}
