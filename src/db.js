@@ -8,6 +8,7 @@ const r1 = (x) => Math.round(x * 10) / 10;
 
 export function toApi(r) {
   const simulated = r.source === 'simulator' || r.source === 'seed';
+  const replay = r.source === 'replay';
   return {
     device_id: r.device_id,
     ts: r.ts,
@@ -20,14 +21,15 @@ export function toApi(r) {
     status: r.status,
     actuators: { led: r.led, buzzer: !!r.buzzer, fan: !!r.fan },
     source: r.source,
-    provenance: simulated ? 'simulated' : 'unverified_telemetry',
-    transport: simulated ? 'internal' : r.source,
+    provenance: replay ? 'third_party_replay' : simulated ? 'simulated' : 'unverified_telemetry',
+    transport: simulated || replay ? 'internal' : r.source,
     received_at: r.received_t == null ? null : iso(r.received_t),
     clock: r.clock,
     disposition: r.disposition ?? 'live',
     temporal_quality: r.quality,
     decision: r.decision,
-    simulation: r.simulation ? JSON.parse(r.simulation) : null,
+    simulation: !replay && r.simulation ? JSON.parse(r.simulation) : null,
+    replay: replay && r.simulation ? JSON.parse(r.simulation) : null,
     forecast: r.forecast ? JSON.parse(r.forecast) : null,
   };
 }

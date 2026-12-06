@@ -3,7 +3,7 @@ import { resolve, dirname, isAbsolute } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
 export const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), '..');
-const SOURCES = ['simulator', 'mqtt', 'http'];
+const SOURCES = ['simulator', 'mqtt', 'http', 'replay'];
 
 function parseEnvFile(path) {
   const out = {};
@@ -28,6 +28,7 @@ export function loadConfig(overrides = {}) {
   const base = {
     port: num('PORT', 3000),
     dataSource,
+    replayFile: env.REPLAY_FILE || '',
     dbPath: env.DB_PATH || 'data/app.db',
     deviceId: env.DEVICE_ID || 'esp32-aula01',
     simIntervalSeconds: num('SIM_INTERVAL_SECONDS', 3),
@@ -48,6 +49,11 @@ export function loadConfig(overrides = {}) {
   };
   const cfg = { ...base, ...overrides, mqtt: { ...base.mqtt, ...overrides.mqtt } };
   if (!['local', 'development', 'remote'].includes(cfg.appMode)) throw new Error('APP_MODE inválido');
+  if (cfg.dataSource === 'replay') {
+    if (cfg.appMode !== 'local' || !cfg.replayFile) throw new Error('La reproducción requiere APP_MODE=local y REPLAY_FILE');
+    cfg.dbPath = ':memory:';
+    cfg.replayFile = resolve(ROOT, cfg.replayFile);
+  }
   if (cfg.appMode === 'remote') {
     let origin;
     try { origin = new URL(cfg.publicOrigin); } catch { throw new Error('PUBLIC_ORIGIN HTTPS obligatorio'); }

@@ -4,6 +4,7 @@ import { linearTrend, etaToThreshold } from './core/trend.js';
 import { classify, STATUS } from './core/status.js';
 import { advanceWindow, measurementTime, temporalDisposition } from './core/time.js';
 import { resolveForecast } from './core/forecast.js';
+import { compareShadow, loadRidge } from './core/ridge.js';
 import { nextActuators } from './core/actuators.js';
 import { trackAlert } from './core/alerts.js';
 import { isOnline } from './core/device.js';
@@ -17,10 +18,12 @@ export class Pipeline {
   constructor({ db, bus, config }) {
     this.db = db;
     this.bus = bus;
-    this.expectedMs = (config.dataSource === 'simulator' ? config.simIntervalSeconds : config.deviceIntervalSeconds) * 1000;
-    this.measurementMs = (config.dataSource === 'simulator' ? config.simStepMinutes * 60 : config.deviceIntervalSeconds) * 1000;
+    const demo = config.dataSource === 'simulator' || config.dataSource === 'replay';
+    this.expectedMs = (demo ? config.simIntervalSeconds : config.deviceIntervalSeconds) * 1000;
+    this.measurementMs = (demo ? config.simStepMinutes * 60 : config.deviceIntervalSeconds) * 1000;
     this.now = config.now ?? Date.now;
     this.predictor = config.predictor;
+    this.ridge = config.ridge ?? loadRidge();
     this.devices = new Map(); // id -> {lastSeenMs, online}
     this.states = new Map(); // id -> {window, fan, streak, open}
     this.timer = null;
@@ -79,7 +82,7 @@ export class Pipeline {
   resetWindow(id) { this.#state(id).reset = true; }
 
   /** @returns {{ok: true, reading: object} | {ok: false, reason: string, detail: string}} */
-  ingest(raw, { source = 'unknown', emit = true, simulation = null } = {}) {
+  ingest(raw, { source = 'unknown', emit = true, simulation = null, replay = null } = {}) {
     const parsed = telemetrySchema.safeParse(raw);
     if (!parsed.success) {
       const detail = parsed.error.issues.map((i) => `${i.path.join('.') || 'cuerpo'}: ${i.message}`).join('; ');
@@ -102,7 +105,7 @@ export class Pipeline {
       return { ok: false, reason: 'timestamp', detail: 'Formato ISO 8601 con zona requerido' };
     }
     const { t, clock } = time;
-    const simulated = source === 'seed' || source === 'simulator';
+    const simulated = source === 'seed' || source === 'simulator' || source === 'replay';
     const st = this.#state(id);
     const disposition = temporalDisposition({ t, received, last: st.last?.t, cadenceMs: this.measurementMs, simulated });
     if (disposition === 'future' || this.db.hasReadingAt(id, t)) {
@@ -114,7 +117,7 @@ export class Pipeline {
     const common = {
       device_id: id, ts: new Date(t).toISOString(), t, received_t: received, clock, disposition,
       co2_ppm: p.co2_ppm, temp_c: p.temp_c, hum_pct: p.hum_pct, mq135: p.mq135 ?? null, source,
-      simulation: simulation ? JSON.stringify(simulation) : null,
+      simulation: simulation || replay ? JSON.stringify(simulation ?? replay) : null,
     };
     if (disposition !== 'live') {
       const row = { ...common, status: 'Histórica', trend: 0, eta_min: null, led: 'verde',
@@ -139,6 +142,26 @@ export class Pipeline {
     }, this.predictor, simulated ? t : received);
     const status = classify({ co2: p.co2_ppm, trend, eta }, s);
     const decision = status !== STATUS.ALERT ? null : p.co2_ppm >= s.threshold_ppm ? 'reactive' : 'preventive';
+    const ridgeWindow = [...(reset || quality === 'gap' || st.last?.source !== source ? [] : st.ridgeWindow ?? []),
+      { timestamp: t, co2: p.co2_ppm }].slice(-4);
+    const logicalNow = simulated ? t : received;
+    let ridge;
+    try {
+      ridge = this.ridge.predict({ window: ridgeWindow, reference_at: t,
+        cadence_ms: this.measurementMs, quality }, logicalNow);
+    } catch {
+      ridge = { ...this.ridge.status, available: false, reference_at: t, prediction_at: logicalNow,
+        valid_until: null, quality, window_points: ridgeWindow.length, concentrations: [], crossing: null,
+        reason: 'predictor_error' };
+    }
+    const provenance = source === 'replay' ? 'third_party_replay' : simulated ? 'simulated' : 'unverified_telemetry';
+    const displayExpiry = (result) => result.available ? (simulated ? received + this.expectedMs : result.valid_until) : null;
+    forecast.provenance = ridge.provenance = provenance;
+    forecast.display_valid_until = displayExpiry(forecast);
+    ridge.display_valid_until = displayExpiry(ridge);
+    forecast.threshold_ppm = s.threshold_ppm;
+    forecast.ridge = ridge;
+    forecast.comparison = compareShadow(ridge, forecast, decision, s.threshold_ppm);
     const act = nextActuators({ fan: st.fan, streak: quality === 'gap' ? 0 : st.streak }, { status, co2: p.co2_ppm }, s);
     const settingsChanged = st.open?.decision_settings && st.open.decision_settings !== snapshot;
     const priorClosed = st.open && (quality === 'gap' || settingsChanged) ? {
@@ -162,6 +185,7 @@ export class Pipeline {
     });
 
     st.window = window;
+    st.ridgeWindow = ridgeWindow;
     st.last = row;
     st.reset = false;
     st.fan = act.fan;

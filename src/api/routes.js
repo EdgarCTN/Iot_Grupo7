@@ -31,6 +31,7 @@ export function createRouter(ctx) {
     uptime_s: Math.round((Date.now() - started) / 1000),
     data_source: config.dataSource,
     source: ctx.source?.status?.() ?? null,
+    ridge: pipeline.ridge.status,
     readings: db.countReadings({}),
     discards: db.discardCount(),
   }));
@@ -123,7 +124,8 @@ export function createRouter(ctx) {
       data_source: config.dataSource,
       app_mode: config.appMode,
       defaults: DEFAULT_SETTINGS,
-      reading_interval_s: config.dataSource === 'simulator' ? config.simIntervalSeconds : config.deviceIntervalSeconds,
+      reading_interval_s: config.dataSource === 'simulator' || config.dataSource === 'replay'
+        ? config.simIntervalSeconds : config.deviceIntervalSeconds,
       device_id: config.deviceId,
       mqtt: {
         broker: url,
