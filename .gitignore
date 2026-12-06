@@ -17,3 +17,6 @@ __pycache__/
 
 # Phase 4: local originals and reproducible outputs; closure evidence is separate.
 /data/evaluation/external/
+
+# Phase 5: full local runs; compact evidence is under data/evaluation/evidence/.
+/data/evaluation/ml/
