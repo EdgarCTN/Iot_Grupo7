@@ -1,0 +1,292 @@
+{
+  "version": "aulaco2-ml-v1",
+  "baseline_commit": "a75ae697a6ea84d1342d97cf14227e61fcd39741",
+  "seed": 53017,
+  "python": "3.12.10",
+  "platform": "Windows-11-10.0.26200-SP0",
+  "dependencies": {
+    "numpy": "2.1.3",
+    "pandas": "3.0.3",
+    "scipy": "1.17.1",
+    "scikit-learn": "1.9.0",
+    "xgboost": "3.1.3",
+    "joblib": "1.5.1",
+    "threadpoolctl": "3.6.0",
+    "matplotlib": "3.11.0"
+  },
+  "sources": {
+    "ml/configs/phase5.json": "e996dfad7ce8155566f7f5396ee3a56f1f340c96a9bd8c8979c976b4414c9109",
+    "ml/configs/PHASE5_PROTOCOL.md": "7aec362e39d9d434b027c3b8a53b0bd15d66ddb5aca263d9c6252ca514b20f9a",
+    "ml/requirements-phase5.txt": "ceb99295bd0e8e0921739bd00f7d0e84297e2382034625d9ebdbe4b98cfcbeda",
+    "ml/requirements.txt": "c8b549f2a421153c600fe45f6b2bc92138402db2cbcb73de0195b2a1ec6133ae",
+    "ml/src/prepare.py": "171684333b1066a9d28cf58575e2892c5476c335d40124fa537d6bac985c1e7e",
+    "src/core/trend.js": "5cca69f0f2470c0476a6328ac4824448f7090059fdbd721683127d762f1b8d8e",
+    "src/core/status.js": "7297fe0b0ec56625e3477116bbcf54b40783a2a854c6fc6a39f97b59a7426b8d",
+    "src/core/forecast.js": "06fffe18586de2581cccffa5e97da86c2b5a44c94b0c252abe96a66907e7c066",
+    "ml/src/phase5_data.py": "f3f638530bd7c97bdaf6f98567a56f23dd1f88add5ecec00fa75b54030d536d3",
+    "ml/src/phase5_metrics.py": "f78ec61b808b7d3b59233b066975fd28bc291c933fd273ae290462e578e4a1b6",
+    "ml/src/phase5_train.py": "4b8dc1889c3a6d718cee0a69fbbad1846c604f67f8aca8308c0bcbd02b04269f"
+  },
+  "selection": "ridge",
+  "research": "ridge",
+  "finalists": [
+    {
+      "candidate": "ridge-15-co2-0",
+      "family": "ridge",
+      "window": 15,
+      "suite": "co2",
+      "option": 0,
+      "params": {
+        "alpha": 10.0
+      },
+      "mae": 26.02772396337575,
+      "trend_paired_mae": 31.358838603557842,
+      "coverage": 1.0,
+      "detected": 23,
+      "far": 0.0010758472296933835,
+      "precision": 0.7931034482758621,
+      "lead": 15.0,
+      "alert_coverage": 1.0,
+      "columns": [
+        "co2_ppm",
+        "co2_delta_5min",
+        "co2_lag_5min",
+        "co2_lag_10min",
+        "co2_lag_15min",
+        "co2_mean_15min",
+        "co2_sd_15min",
+        "co2_min_15min",
+        "co2_max_15min",
+        "co2_slope_15min",
+        "co2_slope_change_15min"
+      ],
+      "path": "models/ridge.joblib",
+      "sha256": "ca1d67668b909d3076f318ac9543440d34627e9184e3c8b985fa72fdb37896aa",
+      "bytes": 2466,
+      "median_ms": 1.1491000000205531,
+      "p95_ms": 1.4055299995106902,
+      "timed_windows": 128,
+      "selection_checks": {
+        "noninferior": true,
+        "meaningful": true,
+        "not_dominated": true,
+        "regression": true,
+        "coverage": true,
+        "latency": true,
+        "size": true
+      }
+    },
+    {
+      "candidate": "random_forest-15-co2-0",
+      "family": "random_forest",
+      "window": 15,
+      "suite": "co2",
+      "option": 0,
+      "params": {
+        "n_estimators": 36,
+        "max_depth": 9,
+        "min_samples_leaf": 16,
+        "max_features": 0.8
+      },
+      "mae": 21.41922707038956,
+      "trend_paired_mae": 31.358838603557842,
+      "coverage": 1.0,
+      "detected": 21,
+      "far": 0.0036309844002151695,
+      "precision": 0.5675675675675675,
+      "lead": 15.0,
+      "alert_coverage": 1.0,
+      "columns": [
+        "co2_ppm",
+        "co2_delta_5min",
+        "co2_lag_5min",
+        "co2_lag_10min",
+        "co2_lag_15min",
+        "co2_mean_15min",
+        "co2_sd_15min",
+        "co2_min_15min",
+        "co2_max_15min",
+        "co2_slope_15min",
+        "co2_slope_change_15min"
+      ],
+      "path": "models/random_forest.joblib",
+      "sha256": "2c8d724b8bc082903b30383320795d6df1b411797e846a22d1808ce871e3e870",
+      "bytes": 2013318,
+      "median_ms": 10.465299999395938,
+      "p95_ms": 11.532854999632036,
+      "timed_windows": 128,
+      "selection_checks": {
+        "noninferior": false,
+        "meaningful": true,
+        "not_dominated": true,
+        "regression": true,
+        "coverage": true,
+        "latency": true,
+        "size": true
+      }
+    },
+    {
+      "candidate": "hist_gradient-15-co2-0",
+      "family": "hist_gradient",
+      "window": 15,
+      "suite": "co2",
+      "option": 0,
+      "params": {
+        "max_iter": 75,
+        "max_leaf_nodes": 15,
+        "min_samples_leaf": 30,
+        "learning_rate": 0.08,
+        "l2_regularization": 2.0
+      },
+      "mae": 22.018104122557656,
+      "trend_paired_mae": 31.358838603557842,
+      "coverage": 1.0,
+      "detected": 22,
+      "far": 0.004168908015061861,
+      "precision": 0.5365853658536586,
+      "lead": 12.5,
+      "alert_coverage": 1.0,
+      "columns": [
+        "co2_ppm",
+        "co2_delta_5min",
+        "co2_lag_5min",
+        "co2_lag_10min",
+        "co2_lag_15min",
+        "co2_mean_15min",
+        "co2_sd_15min",
+        "co2_min_15min",
+        "co2_max_15min",
+        "co2_slope_15min",
+        "co2_slope_change_15min"
+      ],
+      "path": "models/hist_gradient.joblib",
+      "sha256": "97e56737218f08574ce18e42282740824b53f3540c5909c256937a191150d8d8",
+      "bytes": 231923,
+      "median_ms": 2.8930499997841252,
+      "p95_ms": 3.3786049996706424,
+      "timed_windows": 128,
+      "selection_checks": {
+        "noninferior": false,
+        "meaningful": true,
+        "not_dominated": true,
+        "regression": true,
+        "coverage": true,
+        "latency": true,
+        "size": true
+      }
+    },
+    {
+      "candidate": "xgboost-15-co2-0",
+      "family": "xgboost",
+      "window": 15,
+      "suite": "co2",
+      "option": 0,
+      "params": {
+        "n_estimators": 85,
+        "max_depth": 4,
+        "learning_rate": 0.08,
+        "subsample": 0.85,
+        "colsample_bytree": 0.9,
+        "reg_lambda": 3.0
+      },
+      "mae": 21.933845802537313,
+      "trend_paired_mae": 31.358838603557842,
+      "coverage": 1.0,
+      "detected": 23,
+      "far": 0.0034965034965034965,
+      "precision": 0.6052631578947368,
+      "lead": 15.0,
+      "alert_coverage": 1.0,
+      "columns": [
+        "co2_ppm",
+        "co2_delta_5min",
+        "co2_lag_5min",
+        "co2_lag_10min",
+        "co2_lag_15min",
+        "co2_mean_15min",
+        "co2_sd_15min",
+        "co2_min_15min",
+        "co2_max_15min",
+        "co2_slope_15min",
+        "co2_slope_change_15min"
+      ],
+      "path": "models/xgboost.joblib",
+      "sha256": "e1485c78b8d40c6904c959c7e43abda45af648a3e975c0b99c3a54ea0cb41d90",
+      "bytes": 135866,
+      "median_ms": 0.9824500002650893,
+      "p95_ms": 1.253904999794031,
+      "timed_windows": 128,
+      "selection_checks": {
+        "noninferior": false,
+        "meaningful": true,
+        "not_dominated": true,
+        "regression": true,
+        "coverage": true,
+        "latency": true,
+        "size": true
+      }
+    }
+  ],
+  "failures": [],
+  "development_rows": 44416,
+  "phase4_manifests": {
+    "bangladesh": "83bfdf17c383e91d92ca6589c1107bf1695d0f53a786ccc9dc0cab331821bc4a",
+    "castellon": "463cf63d4eea910aafd4f117ccddeb5926704a72a1b29b61999cdddbf39db551"
+  },
+  "train_rows": 36085,
+  "validation_rows": 8331,
+  "horizons": [
+    5,
+    10,
+    15,
+    20
+  ],
+  "reproducibility": {
+    "candidate": "ridge-15-co2-0",
+    "max_abs_ppm": 0.0,
+    "repeat_fits": [
+      {
+        "horizon": 5,
+        "train_rows": 35276,
+        "fit_s": 0.012566500000502856
+      },
+      {
+        "horizon": 10,
+        "train_rows": 35179,
+        "fit_s": 0.011000200000125915
+      },
+      {
+        "horizon": 15,
+        "train_rows": 35093,
+        "fit_s": 0.012695899999926041
+      },
+      {
+        "horizon": 20,
+        "train_rows": 35010,
+        "fit_s": 0.012516599999798927
+      }
+    ]
+  },
+  "outputs": {
+    "example.json": "ef5713f5f8aa2b2a7183369cec994e99264db80e51e014735d4c29cc15c40e1a",
+    "models/hist_gradient.joblib": "97e56737218f08574ce18e42282740824b53f3540c5909c256937a191150d8d8",
+    "models/random_forest.joblib": "2c8d724b8bc082903b30383320795d6df1b411797e846a22d1808ce871e3e870",
+    "models/ridge.joblib": "ca1d67668b909d3076f318ac9543440d34627e9184e3c8b985fa72fdb37896aa",
+    "models/xgboost.joblib": "e1485c78b8d40c6904c959c7e43abda45af648a3e975c0b99c3a54ea0cb41d90",
+    "permutation_validation.csv": "255e4fa403f2dcf803765114c1ef83148f223b0f84a6f7d246aafd2129747ab2",
+    "protocol_lock.json": "37f902641c14b9466fc2bad57c8b2fc269165203af40e21e7aec58540c655abc",
+    "structural_importance.csv": "9a3175a94d54662cd9fa9447e876af9bd5d2e0e7451483db6e3d7dbc40af7cd4",
+    "validation_alerts.csv": "a44995321df2fb378524596a6d578fdb9376089ae7f542a2774deb096be963ad",
+    "validation_baselines.csv": "b4c46261c7ab3565410c67abe2c2b8a58037afd1110e0ce93e7c2f7cc24b2d61",
+    "validation_candidates.csv": "bb0b0c878eed3e4aa22054b26d4f39d4394de575e3436a607f00bf2d08d32413",
+    "validation_fits.csv": "ffd2460fd718a331537f6d0f993c5c13d9e94c098f4f2d2cda968990d816311f"
+  },
+  "comparator_correction": {
+    "parent_freeze_sha256": "62090bd54c3dd048b34f4c1d74e9946520b74e583ab348679db7e3e367576a90",
+    "method": "trend_original",
+    "detail": "Apply the unchanged backend rule to ETA rounded to one decimal; validation decisions unchanged.",
+    "script_sha256": "d73df33f38195c3d38d9e186d321d0cca7fd0d0636209f741733d47b33810139",
+    "models_refit": false,
+    "holdouts_used_for_selection": false
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "version": "aulaco2-ml-v1",
+  "frozen_selection": "ridge",
+  "research_candidate": "ridge",
+  "freeze_sha256": "92b03586b86d7ca662ae06d285991c703f2043aa20bb4addc0f881631156ecc4",
+  "source_sha256": {
+    "ml/src/phase5_data.py": "f3f638530bd7c97bdaf6f98567a56f23dd1f88add5ecec00fa75b54030d536d3",
+    "ml/src/phase5_evaluate.py": "030c2a357a6e00f7afb5fae87f51b18917608ef34e907cf7f9b1940554dab35a",
+    "ml/src/phase5_metrics.py": "f78ec61b808b7d3b59233b066975fd28bc291c933fd273ae290462e578e4a1b6",
+    "ml/src/phase5_reporting.py": "c51162bc3476d7a30fed941708b75be19974574b2b14b8787d3eb66eebb5c83f",
+    "ml/src/phase5_stress.py": "4d4bf74969c8f3d9f3474d12c512733fd4e3be81a40011c7f699ffb17af3ed6d",
+    "ml/src/phase5_train.py": "4b8dc1889c3a6d718cee0a69fbbad1846c604f67f8aca8308c0bcbd02b04269f"
+  },
+  "outputs": {
+    "alerts/bangladesh_classrooms.csv": "a764ae8a8bdc441518f6567598beff66e17d03f0bd515578ad29a411228c7abb",
+    "alerts/bangladesh_emissions.csv.gz": "400407c51f52dd04eef2a7ca399c648a4481e3b402d2d731e2071c3d3af81607",
+    "alerts/bangladesh_episodes.csv": "a0e8c56e271fb69971026f40e7c40d901555d92e230e1eeb1e6cb3862b24b633",
+    "alerts/castellon_classrooms.csv": "d443980bdfc32bb16fcd95674cfafa775a9078178b766caca59b9ffefbc8736b",
+    "alerts/castellon_emissions.csv.gz": "8fafacdf30b4041923cf784879fbe80f905844c9b6a3d1986a2b804864b0013d",
+    "alerts/castellon_episodes.csv": "dce1dfef517f258e2c788591c47deed3b9a8e705a62f69ac3feeba32e6c117ab",
+    "alerts.csv": "075df772b31568983e91dd7dc2b6621f827d48790b91247b349e72702f17ad5c",
+    "efficiency.csv": "166b26348effe89842cfdd5be2cc40a7090fc163fe50b201803203e58820b20d",
+    "evaluation_lock.json": "ae56a0461de61366048ac38b346a133821f5227c94cf0612b909a6beb7d8cce5",
+    "figures/error_histogram_source.csv": "d6757c2d1b80bbfe692fa15233bb67c41aee57eed8f8b41d22bf1f18d071136c",
+    "figures/errors.svg": "08f1e37b6ab0cbcadc15758a7da02d79c7a9e02fd36762cb6413bda4f2d73751",
+    "figures/horizon_source.csv": "0c782ba2a599ca956842999ead859db33d6b58369acfa92c743a47907f7bfd01",
+    "figures/horizons.svg": "256fabf84cbfb515bd782cccb8556039ebfa48ec94964c54170e859d2ee4b9eb",
+    "figures/observed_predicted_source.csv": "c121db8bf4a05ead1ba6b86d0616a697a1fa36dc3035ae23d580c1f7f8be5dd0",
+    "figures/paired_uncertainty.svg": "937e0129b200a208b06d1be820a6bc1b056fd1da17fee2df0c3a625bd1521c04",
+    "figures/temporal_case_source.csv": "a33a1b3de3a6f6a7d313c2cf497e1b39d25daf820333868e140781519b51b5aa",
+    "figures/temporal_cases.svg": "225e16878cffdcce7a064b134f7919164a63ab53faae3f1d349e0aa7302b2a63",
+    "figures/uncertainty_source.csv": "b42dfd079406790c7c01cf00feb1d12a811fdb0104fabc197fc04378c3f4a09a",
+    "predictions/bangladesh.csv.gz": "9e19fc608bfe6374c7bc2b47bd5674c4bb45fc73d20e2eea12e2bc75146608ee",
+    "predictions/castellon.csv.gz": "aabfe91f76cc8453b5fc9a0a703cd0da7a2ab983931bb362b8f973cd7411d038",
+    "primary_alerts.csv": "619287b21fcde49ded6e46ab50aec8e8e601ab27c0caeaff7e29a15d8de48530",
+    "primary_regression.csv": "0c782ba2a599ca956842999ead859db33d6b58369acfa92c743a47907f7bfd01",
+    "regression.csv": "edbc6938d4d8acf89ba43bbb3fe556419f6ce299cc4d4188b059e3ad8f7bc6e3",
+    "robustness.csv": "155f2f6a443515ddc1ee5fd228c78f67d1db4f87945453d79b57fc2218a35517",
+    "stress_coverage.csv": "eeed0ee2a6acdec71a79e415268cdfc5dcf700c97e21dd66f8fc9d9f2d632970",
+    "stress_sources.json": "e6889c83ba04958adb97a245813d9a93a8bddab16b4d3254b7e8fbd165379f9c",
+    "uncertainty.csv": "569c69ab84980425266cebae83f87fba623eab457a478f992b1e8971f9305c64"
+  }
+}

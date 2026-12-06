@@ -1,0 +1,15 @@
+{
+  "freeze_sha256": "92b03586b86d7ca662ae06d285991c703f2043aa20bb4addc0f881631156ecc4",
+  "scripts": {
+    "ml/src/phase5_data.py": "f3f638530bd7c97bdaf6f98567a56f23dd1f88add5ecec00fa75b54030d536d3",
+    "ml/src/phase5_evaluate.py": "030c2a357a6e00f7afb5fae87f51b18917608ef34e907cf7f9b1940554dab35a",
+    "ml/src/phase5_metrics.py": "f78ec61b808b7d3b59233b066975fd28bc291c933fd273ae290462e578e4a1b6",
+    "ml/src/phase5_reporting.py": "c51162bc3476d7a30fed941708b75be19974574b2b14b8787d3eb66eebb5c83f",
+    "ml/src/phase5_stress.py": "4d4bf74969c8f3d9f3474d12c512733fd4e3be81a40011c7f699ffb17af3ed6d",
+    "ml/src/phase5_train.py": "4b8dc1889c3a6d718cee0a69fbbad1846c604f67f8aca8308c0bcbd02b04269f"
+  },
+  "phase4": {
+    "bangladesh": "83bfdf17c383e91d92ca6589c1107bf1695d0f53a786ccc9dc0cab331821bc4a",
+    "castellon": "463cf63d4eea910aafd4f117ccddeb5926704a72a1b29b61999cdddbf39db551"
+  }
+}

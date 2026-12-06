@@ -1,0 +1,54 @@
+{
+  "input": [
+    {
+      "timestamp": 1738972800000,
+      "co2": 419,
+      "temperature": 32.57,
+      "humidity": 45.02
+    },
+    {
+      "timestamp": 1738973100000,
+      "co2": 443,
+      "temperature": 32.57,
+      "humidity": 45.06
+    },
+    {
+      "timestamp": 1738973400000,
+      "co2": 438,
+      "temperature": 32.58,
+      "humidity": 45.09
+    },
+    {
+      "timestamp": 1738973700000,
+      "co2": 462,
+      "temperature": 32.58,
+      "humidity": 45.14
+    }
+  ],
+  "now_ms": 1738973700000,
+  "output": {
+    "method": "ridge",
+    "version": "aulaco2-ml-v1",
+    "available": true,
+    "reference_at": 1738973700000,
+    "valid_until": 1738974000000,
+    "concentrations": [
+      {
+        "horizon_min": 5,
+        "co2_ppm": 482.1678883963235
+      },
+      {
+        "horizon_min": 10,
+        "co2_ppm": 498.2036126499217
+      },
+      {
+        "horizon_min": 15,
+        "co2_ppm": 511.2731350545581
+      },
+      {
+        "horizon_min": 20,
+        "co2_ppm": 522.9302567635564
+      }
+    ]
+  }
+}

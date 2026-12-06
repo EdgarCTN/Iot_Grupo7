@@ -1,0 +1,10 @@
+dataset,building_id,classroom_id,method,horizon,episodes,detected,negative,false_proposals,false_emissions,censored
+bangladesh,iub,lecture-room,persistence,20,40,0,6048,0,0,14
+bangladesh,iub,lecture-room,trend_common,20,40,27,6048,36,21,14
+bangladesh,iub,lecture-room,trend_original,20,40,27,6048,35,21,14
+bangladesh,iub,lecture-room,fixed800,20,40,29,6048,251,9,14
+bangladesh,iub,lecture-room,fixed1000,20,40,0,6048,0,0,14
+bangladesh,iub,lecture-room,ridge,20,40,30,6048,12,7,14
+bangladesh,iub,lecture-room,random_forest,20,40,28,6048,40,25,14
+bangladesh,iub,lecture-room,hist_gradient,20,40,29,6048,32,20,14
+bangladesh,iub,lecture-room,xgboost,20,40,29,6048,30,20,14

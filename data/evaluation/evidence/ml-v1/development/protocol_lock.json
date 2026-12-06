@@ -1,0 +1,103 @@
+{
+  "sources": {
+    "ml/configs/phase5.json": "e996dfad7ce8155566f7f5396ee3a56f1f340c96a9bd8c8979c976b4414c9109",
+    "ml/configs/PHASE5_PROTOCOL.md": "7aec362e39d9d434b027c3b8a53b0bd15d66ddb5aca263d9c6252ca514b20f9a",
+    "ml/requirements-phase5.txt": "ceb99295bd0e8e0921739bd00f7d0e84297e2382034625d9ebdbe4b98cfcbeda",
+    "ml/requirements.txt": "c8b549f2a421153c600fe45f6b2bc92138402db2cbcb73de0195b2a1ec6133ae",
+    "ml/src/prepare.py": "171684333b1066a9d28cf58575e2892c5476c335d40124fa537d6bac985c1e7e",
+    "src/core/trend.js": "5cca69f0f2470c0476a6328ac4824448f7090059fdbd721683127d762f1b8d8e",
+    "src/core/status.js": "7297fe0b0ec56625e3477116bbcf54b40783a2a854c6fc6a39f97b59a7426b8d",
+    "src/core/forecast.js": "06fffe18586de2581cccffa5e97da86c2b5a44c94b0c252abe96a66907e7c066",
+    "ml/src/phase5_data.py": "f3f638530bd7c97bdaf6f98567a56f23dd1f88add5ecec00fa75b54030d536d3",
+    "ml/src/phase5_metrics.py": "f78ec61b808b7d3b59233b066975fd28bc291c933fd273ae290462e578e4a1b6",
+    "ml/src/phase5_train.py": "4b8dc1889c3a6d718cee0a69fbbad1846c604f67f8aca8308c0bcbd02b04269f"
+  },
+  "configuration": {
+    "version": "aulaco2-ml-v1",
+    "base_commit": "a75ae697a6ea84d1342d97cf14227e61fcd39741",
+    "phase4_manifests": {
+      "bangladesh": "83bfdf17c383e91d92ca6589c1107bf1695d0f53a786ccc9dc0cab331821bc4a",
+      "castellon": "463cf63d4eea910aafd4f117ccddeb5926704a72a1b29b61999cdddbf39db551"
+    },
+    "development_rows": 44416,
+    "horizons": [
+      5,
+      10,
+      15,
+      20
+    ],
+    "windows": [
+      15,
+      30,
+      60
+    ],
+    "seed": 53017,
+    "bootstrap_repeats": 1000,
+    "bootstrap_min_blocks": 10,
+    "threads": 1,
+    "threshold": 1000,
+    "rearm": 950,
+    "meaningful_events": 2,
+    "meaningful_far": 0.002,
+    "latency_budget_ms": 25,
+    "size_budget_bytes": 20000000,
+    "families": {
+      "ridge": [
+        {
+          "alpha": 10.0
+        },
+        {
+          "alpha": 1000.0
+        }
+      ],
+      "random_forest": [
+        {
+          "n_estimators": 36,
+          "max_depth": 9,
+          "min_samples_leaf": 16,
+          "max_features": 0.8
+        },
+        {
+          "n_estimators": 48,
+          "max_depth": 12,
+          "min_samples_leaf": 10,
+          "max_features": 0.65
+        }
+      ],
+      "hist_gradient": [
+        {
+          "max_iter": 75,
+          "max_leaf_nodes": 15,
+          "min_samples_leaf": 30,
+          "learning_rate": 0.08,
+          "l2_regularization": 2.0
+        },
+        {
+          "max_iter": 110,
+          "max_leaf_nodes": 23,
+          "min_samples_leaf": 20,
+          "learning_rate": 0.06,
+          "l2_regularization": 5.0
+        }
+      ],
+      "xgboost": [
+        {
+          "n_estimators": 85,
+          "max_depth": 4,
+          "learning_rate": 0.08,
+          "subsample": 0.85,
+          "colsample_bytree": 0.9,
+          "reg_lambda": 3.0
+        },
+        {
+          "n_estimators": 115,
+          "max_depth": 6,
+          "learning_rate": 0.05,
+          "subsample": 0.9,
+          "colsample_bytree": 0.8,
+          "reg_lambda": 8.0
+        }
+      ]
+    }
+  }
+}

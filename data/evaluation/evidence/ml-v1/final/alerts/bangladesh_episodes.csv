@@ -1,0 +1,1441 @@
+episode_id,dataset_id,building_id,classroom_id,device_id,crossing,detected,reference_at,lead,eta,eta_abs_error,dataset,horizon,method
+bangladesh:380:47384,bangladesh,iub,lecture-room,2,2025-03-19 07:30:00+00:00,False,,,,,bangladesh,5,persistence
+bangladesh:380:47641,bangladesh,iub,lecture-room,2,2025-03-20 04:55:00+00:00,False,,,,,bangladesh,5,persistence
+bangladesh:380:47650,bangladesh,iub,lecture-room,2,2025-03-20 05:40:00+00:00,False,,,,,bangladesh,5,persistence
+bangladesh:380:47899,bangladesh,iub,lecture-room,2,2025-03-21 02:25:00+00:00,False,,,,,bangladesh,5,persistence
+bangladesh:381:47953,bangladesh,iub,lecture-room,2,2025-03-21 07:00:00+00:00,False,,,,,bangladesh,5,persistence
+bangladesh:382:48256,bangladesh,iub,lecture-room,2,2025-03-24 03:20:00+00:00,False,,,,,bangladesh,5,persistence
+bangladesh:384:48299,bangladesh,iub,lecture-room,2,2025-03-24 07:10:00+00:00,False,,,,,bangladesh,5,persistence
+bangladesh:384:48339,bangladesh,iub,lecture-room,2,2025-03-24 10:30:00+00:00,False,,,,,bangladesh,5,persistence
+bangladesh:384:48820,bangladesh,iub,lecture-room,2,2025-03-26 02:35:00+00:00,False,,,,,bangladesh,5,persistence
+bangladesh:384:48860,bangladesh,iub,lecture-room,2,2025-03-26 05:55:00+00:00,False,,,,,bangladesh,5,persistence
+bangladesh:384:48896,bangladesh,iub,lecture-room,2,2025-03-26 08:55:00+00:00,False,,,,,bangladesh,5,persistence
+bangladesh:384:49129,bangladesh,iub,lecture-room,2,2025-03-27 04:20:00+00:00,False,,,,,bangladesh,5,persistence
+bangladesh:384:49391,bangladesh,iub,lecture-room,2,2025-03-28 02:10:00+00:00,False,,,,,bangladesh,5,persistence
+bangladesh:384:49451,bangladesh,iub,lecture-room,2,2025-03-28 07:10:00+00:00,False,,,,,bangladesh,5,persistence
+bangladesh:384:49684,bangladesh,iub,lecture-room,2,2025-03-29 02:35:00+00:00,False,,,,,bangladesh,5,persistence
+bangladesh:384:49709,bangladesh,iub,lecture-room,2,2025-03-29 04:40:00+00:00,False,,,,,bangladesh,5,persistence
+bangladesh:384:49723,bangladesh,iub,lecture-room,2,2025-03-29 05:50:00+00:00,False,,,,,bangladesh,5,persistence
+bangladesh:384:49739,bangladesh,iub,lecture-room,2,2025-03-29 07:10:00+00:00,False,,,,,bangladesh,5,persistence
+bangladesh:387:49803,bangladesh,iub,lecture-room,2,2025-03-29 12:45:00+00:00,False,,,,,bangladesh,5,persistence
+bangladesh:387:49968,bangladesh,iub,lecture-room,2,2025-03-30 02:30:00+00:00,False,,,,,bangladesh,5,persistence
+bangladesh:387:50025,bangladesh,iub,lecture-room,2,2025-03-30 07:15:00+00:00,False,,,,,bangladesh,5,persistence
+bangladesh:387:50090,bangladesh,iub,lecture-room,2,2025-03-30 12:40:00+00:00,False,,,,,bangladesh,5,persistence
+bangladesh:387:50275,bangladesh,iub,lecture-room,2,2025-03-31 04:05:00+00:00,False,,,,,bangladesh,5,persistence
+bangladesh:387:50312,bangladesh,iub,lecture-room,2,2025-03-31 07:10:00+00:00,False,,,,,bangladesh,5,persistence
+bangladesh:387:50865,bangladesh,iub,lecture-room,2,2025-04-02 05:15:00+00:00,False,,,,,bangladesh,5,persistence
+bangladesh:387:50927,bangladesh,iub,lecture-room,2,2025-04-02 10:25:00+00:00,False,,,,,bangladesh,5,persistence
+bangladesh:388:51110,bangladesh,iub,lecture-room,2,2025-04-03 02:15:00+00:00,False,,,,,bangladesh,5,persistence
+bangladesh:391:51136,bangladesh,iub,lecture-room,2,2025-04-03 15:00:00+00:00,False,,,,,bangladesh,5,persistence
+bangladesh:391:51353,bangladesh,iub,lecture-room,2,2025-04-04 02:25:00+00:00,False,,,,,bangladesh,5,persistence
+bangladesh:401:51417,bangladesh,iub,lecture-room,2,2025-04-04 12:50:00+00:00,False,,,,,bangladesh,5,persistence
+bangladesh:401:51584,bangladesh,iub,lecture-room,2,2025-04-05 02:45:00+00:00,False,,,,,bangladesh,5,persistence
+bangladesh:401:51638,bangladesh,iub,lecture-room,2,2025-04-05 07:15:00+00:00,False,,,,,bangladesh,5,persistence
+bangladesh:401:51678,bangladesh,iub,lecture-room,2,2025-04-05 10:35:00+00:00,False,,,,,bangladesh,5,persistence
+bangladesh:401:51696,bangladesh,iub,lecture-room,2,2025-04-05 12:05:00+00:00,False,,,,,bangladesh,5,persistence
+bangladesh:401:51703,bangladesh,iub,lecture-room,2,2025-04-05 12:40:00+00:00,False,,,,,bangladesh,5,persistence
+bangladesh:402:51857,bangladesh,iub,lecture-room,2,2025-04-06 02:40:00+00:00,False,,,,,bangladesh,5,persistence
+bangladesh:404:51886,bangladesh,iub,lecture-room,2,2025-04-06 05:30:00+00:00,False,,,,,bangladesh,5,persistence
+bangladesh:404:51907,bangladesh,iub,lecture-room,2,2025-04-06 07:15:00+00:00,False,,,,,bangladesh,5,persistence
+bangladesh:405:52167,bangladesh,iub,lecture-room,2,2025-04-07 06:10:00+00:00,False,,,,,bangladesh,5,persistence
+bangladesh:407:52192,bangladesh,iub,lecture-room,2,2025-04-07 08:45:00+00:00,False,,,,,bangladesh,5,persistence
+bangladesh:380:47384,bangladesh,iub,lecture-room,2,2025-03-19 07:30:00+00:00,True,2025-03-19 07:25:00+00:00,5,4.158415842,0.8415841584,bangladesh,5,trend_common
+bangladesh:380:47641,bangladesh,iub,lecture-room,2,2025-03-20 04:55:00+00:00,False,,,,,bangladesh,5,trend_common
+bangladesh:380:47650,bangladesh,iub,lecture-room,2,2025-03-20 05:40:00+00:00,False,,,,,bangladesh,5,trend_common
+bangladesh:380:47899,bangladesh,iub,lecture-room,2,2025-03-21 02:25:00+00:00,True,2025-03-21 02:20:00+00:00,5,1.871921182,3.128078818,bangladesh,5,trend_common
+bangladesh:381:47953,bangladesh,iub,lecture-room,2,2025-03-21 07:00:00+00:00,False,,,,,bangladesh,5,trend_common
+bangladesh:382:48256,bangladesh,iub,lecture-room,2,2025-03-24 03:20:00+00:00,False,,,,,bangladesh,5,trend_common
+bangladesh:384:48299,bangladesh,iub,lecture-room,2,2025-03-24 07:10:00+00:00,False,,,,,bangladesh,5,trend_common
+bangladesh:384:48339,bangladesh,iub,lecture-room,2,2025-03-24 10:30:00+00:00,True,2025-03-24 10:25:00+00:00,5,3.708333333,1.291666667,bangladesh,5,trend_common
+bangladesh:384:48820,bangladesh,iub,lecture-room,2,2025-03-26 02:35:00+00:00,False,,,,,bangladesh,5,trend_common
+bangladesh:384:48860,bangladesh,iub,lecture-room,2,2025-03-26 05:55:00+00:00,False,,,,,bangladesh,5,trend_common
+bangladesh:384:48896,bangladesh,iub,lecture-room,2,2025-03-26 08:55:00+00:00,True,2025-03-26 08:50:00+00:00,5,3.225806452,1.774193548,bangladesh,5,trend_common
+bangladesh:384:49129,bangladesh,iub,lecture-room,2,2025-03-27 04:20:00+00:00,True,2025-03-27 04:15:00+00:00,5,3.977272727,1.022727273,bangladesh,5,trend_common
+bangladesh:384:49391,bangladesh,iub,lecture-room,2,2025-03-28 02:10:00+00:00,False,,,,,bangladesh,5,trend_common
+bangladesh:384:49451,bangladesh,iub,lecture-room,2,2025-03-28 07:10:00+00:00,True,2025-03-28 07:05:00+00:00,5,3.75,1.25,bangladesh,5,trend_common
+bangladesh:384:49684,bangladesh,iub,lecture-room,2,2025-03-29 02:35:00+00:00,True,2025-03-29 02:30:00+00:00,5,2.443181818,2.556818182,bangladesh,5,trend_common
+bangladesh:384:49709,bangladesh,iub,lecture-room,2,2025-03-29 04:40:00+00:00,False,,,,,bangladesh,5,trend_common
+bangladesh:384:49723,bangladesh,iub,lecture-room,2,2025-03-29 05:50:00+00:00,True,2025-03-29 05:45:00+00:00,5,1.538461538,3.461538462,bangladesh,5,trend_common
+bangladesh:384:49739,bangladesh,iub,lecture-room,2,2025-03-29 07:10:00+00:00,True,2025-03-29 07:05:00+00:00,5,0.2631578947,4.736842105,bangladesh,5,trend_common
+bangladesh:387:49803,bangladesh,iub,lecture-room,2,2025-03-29 12:45:00+00:00,True,2025-03-29 12:40:00+00:00,5,2.872340426,2.127659574,bangladesh,5,trend_common
+bangladesh:387:49968,bangladesh,iub,lecture-room,2,2025-03-30 02:30:00+00:00,True,2025-03-30 02:25:00+00:00,5,2.594594595,2.405405405,bangladesh,5,trend_common
+bangladesh:387:50025,bangladesh,iub,lecture-room,2,2025-03-30 07:15:00+00:00,True,2025-03-30 07:10:00+00:00,5,0.9090909091,4.090909091,bangladesh,5,trend_common
+bangladesh:387:50090,bangladesh,iub,lecture-room,2,2025-03-30 12:40:00+00:00,False,,,,,bangladesh,5,trend_common
+bangladesh:387:50275,bangladesh,iub,lecture-room,2,2025-03-31 04:05:00+00:00,True,2025-03-31 04:00:00+00:00,5,2.26519337,2.73480663,bangladesh,5,trend_common
+bangladesh:387:50312,bangladesh,iub,lecture-room,2,2025-03-31 07:10:00+00:00,True,2025-03-31 07:05:00+00:00,5,3.956521739,1.043478261,bangladesh,5,trend_common
+bangladesh:387:50865,bangladesh,iub,lecture-room,2,2025-04-02 05:15:00+00:00,False,,,,,bangladesh,5,trend_common
+bangladesh:387:50927,bangladesh,iub,lecture-room,2,2025-04-02 10:25:00+00:00,True,2025-04-02 10:20:00+00:00,5,0.495049505,4.504950495,bangladesh,5,trend_common
+bangladesh:388:51110,bangladesh,iub,lecture-room,2,2025-04-03 02:15:00+00:00,True,2025-04-03 02:10:00+00:00,5,0.9004739336,4.099526066,bangladesh,5,trend_common
+bangladesh:391:51136,bangladesh,iub,lecture-room,2,2025-04-03 15:00:00+00:00,False,,,,,bangladesh,5,trend_common
+bangladesh:391:51353,bangladesh,iub,lecture-room,2,2025-04-04 02:25:00+00:00,True,2025-04-04 02:20:00+00:00,5,3.11827957,1.88172043,bangladesh,5,trend_common
+bangladesh:401:51417,bangladesh,iub,lecture-room,2,2025-04-04 12:50:00+00:00,True,2025-04-04 12:45:00+00:00,5,0.650887574,4.349112426,bangladesh,5,trend_common
+bangladesh:401:51584,bangladesh,iub,lecture-room,2,2025-04-05 02:45:00+00:00,False,,,,,bangladesh,5,trend_common
+bangladesh:401:51638,bangladesh,iub,lecture-room,2,2025-04-05 07:15:00+00:00,True,2025-04-05 07:10:00+00:00,5,1.179487179,3.820512821,bangladesh,5,trend_common
+bangladesh:401:51678,bangladesh,iub,lecture-room,2,2025-04-05 10:35:00+00:00,True,2025-04-05 10:30:00+00:00,5,3.405405405,1.594594595,bangladesh,5,trend_common
+bangladesh:401:51696,bangladesh,iub,lecture-room,2,2025-04-05 12:05:00+00:00,False,,,,,bangladesh,5,trend_common
+bangladesh:401:51703,bangladesh,iub,lecture-room,2,2025-04-05 12:40:00+00:00,False,,,,,bangladesh,5,trend_common
+bangladesh:402:51857,bangladesh,iub,lecture-room,2,2025-04-06 02:40:00+00:00,False,,,,,bangladesh,5,trend_common
+bangladesh:404:51886,bangladesh,iub,lecture-room,2,2025-04-06 05:30:00+00:00,False,,,,,bangladesh,5,trend_common
+bangladesh:404:51907,bangladesh,iub,lecture-room,2,2025-04-06 07:15:00+00:00,True,2025-04-06 07:10:00+00:00,5,0.7949790795,4.205020921,bangladesh,5,trend_common
+bangladesh:405:52167,bangladesh,iub,lecture-room,2,2025-04-07 06:10:00+00:00,True,2025-04-07 06:05:00+00:00,5,2.02020202,2.97979798,bangladesh,5,trend_common
+bangladesh:407:52192,bangladesh,iub,lecture-room,2,2025-04-07 08:45:00+00:00,True,2025-04-07 08:40:00+00:00,5,3.559322034,1.440677966,bangladesh,5,trend_common
+bangladesh:380:47384,bangladesh,iub,lecture-room,2,2025-03-19 07:30:00+00:00,True,2025-03-19 07:25:00+00:00,5,4.2,0.8,bangladesh,5,trend_original
+bangladesh:380:47641,bangladesh,iub,lecture-room,2,2025-03-20 04:55:00+00:00,False,,,,,bangladesh,5,trend_original
+bangladesh:380:47650,bangladesh,iub,lecture-room,2,2025-03-20 05:40:00+00:00,False,,,,,bangladesh,5,trend_original
+bangladesh:380:47899,bangladesh,iub,lecture-room,2,2025-03-21 02:25:00+00:00,True,2025-03-21 02:20:00+00:00,5,1.9,3.1,bangladesh,5,trend_original
+bangladesh:381:47953,bangladesh,iub,lecture-room,2,2025-03-21 07:00:00+00:00,False,,,,,bangladesh,5,trend_original
+bangladesh:382:48256,bangladesh,iub,lecture-room,2,2025-03-24 03:20:00+00:00,False,,,,,bangladesh,5,trend_original
+bangladesh:384:48299,bangladesh,iub,lecture-room,2,2025-03-24 07:10:00+00:00,False,,,,,bangladesh,5,trend_original
+bangladesh:384:48339,bangladesh,iub,lecture-room,2,2025-03-24 10:30:00+00:00,True,2025-03-24 10:25:00+00:00,5,3.7,1.3,bangladesh,5,trend_original
+bangladesh:384:48820,bangladesh,iub,lecture-room,2,2025-03-26 02:35:00+00:00,False,,,,,bangladesh,5,trend_original
+bangladesh:384:48860,bangladesh,iub,lecture-room,2,2025-03-26 05:55:00+00:00,False,,,,,bangladesh,5,trend_original
+bangladesh:384:48896,bangladesh,iub,lecture-room,2,2025-03-26 08:55:00+00:00,True,2025-03-26 08:50:00+00:00,5,3.2,1.8,bangladesh,5,trend_original
+bangladesh:384:49129,bangladesh,iub,lecture-room,2,2025-03-27 04:20:00+00:00,True,2025-03-27 04:15:00+00:00,5,4,1,bangladesh,5,trend_original
+bangladesh:384:49391,bangladesh,iub,lecture-room,2,2025-03-28 02:10:00+00:00,False,,,,,bangladesh,5,trend_original
+bangladesh:384:49451,bangladesh,iub,lecture-room,2,2025-03-28 07:10:00+00:00,True,2025-03-28 07:05:00+00:00,5,3.7,1.3,bangladesh,5,trend_original
+bangladesh:384:49684,bangladesh,iub,lecture-room,2,2025-03-29 02:35:00+00:00,True,2025-03-29 02:30:00+00:00,5,2.4,2.6,bangladesh,5,trend_original
+bangladesh:384:49709,bangladesh,iub,lecture-room,2,2025-03-29 04:40:00+00:00,False,,,,,bangladesh,5,trend_original
+bangladesh:384:49723,bangladesh,iub,lecture-room,2,2025-03-29 05:50:00+00:00,True,2025-03-29 05:45:00+00:00,5,1.5,3.5,bangladesh,5,trend_original
+bangladesh:384:49739,bangladesh,iub,lecture-room,2,2025-03-29 07:10:00+00:00,True,2025-03-29 07:05:00+00:00,5,0.3,4.7,bangladesh,5,trend_original
+bangladesh:387:49803,bangladesh,iub,lecture-room,2,2025-03-29 12:45:00+00:00,True,2025-03-29 12:40:00+00:00,5,2.9,2.1,bangladesh,5,trend_original
+bangladesh:387:49968,bangladesh,iub,lecture-room,2,2025-03-30 02:30:00+00:00,True,2025-03-30 02:25:00+00:00,5,2.6,2.4,bangladesh,5,trend_original
+bangladesh:387:50025,bangladesh,iub,lecture-room,2,2025-03-30 07:15:00+00:00,True,2025-03-30 07:10:00+00:00,5,0.9,4.1,bangladesh,5,trend_original
+bangladesh:387:50090,bangladesh,iub,lecture-room,2,2025-03-30 12:40:00+00:00,False,,,,,bangladesh,5,trend_original
+bangladesh:387:50275,bangladesh,iub,lecture-room,2,2025-03-31 04:05:00+00:00,True,2025-03-31 04:00:00+00:00,5,2.3,2.7,bangladesh,5,trend_original
+bangladesh:387:50312,bangladesh,iub,lecture-room,2,2025-03-31 07:10:00+00:00,True,2025-03-31 07:05:00+00:00,5,4,1,bangladesh,5,trend_original
+bangladesh:387:50865,bangladesh,iub,lecture-room,2,2025-04-02 05:15:00+00:00,False,,,,,bangladesh,5,trend_original
+bangladesh:387:50927,bangladesh,iub,lecture-room,2,2025-04-02 10:25:00+00:00,True,2025-04-02 10:20:00+00:00,5,0.5,4.5,bangladesh,5,trend_original
+bangladesh:388:51110,bangladesh,iub,lecture-room,2,2025-04-03 02:15:00+00:00,True,2025-04-03 02:10:00+00:00,5,0.9,4.1,bangladesh,5,trend_original
+bangladesh:391:51136,bangladesh,iub,lecture-room,2,2025-04-03 15:00:00+00:00,False,,,,,bangladesh,5,trend_original
+bangladesh:391:51353,bangladesh,iub,lecture-room,2,2025-04-04 02:25:00+00:00,True,2025-04-04 02:20:00+00:00,5,3.1,1.9,bangladesh,5,trend_original
+bangladesh:401:51417,bangladesh,iub,lecture-room,2,2025-04-04 12:50:00+00:00,True,2025-04-04 12:45:00+00:00,5,0.7,4.3,bangladesh,5,trend_original
+bangladesh:401:51584,bangladesh,iub,lecture-room,2,2025-04-05 02:45:00+00:00,False,,,,,bangladesh,5,trend_original
+bangladesh:401:51638,bangladesh,iub,lecture-room,2,2025-04-05 07:15:00+00:00,True,2025-04-05 07:10:00+00:00,5,1.2,3.8,bangladesh,5,trend_original
+bangladesh:401:51678,bangladesh,iub,lecture-room,2,2025-04-05 10:35:00+00:00,True,2025-04-05 10:30:00+00:00,5,3.4,1.6,bangladesh,5,trend_original
+bangladesh:401:51696,bangladesh,iub,lecture-room,2,2025-04-05 12:05:00+00:00,False,,,,,bangladesh,5,trend_original
+bangladesh:401:51703,bangladesh,iub,lecture-room,2,2025-04-05 12:40:00+00:00,False,,,,,bangladesh,5,trend_original
+bangladesh:402:51857,bangladesh,iub,lecture-room,2,2025-04-06 02:40:00+00:00,False,,,,,bangladesh,5,trend_original
+bangladesh:404:51886,bangladesh,iub,lecture-room,2,2025-04-06 05:30:00+00:00,False,,,,,bangladesh,5,trend_original
+bangladesh:404:51907,bangladesh,iub,lecture-room,2,2025-04-06 07:15:00+00:00,True,2025-04-06 07:10:00+00:00,5,0.8,4.2,bangladesh,5,trend_original
+bangladesh:405:52167,bangladesh,iub,lecture-room,2,2025-04-07 06:10:00+00:00,True,2025-04-07 06:05:00+00:00,5,2,3,bangladesh,5,trend_original
+bangladesh:407:52192,bangladesh,iub,lecture-room,2,2025-04-07 08:45:00+00:00,True,2025-04-07 08:40:00+00:00,5,3.6,1.4,bangladesh,5,trend_original
+bangladesh:380:47384,bangladesh,iub,lecture-room,2,2025-03-19 07:30:00+00:00,False,,,,,bangladesh,5,fixed800
+bangladesh:380:47641,bangladesh,iub,lecture-room,2,2025-03-20 04:55:00+00:00,False,,,,,bangladesh,5,fixed800
+bangladesh:380:47650,bangladesh,iub,lecture-room,2,2025-03-20 05:40:00+00:00,False,,,,,bangladesh,5,fixed800
+bangladesh:380:47899,bangladesh,iub,lecture-room,2,2025-03-21 02:25:00+00:00,False,,,,,bangladesh,5,fixed800
+bangladesh:381:47953,bangladesh,iub,lecture-room,2,2025-03-21 07:00:00+00:00,False,,,,,bangladesh,5,fixed800
+bangladesh:382:48256,bangladesh,iub,lecture-room,2,2025-03-24 03:20:00+00:00,False,,,,,bangladesh,5,fixed800
+bangladesh:384:48299,bangladesh,iub,lecture-room,2,2025-03-24 07:10:00+00:00,False,,,,,bangladesh,5,fixed800
+bangladesh:384:48339,bangladesh,iub,lecture-room,2,2025-03-24 10:30:00+00:00,True,2025-03-24 10:25:00+00:00,5,,,bangladesh,5,fixed800
+bangladesh:384:48820,bangladesh,iub,lecture-room,2,2025-03-26 02:35:00+00:00,False,,,,,bangladesh,5,fixed800
+bangladesh:384:48860,bangladesh,iub,lecture-room,2,2025-03-26 05:55:00+00:00,False,,,,,bangladesh,5,fixed800
+bangladesh:384:48896,bangladesh,iub,lecture-room,2,2025-03-26 08:55:00+00:00,False,,,,,bangladesh,5,fixed800
+bangladesh:384:49129,bangladesh,iub,lecture-room,2,2025-03-27 04:20:00+00:00,False,,,,,bangladesh,5,fixed800
+bangladesh:384:49391,bangladesh,iub,lecture-room,2,2025-03-28 02:10:00+00:00,False,,,,,bangladesh,5,fixed800
+bangladesh:384:49451,bangladesh,iub,lecture-room,2,2025-03-28 07:10:00+00:00,True,2025-03-28 07:05:00+00:00,5,,,bangladesh,5,fixed800
+bangladesh:384:49684,bangladesh,iub,lecture-room,2,2025-03-29 02:35:00+00:00,False,,,,,bangladesh,5,fixed800
+bangladesh:384:49709,bangladesh,iub,lecture-room,2,2025-03-29 04:40:00+00:00,False,,,,,bangladesh,5,fixed800
+bangladesh:384:49723,bangladesh,iub,lecture-room,2,2025-03-29 05:50:00+00:00,False,,,,,bangladesh,5,fixed800
+bangladesh:384:49739,bangladesh,iub,lecture-room,2,2025-03-29 07:10:00+00:00,False,,,,,bangladesh,5,fixed800
+bangladesh:387:49803,bangladesh,iub,lecture-room,2,2025-03-29 12:45:00+00:00,False,,,,,bangladesh,5,fixed800
+bangladesh:387:49968,bangladesh,iub,lecture-room,2,2025-03-30 02:30:00+00:00,False,,,,,bangladesh,5,fixed800
+bangladesh:387:50025,bangladesh,iub,lecture-room,2,2025-03-30 07:15:00+00:00,False,,,,,bangladesh,5,fixed800
+bangladesh:387:50090,bangladesh,iub,lecture-room,2,2025-03-30 12:40:00+00:00,False,,,,,bangladesh,5,fixed800
+bangladesh:387:50275,bangladesh,iub,lecture-room,2,2025-03-31 04:05:00+00:00,False,,,,,bangladesh,5,fixed800
+bangladesh:387:50312,bangladesh,iub,lecture-room,2,2025-03-31 07:10:00+00:00,True,2025-03-31 07:05:00+00:00,5,,,bangladesh,5,fixed800
+bangladesh:387:50865,bangladesh,iub,lecture-room,2,2025-04-02 05:15:00+00:00,False,,,,,bangladesh,5,fixed800
+bangladesh:387:50927,bangladesh,iub,lecture-room,2,2025-04-02 10:25:00+00:00,False,,,,,bangladesh,5,fixed800
+bangladesh:388:51110,bangladesh,iub,lecture-room,2,2025-04-03 02:15:00+00:00,False,,,,,bangladesh,5,fixed800
+bangladesh:391:51136,bangladesh,iub,lecture-room,2,2025-04-03 15:00:00+00:00,False,,,,,bangladesh,5,fixed800
+bangladesh:391:51353,bangladesh,iub,lecture-room,2,2025-04-04 02:25:00+00:00,False,,,,,bangladesh,5,fixed800
+bangladesh:401:51417,bangladesh,iub,lecture-room,2,2025-04-04 12:50:00+00:00,False,,,,,bangladesh,5,fixed800
+bangladesh:401:51584,bangladesh,iub,lecture-room,2,2025-04-05 02:45:00+00:00,False,,,,,bangladesh,5,fixed800
+bangladesh:401:51638,bangladesh,iub,lecture-room,2,2025-04-05 07:15:00+00:00,False,,,,,bangladesh,5,fixed800
+bangladesh:401:51678,bangladesh,iub,lecture-room,2,2025-04-05 10:35:00+00:00,False,,,,,bangladesh,5,fixed800
+bangladesh:401:51696,bangladesh,iub,lecture-room,2,2025-04-05 12:05:00+00:00,False,,,,,bangladesh,5,fixed800
+bangladesh:401:51703,bangladesh,iub,lecture-room,2,2025-04-05 12:40:00+00:00,False,,,,,bangladesh,5,fixed800
+bangladesh:402:51857,bangladesh,iub,lecture-room,2,2025-04-06 02:40:00+00:00,False,,,,,bangladesh,5,fixed800
+bangladesh:404:51886,bangladesh,iub,lecture-room,2,2025-04-06 05:30:00+00:00,False,,,,,bangladesh,5,fixed800
+bangladesh:404:51907,bangladesh,iub,lecture-room,2,2025-04-06 07:15:00+00:00,False,,,,,bangladesh,5,fixed800
+bangladesh:405:52167,bangladesh,iub,lecture-room,2,2025-04-07 06:10:00+00:00,False,,,,,bangladesh,5,fixed800
+bangladesh:407:52192,bangladesh,iub,lecture-room,2,2025-04-07 08:45:00+00:00,False,,,,,bangladesh,5,fixed800
+bangladesh:380:47384,bangladesh,iub,lecture-room,2,2025-03-19 07:30:00+00:00,False,,,,,bangladesh,5,fixed1000
+bangladesh:380:47641,bangladesh,iub,lecture-room,2,2025-03-20 04:55:00+00:00,False,,,,,bangladesh,5,fixed1000
+bangladesh:380:47650,bangladesh,iub,lecture-room,2,2025-03-20 05:40:00+00:00,False,,,,,bangladesh,5,fixed1000
+bangladesh:380:47899,bangladesh,iub,lecture-room,2,2025-03-21 02:25:00+00:00,False,,,,,bangladesh,5,fixed1000
+bangladesh:381:47953,bangladesh,iub,lecture-room,2,2025-03-21 07:00:00+00:00,False,,,,,bangladesh,5,fixed1000
+bangladesh:382:48256,bangladesh,iub,lecture-room,2,2025-03-24 03:20:00+00:00,False,,,,,bangladesh,5,fixed1000
+bangladesh:384:48299,bangladesh,iub,lecture-room,2,2025-03-24 07:10:00+00:00,False,,,,,bangladesh,5,fixed1000
+bangladesh:384:48339,bangladesh,iub,lecture-room,2,2025-03-24 10:30:00+00:00,False,,,,,bangladesh,5,fixed1000
+bangladesh:384:48820,bangladesh,iub,lecture-room,2,2025-03-26 02:35:00+00:00,False,,,,,bangladesh,5,fixed1000
+bangladesh:384:48860,bangladesh,iub,lecture-room,2,2025-03-26 05:55:00+00:00,False,,,,,bangladesh,5,fixed1000
+bangladesh:384:48896,bangladesh,iub,lecture-room,2,2025-03-26 08:55:00+00:00,False,,,,,bangladesh,5,fixed1000
+bangladesh:384:49129,bangladesh,iub,lecture-room,2,2025-03-27 04:20:00+00:00,False,,,,,bangladesh,5,fixed1000
+bangladesh:384:49391,bangladesh,iub,lecture-room,2,2025-03-28 02:10:00+00:00,False,,,,,bangladesh,5,fixed1000
+bangladesh:384:49451,bangladesh,iub,lecture-room,2,2025-03-28 07:10:00+00:00,False,,,,,bangladesh,5,fixed1000
+bangladesh:384:49684,bangladesh,iub,lecture-room,2,2025-03-29 02:35:00+00:00,False,,,,,bangladesh,5,fixed1000
+bangladesh:384:49709,bangladesh,iub,lecture-room,2,2025-03-29 04:40:00+00:00,False,,,,,bangladesh,5,fixed1000
+bangladesh:384:49723,bangladesh,iub,lecture-room,2,2025-03-29 05:50:00+00:00,False,,,,,bangladesh,5,fixed1000
+bangladesh:384:49739,bangladesh,iub,lecture-room,2,2025-03-29 07:10:00+00:00,False,,,,,bangladesh,5,fixed1000
+bangladesh:387:49803,bangladesh,iub,lecture-room,2,2025-03-29 12:45:00+00:00,False,,,,,bangladesh,5,fixed1000
+bangladesh:387:49968,bangladesh,iub,lecture-room,2,2025-03-30 02:30:00+00:00,False,,,,,bangladesh,5,fixed1000
+bangladesh:387:50025,bangladesh,iub,lecture-room,2,2025-03-30 07:15:00+00:00,False,,,,,bangladesh,5,fixed1000
+bangladesh:387:50090,bangladesh,iub,lecture-room,2,2025-03-30 12:40:00+00:00,False,,,,,bangladesh,5,fixed1000
+bangladesh:387:50275,bangladesh,iub,lecture-room,2,2025-03-31 04:05:00+00:00,False,,,,,bangladesh,5,fixed1000
+bangladesh:387:50312,bangladesh,iub,lecture-room,2,2025-03-31 07:10:00+00:00,False,,,,,bangladesh,5,fixed1000
+bangladesh:387:50865,bangladesh,iub,lecture-room,2,2025-04-02 05:15:00+00:00,False,,,,,bangladesh,5,fixed1000
+bangladesh:387:50927,bangladesh,iub,lecture-room,2,2025-04-02 10:25:00+00:00,False,,,,,bangladesh,5,fixed1000
+bangladesh:388:51110,bangladesh,iub,lecture-room,2,2025-04-03 02:15:00+00:00,False,,,,,bangladesh,5,fixed1000
+bangladesh:391:51136,bangladesh,iub,lecture-room,2,2025-04-03 15:00:00+00:00,False,,,,,bangladesh,5,fixed1000
+bangladesh:391:51353,bangladesh,iub,lecture-room,2,2025-04-04 02:25:00+00:00,False,,,,,bangladesh,5,fixed1000
+bangladesh:401:51417,bangladesh,iub,lecture-room,2,2025-04-04 12:50:00+00:00,False,,,,,bangladesh,5,fixed1000
+bangladesh:401:51584,bangladesh,iub,lecture-room,2,2025-04-05 02:45:00+00:00,False,,,,,bangladesh,5,fixed1000
+bangladesh:401:51638,bangladesh,iub,lecture-room,2,2025-04-05 07:15:00+00:00,False,,,,,bangladesh,5,fixed1000
+bangladesh:401:51678,bangladesh,iub,lecture-room,2,2025-04-05 10:35:00+00:00,False,,,,,bangladesh,5,fixed1000
+bangladesh:401:51696,bangladesh,iub,lecture-room,2,2025-04-05 12:05:00+00:00,False,,,,,bangladesh,5,fixed1000
+bangladesh:401:51703,bangladesh,iub,lecture-room,2,2025-04-05 12:40:00+00:00,False,,,,,bangladesh,5,fixed1000
+bangladesh:402:51857,bangladesh,iub,lecture-room,2,2025-04-06 02:40:00+00:00,False,,,,,bangladesh,5,fixed1000
+bangladesh:404:51886,bangladesh,iub,lecture-room,2,2025-04-06 05:30:00+00:00,False,,,,,bangladesh,5,fixed1000
+bangladesh:404:51907,bangladesh,iub,lecture-room,2,2025-04-06 07:15:00+00:00,False,,,,,bangladesh,5,fixed1000
+bangladesh:405:52167,bangladesh,iub,lecture-room,2,2025-04-07 06:10:00+00:00,False,,,,,bangladesh,5,fixed1000
+bangladesh:407:52192,bangladesh,iub,lecture-room,2,2025-04-07 08:45:00+00:00,False,,,,,bangladesh,5,fixed1000
+bangladesh:380:47384,bangladesh,iub,lecture-room,2,2025-03-19 07:30:00+00:00,False,,,,,bangladesh,5,ridge
+bangladesh:380:47641,bangladesh,iub,lecture-room,2,2025-03-20 04:55:00+00:00,False,,,,,bangladesh,5,ridge
+bangladesh:380:47650,bangladesh,iub,lecture-room,2,2025-03-20 05:40:00+00:00,True,2025-03-20 05:35:00+00:00,5,2.368031449,2.631968551,bangladesh,5,ridge
+bangladesh:380:47899,bangladesh,iub,lecture-room,2,2025-03-21 02:25:00+00:00,True,2025-03-21 02:20:00+00:00,5,2.025717987,2.974282013,bangladesh,5,ridge
+bangladesh:381:47953,bangladesh,iub,lecture-room,2,2025-03-21 07:00:00+00:00,False,,,,,bangladesh,5,ridge
+bangladesh:382:48256,bangladesh,iub,lecture-room,2,2025-03-24 03:20:00+00:00,False,,,,,bangladesh,5,ridge
+bangladesh:384:48299,bangladesh,iub,lecture-room,2,2025-03-24 07:10:00+00:00,False,,,,,bangladesh,5,ridge
+bangladesh:384:48339,bangladesh,iub,lecture-room,2,2025-03-24 10:30:00+00:00,True,2025-03-24 10:25:00+00:00,5,3.782012845,1.217987155,bangladesh,5,ridge
+bangladesh:384:48820,bangladesh,iub,lecture-room,2,2025-03-26 02:35:00+00:00,True,2025-03-26 02:30:00+00:00,5,0.4648276074,4.535172393,bangladesh,5,ridge
+bangladesh:384:48860,bangladesh,iub,lecture-room,2,2025-03-26 05:55:00+00:00,False,,,,,bangladesh,5,ridge
+bangladesh:384:48896,bangladesh,iub,lecture-room,2,2025-03-26 08:55:00+00:00,True,2025-03-26 08:50:00+00:00,5,3.856692078,1.143307922,bangladesh,5,ridge
+bangladesh:384:49129,bangladesh,iub,lecture-room,2,2025-03-27 04:20:00+00:00,False,,,,,bangladesh,5,ridge
+bangladesh:384:49391,bangladesh,iub,lecture-room,2,2025-03-28 02:10:00+00:00,False,,,,,bangladesh,5,ridge
+bangladesh:384:49451,bangladesh,iub,lecture-room,2,2025-03-28 07:10:00+00:00,True,2025-03-28 07:05:00+00:00,5,4.120421556,0.8795784444,bangladesh,5,ridge
+bangladesh:384:49684,bangladesh,iub,lecture-room,2,2025-03-29 02:35:00+00:00,True,2025-03-29 02:30:00+00:00,5,2.724624534,2.275375466,bangladesh,5,ridge
+bangladesh:384:49709,bangladesh,iub,lecture-room,2,2025-03-29 04:40:00+00:00,False,,,,,bangladesh,5,ridge
+bangladesh:384:49723,bangladesh,iub,lecture-room,2,2025-03-29 05:50:00+00:00,True,2025-03-29 05:45:00+00:00,5,1.998408176,3.001591824,bangladesh,5,ridge
+bangladesh:384:49739,bangladesh,iub,lecture-room,2,2025-03-29 07:10:00+00:00,True,2025-03-29 07:05:00+00:00,5,0.3004257777,4.699574222,bangladesh,5,ridge
+bangladesh:387:49803,bangladesh,iub,lecture-room,2,2025-03-29 12:45:00+00:00,True,2025-03-29 12:40:00+00:00,5,2.946186822,2.053813178,bangladesh,5,ridge
+bangladesh:387:49968,bangladesh,iub,lecture-room,2,2025-03-30 02:30:00+00:00,True,2025-03-30 02:25:00+00:00,5,2.793440138,2.206559862,bangladesh,5,ridge
+bangladesh:387:50025,bangladesh,iub,lecture-room,2,2025-03-30 07:15:00+00:00,True,2025-03-30 07:10:00+00:00,5,1.23068193,3.76931807,bangladesh,5,ridge
+bangladesh:387:50090,bangladesh,iub,lecture-room,2,2025-03-30 12:40:00+00:00,False,,,,,bangladesh,5,ridge
+bangladesh:387:50275,bangladesh,iub,lecture-room,2,2025-03-31 04:05:00+00:00,True,2025-03-31 04:00:00+00:00,5,2.84516276,2.15483724,bangladesh,5,ridge
+bangladesh:387:50312,bangladesh,iub,lecture-room,2,2025-03-31 07:10:00+00:00,True,2025-03-31 07:05:00+00:00,5,4.111973409,0.8880265912,bangladesh,5,ridge
+bangladesh:387:50865,bangladesh,iub,lecture-room,2,2025-04-02 05:15:00+00:00,False,,,,,bangladesh,5,ridge
+bangladesh:387:50927,bangladesh,iub,lecture-room,2,2025-04-02 10:25:00+00:00,True,2025-04-02 10:20:00+00:00,5,0.5094993013,4.490500699,bangladesh,5,ridge
+bangladesh:388:51110,bangladesh,iub,lecture-room,2,2025-04-03 02:15:00+00:00,True,2025-04-03 02:10:00+00:00,5,0.8982188877,4.101781112,bangladesh,5,ridge
+bangladesh:391:51136,bangladesh,iub,lecture-room,2,2025-04-03 15:00:00+00:00,False,,,,,bangladesh,5,ridge
+bangladesh:391:51353,bangladesh,iub,lecture-room,2,2025-04-04 02:25:00+00:00,True,2025-04-04 02:20:00+00:00,5,4.012377834,0.9876221663,bangladesh,5,ridge
+bangladesh:401:51417,bangladesh,iub,lecture-room,2,2025-04-04 12:50:00+00:00,True,2025-04-04 12:45:00+00:00,5,0.8659618271,4.134038173,bangladesh,5,ridge
+bangladesh:401:51584,bangladesh,iub,lecture-room,2,2025-04-05 02:45:00+00:00,True,2025-04-05 02:40:00+00:00,5,3.722709553,1.277290447,bangladesh,5,ridge
+bangladesh:401:51638,bangladesh,iub,lecture-room,2,2025-04-05 07:15:00+00:00,True,2025-04-05 07:10:00+00:00,5,1.565647677,3.434352323,bangladesh,5,ridge
+bangladesh:401:51678,bangladesh,iub,lecture-room,2,2025-04-05 10:35:00+00:00,True,2025-04-05 10:30:00+00:00,5,3.649964269,1.350035731,bangladesh,5,ridge
+bangladesh:401:51696,bangladesh,iub,lecture-room,2,2025-04-05 12:05:00+00:00,False,,,,,bangladesh,5,ridge
+bangladesh:401:51703,bangladesh,iub,lecture-room,2,2025-04-05 12:40:00+00:00,False,,,,,bangladesh,5,ridge
+bangladesh:402:51857,bangladesh,iub,lecture-room,2,2025-04-06 02:40:00+00:00,False,,,,,bangladesh,5,ridge
+bangladesh:404:51886,bangladesh,iub,lecture-room,2,2025-04-06 05:30:00+00:00,False,,,,,bangladesh,5,ridge
+bangladesh:404:51907,bangladesh,iub,lecture-room,2,2025-04-06 07:15:00+00:00,True,2025-04-06 07:10:00+00:00,5,0.8798753967,4.120124603,bangladesh,5,ridge
+bangladesh:405:52167,bangladesh,iub,lecture-room,2,2025-04-07 06:10:00+00:00,True,2025-04-07 06:05:00+00:00,5,1.922341691,3.077658309,bangladesh,5,ridge
+bangladesh:407:52192,bangladesh,iub,lecture-room,2,2025-04-07 08:45:00+00:00,True,2025-04-07 08:40:00+00:00,5,3.216727875,1.783272125,bangladesh,5,ridge
+bangladesh:380:47384,bangladesh,iub,lecture-room,2,2025-03-19 07:30:00+00:00,False,,,,,bangladesh,5,random_forest
+bangladesh:380:47641,bangladesh,iub,lecture-room,2,2025-03-20 04:55:00+00:00,False,,,,,bangladesh,5,random_forest
+bangladesh:380:47650,bangladesh,iub,lecture-room,2,2025-03-20 05:40:00+00:00,True,2025-03-20 05:35:00+00:00,5,1.783350612,3.216649388,bangladesh,5,random_forest
+bangladesh:380:47899,bangladesh,iub,lecture-room,2,2025-03-21 02:25:00+00:00,True,2025-03-21 02:20:00+00:00,5,1.761270911,3.238729089,bangladesh,5,random_forest
+bangladesh:381:47953,bangladesh,iub,lecture-room,2,2025-03-21 07:00:00+00:00,False,,,,,bangladesh,5,random_forest
+bangladesh:382:48256,bangladesh,iub,lecture-room,2,2025-03-24 03:20:00+00:00,False,,,,,bangladesh,5,random_forest
+bangladesh:384:48299,bangladesh,iub,lecture-room,2,2025-03-24 07:10:00+00:00,True,2025-03-24 07:05:00+00:00,5,4.200375245,0.799624755,bangladesh,5,random_forest
+bangladesh:384:48339,bangladesh,iub,lecture-room,2,2025-03-24 10:30:00+00:00,True,2025-03-24 10:25:00+00:00,5,3.580833366,1.419166634,bangladesh,5,random_forest
+bangladesh:384:48820,bangladesh,iub,lecture-room,2,2025-03-26 02:35:00+00:00,False,,,,,bangladesh,5,random_forest
+bangladesh:384:48860,bangladesh,iub,lecture-room,2,2025-03-26 05:55:00+00:00,False,,,,,bangladesh,5,random_forest
+bangladesh:384:48896,bangladesh,iub,lecture-room,2,2025-03-26 08:55:00+00:00,True,2025-03-26 08:50:00+00:00,5,3.506264217,1.493735783,bangladesh,5,random_forest
+bangladesh:384:49129,bangladesh,iub,lecture-room,2,2025-03-27 04:20:00+00:00,True,2025-03-27 04:15:00+00:00,5,3.588954305,1.411045695,bangladesh,5,random_forest
+bangladesh:384:49391,bangladesh,iub,lecture-room,2,2025-03-28 02:10:00+00:00,True,2025-03-28 02:05:00+00:00,5,1.585043064,3.414956936,bangladesh,5,random_forest
+bangladesh:384:49451,bangladesh,iub,lecture-room,2,2025-03-28 07:10:00+00:00,True,2025-03-28 07:05:00+00:00,5,3.013905102,1.986094898,bangladesh,5,random_forest
+bangladesh:384:49684,bangladesh,iub,lecture-room,2,2025-03-29 02:35:00+00:00,True,2025-03-29 02:30:00+00:00,5,2.566752223,2.433247777,bangladesh,5,random_forest
+bangladesh:384:49709,bangladesh,iub,lecture-room,2,2025-03-29 04:40:00+00:00,False,,,,,bangladesh,5,random_forest
+bangladesh:384:49723,bangladesh,iub,lecture-room,2,2025-03-29 05:50:00+00:00,False,,,,,bangladesh,5,random_forest
+bangladesh:384:49739,bangladesh,iub,lecture-room,2,2025-03-29 07:10:00+00:00,True,2025-03-29 07:05:00+00:00,5,0.2798770047,4.720122995,bangladesh,5,random_forest
+bangladesh:387:49803,bangladesh,iub,lecture-room,2,2025-03-29 12:45:00+00:00,True,2025-03-29 12:40:00+00:00,5,2.440685966,2.559314034,bangladesh,5,random_forest
+bangladesh:387:49968,bangladesh,iub,lecture-room,2,2025-03-30 02:30:00+00:00,True,2025-03-30 02:25:00+00:00,5,3.058692143,1.941307857,bangladesh,5,random_forest
+bangladesh:387:50025,bangladesh,iub,lecture-room,2,2025-03-30 07:15:00+00:00,True,2025-03-30 07:10:00+00:00,5,1.232110915,3.767889085,bangladesh,5,random_forest
+bangladesh:387:50090,bangladesh,iub,lecture-room,2,2025-03-30 12:40:00+00:00,False,,,,,bangladesh,5,random_forest
+bangladesh:387:50275,bangladesh,iub,lecture-room,2,2025-03-31 04:05:00+00:00,True,2025-03-31 04:00:00+00:00,5,2.733531806,2.266468194,bangladesh,5,random_forest
+bangladesh:387:50312,bangladesh,iub,lecture-room,2,2025-03-31 07:10:00+00:00,True,2025-03-31 07:05:00+00:00,5,3.65329265,1.34670735,bangladesh,5,random_forest
+bangladesh:387:50865,bangladesh,iub,lecture-room,2,2025-04-02 05:15:00+00:00,False,,,,,bangladesh,5,random_forest
+bangladesh:387:50927,bangladesh,iub,lecture-room,2,2025-04-02 10:25:00+00:00,True,2025-04-02 10:20:00+00:00,5,0.5924664565,4.407533544,bangladesh,5,random_forest
+bangladesh:388:51110,bangladesh,iub,lecture-room,2,2025-04-03 02:15:00+00:00,True,2025-04-03 02:10:00+00:00,5,0.7342760317,4.265723968,bangladesh,5,random_forest
+bangladesh:391:51136,bangladesh,iub,lecture-room,2,2025-04-03 15:00:00+00:00,False,,,,,bangladesh,5,random_forest
+bangladesh:391:51353,bangladesh,iub,lecture-room,2,2025-04-04 02:25:00+00:00,True,2025-04-04 02:20:00+00:00,5,3.527553565,1.472446435,bangladesh,5,random_forest
+bangladesh:401:51417,bangladesh,iub,lecture-room,2,2025-04-04 12:50:00+00:00,False,,,,,bangladesh,5,random_forest
+bangladesh:401:51584,bangladesh,iub,lecture-room,2,2025-04-05 02:45:00+00:00,False,,,,,bangladesh,5,random_forest
+bangladesh:401:51638,bangladesh,iub,lecture-room,2,2025-04-05 07:15:00+00:00,True,2025-04-05 07:10:00+00:00,5,1.520059697,3.479940303,bangladesh,5,random_forest
+bangladesh:401:51678,bangladesh,iub,lecture-room,2,2025-04-05 10:35:00+00:00,True,2025-04-05 10:30:00+00:00,5,3.418366565,1.581633435,bangladesh,5,random_forest
+bangladesh:401:51696,bangladesh,iub,lecture-room,2,2025-04-05 12:05:00+00:00,False,,,,,bangladesh,5,random_forest
+bangladesh:401:51703,bangladesh,iub,lecture-room,2,2025-04-05 12:40:00+00:00,True,2025-04-05 12:35:00+00:00,5,4.795355598,0.2046444018,bangladesh,5,random_forest
+bangladesh:402:51857,bangladesh,iub,lecture-room,2,2025-04-06 02:40:00+00:00,False,,,,,bangladesh,5,random_forest
+bangladesh:404:51886,bangladesh,iub,lecture-room,2,2025-04-06 05:30:00+00:00,False,,,,,bangladesh,5,random_forest
+bangladesh:404:51907,bangladesh,iub,lecture-room,2,2025-04-06 07:15:00+00:00,True,2025-04-06 07:10:00+00:00,5,0.7274707377,4.272529262,bangladesh,5,random_forest
+bangladesh:405:52167,bangladesh,iub,lecture-room,2,2025-04-07 06:10:00+00:00,True,2025-04-07 06:05:00+00:00,5,1.602508875,3.397491125,bangladesh,5,random_forest
+bangladesh:407:52192,bangladesh,iub,lecture-room,2,2025-04-07 08:45:00+00:00,True,2025-04-07 08:40:00+00:00,5,2.511883729,2.488116271,bangladesh,5,random_forest
+bangladesh:380:47384,bangladesh,iub,lecture-room,2,2025-03-19 07:30:00+00:00,True,2025-03-19 07:25:00+00:00,5,3.669300183,1.330699817,bangladesh,5,hist_gradient
+bangladesh:380:47641,bangladesh,iub,lecture-room,2,2025-03-20 04:55:00+00:00,False,,,,,bangladesh,5,hist_gradient
+bangladesh:380:47650,bangladesh,iub,lecture-room,2,2025-03-20 05:40:00+00:00,False,,,,,bangladesh,5,hist_gradient
+bangladesh:380:47899,bangladesh,iub,lecture-room,2,2025-03-21 02:25:00+00:00,True,2025-03-21 02:20:00+00:00,5,1.864814937,3.135185063,bangladesh,5,hist_gradient
+bangladesh:381:47953,bangladesh,iub,lecture-room,2,2025-03-21 07:00:00+00:00,False,,,,,bangladesh,5,hist_gradient
+bangladesh:382:48256,bangladesh,iub,lecture-room,2,2025-03-24 03:20:00+00:00,False,,,,,bangladesh,5,hist_gradient
+bangladesh:384:48299,bangladesh,iub,lecture-room,2,2025-03-24 07:10:00+00:00,True,2025-03-24 07:05:00+00:00,5,4.375211802,0.6247881985,bangladesh,5,hist_gradient
+bangladesh:384:48339,bangladesh,iub,lecture-room,2,2025-03-24 10:30:00+00:00,True,2025-03-24 10:25:00+00:00,5,3.538616425,1.461383575,bangladesh,5,hist_gradient
+bangladesh:384:48820,bangladesh,iub,lecture-room,2,2025-03-26 02:35:00+00:00,False,,,,,bangladesh,5,hist_gradient
+bangladesh:384:48860,bangladesh,iub,lecture-room,2,2025-03-26 05:55:00+00:00,False,,,,,bangladesh,5,hist_gradient
+bangladesh:384:48896,bangladesh,iub,lecture-room,2,2025-03-26 08:55:00+00:00,True,2025-03-26 08:50:00+00:00,5,3.05369069,1.94630931,bangladesh,5,hist_gradient
+bangladesh:384:49129,bangladesh,iub,lecture-room,2,2025-03-27 04:20:00+00:00,True,2025-03-27 04:15:00+00:00,5,2.954746487,2.045253513,bangladesh,5,hist_gradient
+bangladesh:384:49391,bangladesh,iub,lecture-room,2,2025-03-28 02:10:00+00:00,False,,,,,bangladesh,5,hist_gradient
+bangladesh:384:49451,bangladesh,iub,lecture-room,2,2025-03-28 07:10:00+00:00,True,2025-03-28 07:05:00+00:00,5,3.464802922,1.535197078,bangladesh,5,hist_gradient
+bangladesh:384:49684,bangladesh,iub,lecture-room,2,2025-03-29 02:35:00+00:00,True,2025-03-29 02:30:00+00:00,5,2.067736975,2.932263025,bangladesh,5,hist_gradient
+bangladesh:384:49709,bangladesh,iub,lecture-room,2,2025-03-29 04:40:00+00:00,False,,,,,bangladesh,5,hist_gradient
+bangladesh:384:49723,bangladesh,iub,lecture-room,2,2025-03-29 05:50:00+00:00,False,,,,,bangladesh,5,hist_gradient
+bangladesh:384:49739,bangladesh,iub,lecture-room,2,2025-03-29 07:10:00+00:00,True,2025-03-29 07:05:00+00:00,5,0.3147423331,4.685257667,bangladesh,5,hist_gradient
+bangladesh:387:49803,bangladesh,iub,lecture-room,2,2025-03-29 12:45:00+00:00,True,2025-03-29 12:40:00+00:00,5,1.509010566,3.490989434,bangladesh,5,hist_gradient
+bangladesh:387:49968,bangladesh,iub,lecture-room,2,2025-03-30 02:30:00+00:00,True,2025-03-30 02:25:00+00:00,5,2.769932541,2.230067459,bangladesh,5,hist_gradient
+bangladesh:387:50025,bangladesh,iub,lecture-room,2,2025-03-30 07:15:00+00:00,True,2025-03-30 07:10:00+00:00,5,1.08542162,3.91457838,bangladesh,5,hist_gradient
+bangladesh:387:50090,bangladesh,iub,lecture-room,2,2025-03-30 12:40:00+00:00,False,,,,,bangladesh,5,hist_gradient
+bangladesh:387:50275,bangladesh,iub,lecture-room,2,2025-03-31 04:05:00+00:00,True,2025-03-31 04:00:00+00:00,5,1.954488342,3.045511658,bangladesh,5,hist_gradient
+bangladesh:387:50312,bangladesh,iub,lecture-room,2,2025-03-31 07:10:00+00:00,True,2025-03-31 07:05:00+00:00,5,3.670769438,1.329230562,bangladesh,5,hist_gradient
+bangladesh:387:50865,bangladesh,iub,lecture-room,2,2025-04-02 05:15:00+00:00,False,,,,,bangladesh,5,hist_gradient
+bangladesh:387:50927,bangladesh,iub,lecture-room,2,2025-04-02 10:25:00+00:00,True,2025-04-02 10:20:00+00:00,5,0.5700988388,4.429901161,bangladesh,5,hist_gradient
+bangladesh:388:51110,bangladesh,iub,lecture-room,2,2025-04-03 02:15:00+00:00,True,2025-04-03 02:10:00+00:00,5,0.8529898843,4.147010116,bangladesh,5,hist_gradient
+bangladesh:391:51136,bangladesh,iub,lecture-room,2,2025-04-03 15:00:00+00:00,False,,,,,bangladesh,5,hist_gradient
+bangladesh:391:51353,bangladesh,iub,lecture-room,2,2025-04-04 02:25:00+00:00,True,2025-04-04 02:20:00+00:00,5,3.235572478,1.764427522,bangladesh,5,hist_gradient
+bangladesh:401:51417,bangladesh,iub,lecture-room,2,2025-04-04 12:50:00+00:00,False,,,,,bangladesh,5,hist_gradient
+bangladesh:401:51584,bangladesh,iub,lecture-room,2,2025-04-05 02:45:00+00:00,False,,,,,bangladesh,5,hist_gradient
+bangladesh:401:51638,bangladesh,iub,lecture-room,2,2025-04-05 07:15:00+00:00,False,,,,,bangladesh,5,hist_gradient
+bangladesh:401:51678,bangladesh,iub,lecture-room,2,2025-04-05 10:35:00+00:00,True,2025-04-05 10:30:00+00:00,5,3.111363798,1.888636202,bangladesh,5,hist_gradient
+bangladesh:401:51696,bangladesh,iub,lecture-room,2,2025-04-05 12:05:00+00:00,False,,,,,bangladesh,5,hist_gradient
+bangladesh:401:51703,bangladesh,iub,lecture-room,2,2025-04-05 12:40:00+00:00,True,2025-04-05 12:35:00+00:00,5,4.103353296,0.8966467042,bangladesh,5,hist_gradient
+bangladesh:402:51857,bangladesh,iub,lecture-room,2,2025-04-06 02:40:00+00:00,False,,,,,bangladesh,5,hist_gradient
+bangladesh:404:51886,bangladesh,iub,lecture-room,2,2025-04-06 05:30:00+00:00,False,,,,,bangladesh,5,hist_gradient
+bangladesh:404:51907,bangladesh,iub,lecture-room,2,2025-04-06 07:15:00+00:00,True,2025-04-06 07:10:00+00:00,5,0.8105186187,4.189481381,bangladesh,5,hist_gradient
+bangladesh:405:52167,bangladesh,iub,lecture-room,2,2025-04-07 06:10:00+00:00,True,2025-04-07 06:05:00+00:00,5,1.263504358,3.736495642,bangladesh,5,hist_gradient
+bangladesh:407:52192,bangladesh,iub,lecture-room,2,2025-04-07 08:45:00+00:00,True,2025-04-07 08:40:00+00:00,5,2.161604013,2.838395987,bangladesh,5,hist_gradient
+bangladesh:380:47384,bangladesh,iub,lecture-room,2,2025-03-19 07:30:00+00:00,False,,,,,bangladesh,5,xgboost
+bangladesh:380:47641,bangladesh,iub,lecture-room,2,2025-03-20 04:55:00+00:00,False,,,,,bangladesh,5,xgboost
+bangladesh:380:47650,bangladesh,iub,lecture-room,2,2025-03-20 05:40:00+00:00,False,,,,,bangladesh,5,xgboost
+bangladesh:380:47899,bangladesh,iub,lecture-room,2,2025-03-21 02:25:00+00:00,True,2025-03-21 02:20:00+00:00,5,1.838192136,3.161807864,bangladesh,5,xgboost
+bangladesh:381:47953,bangladesh,iub,lecture-room,2,2025-03-21 07:00:00+00:00,False,,,,,bangladesh,5,xgboost
+bangladesh:382:48256,bangladesh,iub,lecture-room,2,2025-03-24 03:20:00+00:00,False,,,,,bangladesh,5,xgboost
+bangladesh:384:48299,bangladesh,iub,lecture-room,2,2025-03-24 07:10:00+00:00,True,2025-03-24 07:05:00+00:00,5,4.544801723,0.4551982765,bangladesh,5,xgboost
+bangladesh:384:48339,bangladesh,iub,lecture-room,2,2025-03-24 10:30:00+00:00,True,2025-03-24 10:25:00+00:00,5,3.073848626,1.926151374,bangladesh,5,xgboost
+bangladesh:384:48820,bangladesh,iub,lecture-room,2,2025-03-26 02:35:00+00:00,False,,,,,bangladesh,5,xgboost
+bangladesh:384:48860,bangladesh,iub,lecture-room,2,2025-03-26 05:55:00+00:00,False,,,,,bangladesh,5,xgboost
+bangladesh:384:48896,bangladesh,iub,lecture-room,2,2025-03-26 08:55:00+00:00,True,2025-03-26 08:50:00+00:00,5,3.035224462,1.964775538,bangladesh,5,xgboost
+bangladesh:384:49129,bangladesh,iub,lecture-room,2,2025-03-27 04:20:00+00:00,True,2025-03-27 04:15:00+00:00,5,3.679827303,1.320172697,bangladesh,5,xgboost
+bangladesh:384:49391,bangladesh,iub,lecture-room,2,2025-03-28 02:10:00+00:00,False,,,,,bangladesh,5,xgboost
+bangladesh:384:49451,bangladesh,iub,lecture-room,2,2025-03-28 07:10:00+00:00,True,2025-03-28 07:05:00+00:00,5,3.633197872,1.366802128,bangladesh,5,xgboost
+bangladesh:384:49684,bangladesh,iub,lecture-room,2,2025-03-29 02:35:00+00:00,True,2025-03-29 02:30:00+00:00,5,1.854465012,3.145534988,bangladesh,5,xgboost
+bangladesh:384:49709,bangladesh,iub,lecture-room,2,2025-03-29 04:40:00+00:00,False,,,,,bangladesh,5,xgboost
+bangladesh:384:49723,bangladesh,iub,lecture-room,2,2025-03-29 05:50:00+00:00,False,,,,,bangladesh,5,xgboost
+bangladesh:384:49739,bangladesh,iub,lecture-room,2,2025-03-29 07:10:00+00:00,True,2025-03-29 07:05:00+00:00,5,0.3151411634,4.684858837,bangladesh,5,xgboost
+bangladesh:387:49803,bangladesh,iub,lecture-room,2,2025-03-29 12:45:00+00:00,True,2025-03-29 12:40:00+00:00,5,1.862686808,3.137313192,bangladesh,5,xgboost
+bangladesh:387:49968,bangladesh,iub,lecture-room,2,2025-03-30 02:30:00+00:00,True,2025-03-30 02:25:00+00:00,5,2.250889557,2.749110443,bangladesh,5,xgboost
+bangladesh:387:50025,bangladesh,iub,lecture-room,2,2025-03-30 07:15:00+00:00,True,2025-03-30 07:10:00+00:00,5,0.9844804919,4.015519508,bangladesh,5,xgboost
+bangladesh:387:50090,bangladesh,iub,lecture-room,2,2025-03-30 12:40:00+00:00,False,,,,,bangladesh,5,xgboost
+bangladesh:387:50275,bangladesh,iub,lecture-room,2,2025-03-31 04:05:00+00:00,True,2025-03-31 04:00:00+00:00,5,1.834151371,3.165848629,bangladesh,5,xgboost
+bangladesh:387:50312,bangladesh,iub,lecture-room,2,2025-03-31 07:10:00+00:00,True,2025-03-31 07:05:00+00:00,5,3.320372038,1.679627962,bangladesh,5,xgboost
+bangladesh:387:50865,bangladesh,iub,lecture-room,2,2025-04-02 05:15:00+00:00,False,,,,,bangladesh,5,xgboost
+bangladesh:387:50927,bangladesh,iub,lecture-room,2,2025-04-02 10:25:00+00:00,True,2025-04-02 10:20:00+00:00,5,0.6041084091,4.395891591,bangladesh,5,xgboost
+bangladesh:388:51110,bangladesh,iub,lecture-room,2,2025-04-03 02:15:00+00:00,True,2025-04-03 02:10:00+00:00,5,0.7872954725,4.212704527,bangladesh,5,xgboost
+bangladesh:391:51136,bangladesh,iub,lecture-room,2,2025-04-03 15:00:00+00:00,False,,,,,bangladesh,5,xgboost
+bangladesh:391:51353,bangladesh,iub,lecture-room,2,2025-04-04 02:25:00+00:00,True,2025-04-04 02:20:00+00:00,5,2.547547762,2.452452238,bangladesh,5,xgboost
+bangladesh:401:51417,bangladesh,iub,lecture-room,2,2025-04-04 12:50:00+00:00,True,2025-04-04 12:45:00+00:00,5,0.7569599965,4.243040003,bangladesh,5,xgboost
+bangladesh:401:51584,bangladesh,iub,lecture-room,2,2025-04-05 02:45:00+00:00,False,,,,,bangladesh,5,xgboost
+bangladesh:401:51638,bangladesh,iub,lecture-room,2,2025-04-05 07:15:00+00:00,False,,,,,bangladesh,5,xgboost
+bangladesh:401:51678,bangladesh,iub,lecture-room,2,2025-04-05 10:35:00+00:00,True,2025-04-05 10:30:00+00:00,5,3.002066154,1.997933846,bangladesh,5,xgboost
+bangladesh:401:51696,bangladesh,iub,lecture-room,2,2025-04-05 12:05:00+00:00,False,,,,,bangladesh,5,xgboost
+bangladesh:401:51703,bangladesh,iub,lecture-room,2,2025-04-05 12:40:00+00:00,False,,,,,bangladesh,5,xgboost
+bangladesh:402:51857,bangladesh,iub,lecture-room,2,2025-04-06 02:40:00+00:00,False,,,,,bangladesh,5,xgboost
+bangladesh:404:51886,bangladesh,iub,lecture-room,2,2025-04-06 05:30:00+00:00,False,,,,,bangladesh,5,xgboost
+bangladesh:404:51907,bangladesh,iub,lecture-room,2,2025-04-06 07:15:00+00:00,True,2025-04-06 07:10:00+00:00,5,0.8057273899,4.19427261,bangladesh,5,xgboost
+bangladesh:405:52167,bangladesh,iub,lecture-room,2,2025-04-07 06:10:00+00:00,True,2025-04-07 06:05:00+00:00,5,1.718546117,3.281453883,bangladesh,5,xgboost
+bangladesh:407:52192,bangladesh,iub,lecture-room,2,2025-04-07 08:45:00+00:00,True,2025-04-07 08:40:00+00:00,5,2.393645219,2.606354781,bangladesh,5,xgboost
+bangladesh:380:47384,bangladesh,iub,lecture-room,2,2025-03-19 07:30:00+00:00,False,,,,,bangladesh,10,persistence
+bangladesh:380:47641,bangladesh,iub,lecture-room,2,2025-03-20 04:55:00+00:00,False,,,,,bangladesh,10,persistence
+bangladesh:380:47650,bangladesh,iub,lecture-room,2,2025-03-20 05:40:00+00:00,False,,,,,bangladesh,10,persistence
+bangladesh:380:47899,bangladesh,iub,lecture-room,2,2025-03-21 02:25:00+00:00,False,,,,,bangladesh,10,persistence
+bangladesh:381:47953,bangladesh,iub,lecture-room,2,2025-03-21 07:00:00+00:00,False,,,,,bangladesh,10,persistence
+bangladesh:382:48256,bangladesh,iub,lecture-room,2,2025-03-24 03:20:00+00:00,False,,,,,bangladesh,10,persistence
+bangladesh:384:48299,bangladesh,iub,lecture-room,2,2025-03-24 07:10:00+00:00,False,,,,,bangladesh,10,persistence
+bangladesh:384:48339,bangladesh,iub,lecture-room,2,2025-03-24 10:30:00+00:00,False,,,,,bangladesh,10,persistence
+bangladesh:384:48820,bangladesh,iub,lecture-room,2,2025-03-26 02:35:00+00:00,False,,,,,bangladesh,10,persistence
+bangladesh:384:48860,bangladesh,iub,lecture-room,2,2025-03-26 05:55:00+00:00,False,,,,,bangladesh,10,persistence
+bangladesh:384:48896,bangladesh,iub,lecture-room,2,2025-03-26 08:55:00+00:00,False,,,,,bangladesh,10,persistence
+bangladesh:384:49129,bangladesh,iub,lecture-room,2,2025-03-27 04:20:00+00:00,False,,,,,bangladesh,10,persistence
+bangladesh:384:49391,bangladesh,iub,lecture-room,2,2025-03-28 02:10:00+00:00,False,,,,,bangladesh,10,persistence
+bangladesh:384:49451,bangladesh,iub,lecture-room,2,2025-03-28 07:10:00+00:00,False,,,,,bangladesh,10,persistence
+bangladesh:384:49684,bangladesh,iub,lecture-room,2,2025-03-29 02:35:00+00:00,False,,,,,bangladesh,10,persistence
+bangladesh:384:49709,bangladesh,iub,lecture-room,2,2025-03-29 04:40:00+00:00,False,,,,,bangladesh,10,persistence
+bangladesh:384:49723,bangladesh,iub,lecture-room,2,2025-03-29 05:50:00+00:00,False,,,,,bangladesh,10,persistence
+bangladesh:384:49739,bangladesh,iub,lecture-room,2,2025-03-29 07:10:00+00:00,False,,,,,bangladesh,10,persistence
+bangladesh:387:49803,bangladesh,iub,lecture-room,2,2025-03-29 12:45:00+00:00,False,,,,,bangladesh,10,persistence
+bangladesh:387:49968,bangladesh,iub,lecture-room,2,2025-03-30 02:30:00+00:00,False,,,,,bangladesh,10,persistence
+bangladesh:387:50025,bangladesh,iub,lecture-room,2,2025-03-30 07:15:00+00:00,False,,,,,bangladesh,10,persistence
+bangladesh:387:50090,bangladesh,iub,lecture-room,2,2025-03-30 12:40:00+00:00,False,,,,,bangladesh,10,persistence
+bangladesh:387:50275,bangladesh,iub,lecture-room,2,2025-03-31 04:05:00+00:00,False,,,,,bangladesh,10,persistence
+bangladesh:387:50312,bangladesh,iub,lecture-room,2,2025-03-31 07:10:00+00:00,False,,,,,bangladesh,10,persistence
+bangladesh:387:50865,bangladesh,iub,lecture-room,2,2025-04-02 05:15:00+00:00,False,,,,,bangladesh,10,persistence
+bangladesh:387:50927,bangladesh,iub,lecture-room,2,2025-04-02 10:25:00+00:00,False,,,,,bangladesh,10,persistence
+bangladesh:388:51110,bangladesh,iub,lecture-room,2,2025-04-03 02:15:00+00:00,False,,,,,bangladesh,10,persistence
+bangladesh:391:51136,bangladesh,iub,lecture-room,2,2025-04-03 15:00:00+00:00,False,,,,,bangladesh,10,persistence
+bangladesh:391:51353,bangladesh,iub,lecture-room,2,2025-04-04 02:25:00+00:00,False,,,,,bangladesh,10,persistence
+bangladesh:401:51417,bangladesh,iub,lecture-room,2,2025-04-04 12:50:00+00:00,False,,,,,bangladesh,10,persistence
+bangladesh:401:51584,bangladesh,iub,lecture-room,2,2025-04-05 02:45:00+00:00,False,,,,,bangladesh,10,persistence
+bangladesh:401:51638,bangladesh,iub,lecture-room,2,2025-04-05 07:15:00+00:00,False,,,,,bangladesh,10,persistence
+bangladesh:401:51678,bangladesh,iub,lecture-room,2,2025-04-05 10:35:00+00:00,False,,,,,bangladesh,10,persistence
+bangladesh:401:51696,bangladesh,iub,lecture-room,2,2025-04-05 12:05:00+00:00,False,,,,,bangladesh,10,persistence
+bangladesh:401:51703,bangladesh,iub,lecture-room,2,2025-04-05 12:40:00+00:00,False,,,,,bangladesh,10,persistence
+bangladesh:402:51857,bangladesh,iub,lecture-room,2,2025-04-06 02:40:00+00:00,False,,,,,bangladesh,10,persistence
+bangladesh:404:51886,bangladesh,iub,lecture-room,2,2025-04-06 05:30:00+00:00,False,,,,,bangladesh,10,persistence
+bangladesh:404:51907,bangladesh,iub,lecture-room,2,2025-04-06 07:15:00+00:00,False,,,,,bangladesh,10,persistence
+bangladesh:405:52167,bangladesh,iub,lecture-room,2,2025-04-07 06:10:00+00:00,False,,,,,bangladesh,10,persistence
+bangladesh:407:52192,bangladesh,iub,lecture-room,2,2025-04-07 08:45:00+00:00,False,,,,,bangladesh,10,persistence
+bangladesh:380:47384,bangladesh,iub,lecture-room,2,2025-03-19 07:30:00+00:00,True,2025-03-19 07:25:00+00:00,5,4.158415842,0.8415841584,bangladesh,10,trend_common
+bangladesh:380:47641,bangladesh,iub,lecture-room,2,2025-03-20 04:55:00+00:00,False,,,,,bangladesh,10,trend_common
+bangladesh:380:47650,bangladesh,iub,lecture-room,2,2025-03-20 05:40:00+00:00,True,2025-03-20 05:30:00+00:00,10,4.695652174,5.304347826,bangladesh,10,trend_common
+bangladesh:380:47899,bangladesh,iub,lecture-room,2,2025-03-21 02:25:00+00:00,True,2025-03-21 02:15:00+00:00,10,7.382198953,2.617801047,bangladesh,10,trend_common
+bangladesh:381:47953,bangladesh,iub,lecture-room,2,2025-03-21 07:00:00+00:00,False,,,,,bangladesh,10,trend_common
+bangladesh:382:48256,bangladesh,iub,lecture-room,2,2025-03-24 03:20:00+00:00,False,,,,,bangladesh,10,trend_common
+bangladesh:384:48299,bangladesh,iub,lecture-room,2,2025-03-24 07:10:00+00:00,True,2025-03-24 07:05:00+00:00,5,5.266272189,0.2662721893,bangladesh,10,trend_common
+bangladesh:384:48339,bangladesh,iub,lecture-room,2,2025-03-24 10:30:00+00:00,True,2025-03-24 10:25:00+00:00,5,3.708333333,1.291666667,bangladesh,10,trend_common
+bangladesh:384:48820,bangladesh,iub,lecture-room,2,2025-03-26 02:35:00+00:00,False,,,,,bangladesh,10,trend_common
+bangladesh:384:48860,bangladesh,iub,lecture-room,2,2025-03-26 05:55:00+00:00,True,2025-03-26 05:45:00+00:00,10,6.054421769,3.945578231,bangladesh,10,trend_common
+bangladesh:384:48896,bangladesh,iub,lecture-room,2,2025-03-26 08:55:00+00:00,True,2025-03-26 08:45:00+00:00,10,7.621621622,2.378378378,bangladesh,10,trend_common
+bangladesh:384:49129,bangladesh,iub,lecture-room,2,2025-03-27 04:20:00+00:00,True,2025-03-27 04:15:00+00:00,5,3.977272727,1.022727273,bangladesh,10,trend_common
+bangladesh:384:49391,bangladesh,iub,lecture-room,2,2025-03-28 02:10:00+00:00,True,2025-03-28 02:00:00+00:00,10,4.6484375,5.3515625,bangladesh,10,trend_common
+bangladesh:384:49451,bangladesh,iub,lecture-room,2,2025-03-28 07:10:00+00:00,True,2025-03-28 07:05:00+00:00,5,3.75,1.25,bangladesh,10,trend_common
+bangladesh:384:49684,bangladesh,iub,lecture-room,2,2025-03-29 02:35:00+00:00,True,2025-03-29 02:25:00+00:00,10,9.379310345,0.6206896552,bangladesh,10,trend_common
+bangladesh:384:49709,bangladesh,iub,lecture-room,2,2025-03-29 04:40:00+00:00,False,,,,,bangladesh,10,trend_common
+bangladesh:384:49723,bangladesh,iub,lecture-room,2,2025-03-29 05:50:00+00:00,True,2025-03-29 05:40:00+00:00,10,5.737704918,4.262295082,bangladesh,10,trend_common
+bangladesh:384:49739,bangladesh,iub,lecture-room,2,2025-03-29 07:10:00+00:00,True,2025-03-29 07:00:00+00:00,10,7.194570136,2.805429864,bangladesh,10,trend_common
+bangladesh:387:49803,bangladesh,iub,lecture-room,2,2025-03-29 12:45:00+00:00,True,2025-03-29 12:40:00+00:00,5,2.872340426,2.127659574,bangladesh,10,trend_common
+bangladesh:387:49968,bangladesh,iub,lecture-room,2,2025-03-30 02:30:00+00:00,True,2025-03-30 02:20:00+00:00,10,6.601941748,3.398058252,bangladesh,10,trend_common
+bangladesh:387:50025,bangladesh,iub,lecture-room,2,2025-03-30 07:15:00+00:00,True,2025-03-30 07:05:00+00:00,10,7.197452229,2.802547771,bangladesh,10,trend_common
+bangladesh:387:50090,bangladesh,iub,lecture-room,2,2025-03-30 12:40:00+00:00,True,2025-03-30 12:35:00+00:00,5,10,5,bangladesh,10,trend_common
+bangladesh:387:50275,bangladesh,iub,lecture-room,2,2025-03-31 04:05:00+00:00,True,2025-03-31 03:55:00+00:00,10,6.284153005,3.715846995,bangladesh,10,trend_common
+bangladesh:387:50312,bangladesh,iub,lecture-room,2,2025-03-31 07:10:00+00:00,True,2025-03-31 07:05:00+00:00,5,3.956521739,1.043478261,bangladesh,10,trend_common
+bangladesh:387:50865,bangladesh,iub,lecture-room,2,2025-04-02 05:15:00+00:00,False,,,,,bangladesh,10,trend_common
+bangladesh:387:50927,bangladesh,iub,lecture-room,2,2025-04-02 10:25:00+00:00,True,2025-04-02 10:15:00+00:00,10,9.086538462,0.9134615385,bangladesh,10,trend_common
+bangladesh:388:51110,bangladesh,iub,lecture-room,2,2025-04-03 02:15:00+00:00,True,2025-04-03 02:05:00+00:00,10,6.782178218,3.217821782,bangladesh,10,trend_common
+bangladesh:391:51136,bangladesh,iub,lecture-room,2,2025-04-03 15:00:00+00:00,False,,,,,bangladesh,10,trend_common
+bangladesh:391:51353,bangladesh,iub,lecture-room,2,2025-04-04 02:25:00+00:00,True,2025-04-04 02:15:00+00:00,10,6.116504854,3.883495146,bangladesh,10,trend_common
+bangladesh:401:51417,bangladesh,iub,lecture-room,2,2025-04-04 12:50:00+00:00,True,2025-04-04 12:40:00+00:00,10,5.25974026,4.74025974,bangladesh,10,trend_common
+bangladesh:401:51584,bangladesh,iub,lecture-room,2,2025-04-05 02:45:00+00:00,False,,,,,bangladesh,10,trend_common
+bangladesh:401:51638,bangladesh,iub,lecture-room,2,2025-04-05 07:15:00+00:00,True,2025-04-05 07:05:00+00:00,10,6.603773585,3.396226415,bangladesh,10,trend_common
+bangladesh:401:51678,bangladesh,iub,lecture-room,2,2025-04-05 10:35:00+00:00,True,2025-04-05 10:25:00+00:00,10,7.524752475,2.475247525,bangladesh,10,trend_common
+bangladesh:401:51696,bangladesh,iub,lecture-room,2,2025-04-05 12:05:00+00:00,False,,,,,bangladesh,10,trend_common
+bangladesh:401:51703,bangladesh,iub,lecture-room,2,2025-04-05 12:40:00+00:00,True,2025-04-05 12:35:00+00:00,5,9,4,bangladesh,10,trend_common
+bangladesh:402:51857,bangladesh,iub,lecture-room,2,2025-04-06 02:40:00+00:00,True,2025-04-06 02:30:00+00:00,10,4.736842105,5.263157895,bangladesh,10,trend_common
+bangladesh:404:51886,bangladesh,iub,lecture-room,2,2025-04-06 05:30:00+00:00,True,2025-04-06 05:25:00+00:00,5,6.88,1.88,bangladesh,10,trend_common
+bangladesh:404:51907,bangladesh,iub,lecture-room,2,2025-04-06 07:15:00+00:00,True,2025-04-06 07:10:00+00:00,5,0.7949790795,4.205020921,bangladesh,10,trend_common
+bangladesh:405:52167,bangladesh,iub,lecture-room,2,2025-04-07 06:10:00+00:00,False,,,,,bangladesh,10,trend_common
+bangladesh:407:52192,bangladesh,iub,lecture-room,2,2025-04-07 08:45:00+00:00,True,2025-04-07 08:40:00+00:00,5,3.559322034,1.440677966,bangladesh,10,trend_common
+bangladesh:380:47384,bangladesh,iub,lecture-room,2,2025-03-19 07:30:00+00:00,True,2025-03-19 07:25:00+00:00,5,4.2,0.8,bangladesh,10,trend_original
+bangladesh:380:47641,bangladesh,iub,lecture-room,2,2025-03-20 04:55:00+00:00,False,,,,,bangladesh,10,trend_original
+bangladesh:380:47650,bangladesh,iub,lecture-room,2,2025-03-20 05:40:00+00:00,True,2025-03-20 05:30:00+00:00,10,4.7,5.3,bangladesh,10,trend_original
+bangladesh:380:47899,bangladesh,iub,lecture-room,2,2025-03-21 02:25:00+00:00,True,2025-03-21 02:15:00+00:00,10,7.4,2.6,bangladesh,10,trend_original
+bangladesh:381:47953,bangladesh,iub,lecture-room,2,2025-03-21 07:00:00+00:00,False,,,,,bangladesh,10,trend_original
+bangladesh:382:48256,bangladesh,iub,lecture-room,2,2025-03-24 03:20:00+00:00,False,,,,,bangladesh,10,trend_original
+bangladesh:384:48299,bangladesh,iub,lecture-room,2,2025-03-24 07:10:00+00:00,True,2025-03-24 07:05:00+00:00,5,5.3,0.3,bangladesh,10,trend_original
+bangladesh:384:48339,bangladesh,iub,lecture-room,2,2025-03-24 10:30:00+00:00,True,2025-03-24 10:25:00+00:00,5,3.7,1.3,bangladesh,10,trend_original
+bangladesh:384:48820,bangladesh,iub,lecture-room,2,2025-03-26 02:35:00+00:00,False,,,,,bangladesh,10,trend_original
+bangladesh:384:48860,bangladesh,iub,lecture-room,2,2025-03-26 05:55:00+00:00,True,2025-03-26 05:45:00+00:00,10,6.1,3.9,bangladesh,10,trend_original
+bangladesh:384:48896,bangladesh,iub,lecture-room,2,2025-03-26 08:55:00+00:00,True,2025-03-26 08:45:00+00:00,10,7.6,2.4,bangladesh,10,trend_original
+bangladesh:384:49129,bangladesh,iub,lecture-room,2,2025-03-27 04:20:00+00:00,True,2025-03-27 04:15:00+00:00,5,4,1,bangladesh,10,trend_original
+bangladesh:384:49391,bangladesh,iub,lecture-room,2,2025-03-28 02:10:00+00:00,True,2025-03-28 02:00:00+00:00,10,4.6,5.4,bangladesh,10,trend_original
+bangladesh:384:49451,bangladesh,iub,lecture-room,2,2025-03-28 07:10:00+00:00,True,2025-03-28 07:05:00+00:00,5,3.7,1.3,bangladesh,10,trend_original
+bangladesh:384:49684,bangladesh,iub,lecture-room,2,2025-03-29 02:35:00+00:00,True,2025-03-29 02:25:00+00:00,10,9.4,0.6,bangladesh,10,trend_original
+bangladesh:384:49709,bangladesh,iub,lecture-room,2,2025-03-29 04:40:00+00:00,False,,,,,bangladesh,10,trend_original
+bangladesh:384:49723,bangladesh,iub,lecture-room,2,2025-03-29 05:50:00+00:00,True,2025-03-29 05:40:00+00:00,10,5.7,4.3,bangladesh,10,trend_original
+bangladesh:384:49739,bangladesh,iub,lecture-room,2,2025-03-29 07:10:00+00:00,True,2025-03-29 07:00:00+00:00,10,7.2,2.8,bangladesh,10,trend_original
+bangladesh:387:49803,bangladesh,iub,lecture-room,2,2025-03-29 12:45:00+00:00,True,2025-03-29 12:40:00+00:00,5,2.9,2.1,bangladesh,10,trend_original
+bangladesh:387:49968,bangladesh,iub,lecture-room,2,2025-03-30 02:30:00+00:00,True,2025-03-30 02:20:00+00:00,10,6.6,3.4,bangladesh,10,trend_original
+bangladesh:387:50025,bangladesh,iub,lecture-room,2,2025-03-30 07:15:00+00:00,True,2025-03-30 07:05:00+00:00,10,7.2,2.8,bangladesh,10,trend_original
+bangladesh:387:50090,bangladesh,iub,lecture-room,2,2025-03-30 12:40:00+00:00,True,2025-03-30 12:35:00+00:00,5,10,5,bangladesh,10,trend_original
+bangladesh:387:50275,bangladesh,iub,lecture-room,2,2025-03-31 04:05:00+00:00,True,2025-03-31 03:55:00+00:00,10,6.3,3.7,bangladesh,10,trend_original
+bangladesh:387:50312,bangladesh,iub,lecture-room,2,2025-03-31 07:10:00+00:00,True,2025-03-31 07:05:00+00:00,5,4,1,bangladesh,10,trend_original
+bangladesh:387:50865,bangladesh,iub,lecture-room,2,2025-04-02 05:15:00+00:00,False,,,,,bangladesh,10,trend_original
+bangladesh:387:50927,bangladesh,iub,lecture-room,2,2025-04-02 10:25:00+00:00,True,2025-04-02 10:15:00+00:00,10,9.1,0.9,bangladesh,10,trend_original
+bangladesh:388:51110,bangladesh,iub,lecture-room,2,2025-04-03 02:15:00+00:00,True,2025-04-03 02:05:00+00:00,10,6.8,3.2,bangladesh,10,trend_original
+bangladesh:391:51136,bangladesh,iub,lecture-room,2,2025-04-03 15:00:00+00:00,False,,,,,bangladesh,10,trend_original
+bangladesh:391:51353,bangladesh,iub,lecture-room,2,2025-04-04 02:25:00+00:00,True,2025-04-04 02:15:00+00:00,10,6.1,3.9,bangladesh,10,trend_original
+bangladesh:401:51417,bangladesh,iub,lecture-room,2,2025-04-04 12:50:00+00:00,True,2025-04-04 12:40:00+00:00,10,5.3,4.7,bangladesh,10,trend_original
+bangladesh:401:51584,bangladesh,iub,lecture-room,2,2025-04-05 02:45:00+00:00,False,,,,,bangladesh,10,trend_original
+bangladesh:401:51638,bangladesh,iub,lecture-room,2,2025-04-05 07:15:00+00:00,True,2025-04-05 07:05:00+00:00,10,6.6,3.4,bangladesh,10,trend_original
+bangladesh:401:51678,bangladesh,iub,lecture-room,2,2025-04-05 10:35:00+00:00,True,2025-04-05 10:25:00+00:00,10,7.5,2.5,bangladesh,10,trend_original
+bangladesh:401:51696,bangladesh,iub,lecture-room,2,2025-04-05 12:05:00+00:00,False,,,,,bangladesh,10,trend_original
+bangladesh:401:51703,bangladesh,iub,lecture-room,2,2025-04-05 12:40:00+00:00,True,2025-04-05 12:35:00+00:00,5,9,4,bangladesh,10,trend_original
+bangladesh:402:51857,bangladesh,iub,lecture-room,2,2025-04-06 02:40:00+00:00,True,2025-04-06 02:30:00+00:00,10,4.7,5.3,bangladesh,10,trend_original
+bangladesh:404:51886,bangladesh,iub,lecture-room,2,2025-04-06 05:30:00+00:00,True,2025-04-06 05:25:00+00:00,5,6.9,1.9,bangladesh,10,trend_original
+bangladesh:404:51907,bangladesh,iub,lecture-room,2,2025-04-06 07:15:00+00:00,True,2025-04-06 07:10:00+00:00,5,0.8,4.2,bangladesh,10,trend_original
+bangladesh:405:52167,bangladesh,iub,lecture-room,2,2025-04-07 06:10:00+00:00,False,,,,,bangladesh,10,trend_original
+bangladesh:407:52192,bangladesh,iub,lecture-room,2,2025-04-07 08:45:00+00:00,True,2025-04-07 08:40:00+00:00,5,3.6,1.4,bangladesh,10,trend_original
+bangladesh:380:47384,bangladesh,iub,lecture-room,2,2025-03-19 07:30:00+00:00,False,,,,,bangladesh,10,fixed800
+bangladesh:380:47641,bangladesh,iub,lecture-room,2,2025-03-20 04:55:00+00:00,False,,,,,bangladesh,10,fixed800
+bangladesh:380:47650,bangladesh,iub,lecture-room,2,2025-03-20 05:40:00+00:00,False,,,,,bangladesh,10,fixed800
+bangladesh:380:47899,bangladesh,iub,lecture-room,2,2025-03-21 02:25:00+00:00,True,2025-03-21 02:15:00+00:00,10,,,bangladesh,10,fixed800
+bangladesh:381:47953,bangladesh,iub,lecture-room,2,2025-03-21 07:00:00+00:00,False,,,,,bangladesh,10,fixed800
+bangladesh:382:48256,bangladesh,iub,lecture-room,2,2025-03-24 03:20:00+00:00,False,,,,,bangladesh,10,fixed800
+bangladesh:384:48299,bangladesh,iub,lecture-room,2,2025-03-24 07:10:00+00:00,True,2025-03-24 07:00:00+00:00,10,,,bangladesh,10,fixed800
+bangladesh:384:48339,bangladesh,iub,lecture-room,2,2025-03-24 10:30:00+00:00,True,2025-03-24 10:25:00+00:00,5,,,bangladesh,10,fixed800
+bangladesh:384:48820,bangladesh,iub,lecture-room,2,2025-03-26 02:35:00+00:00,False,,,,,bangladesh,10,fixed800
+bangladesh:384:48860,bangladesh,iub,lecture-room,2,2025-03-26 05:55:00+00:00,False,,,,,bangladesh,10,fixed800
+bangladesh:384:48896,bangladesh,iub,lecture-room,2,2025-03-26 08:55:00+00:00,True,2025-03-26 08:45:00+00:00,10,,,bangladesh,10,fixed800
+bangladesh:384:49129,bangladesh,iub,lecture-room,2,2025-03-27 04:20:00+00:00,False,,,,,bangladesh,10,fixed800
+bangladesh:384:49391,bangladesh,iub,lecture-room,2,2025-03-28 02:10:00+00:00,True,2025-03-28 02:00:00+00:00,10,,,bangladesh,10,fixed800
+bangladesh:384:49451,bangladesh,iub,lecture-room,2,2025-03-28 07:10:00+00:00,True,2025-03-28 07:05:00+00:00,5,,,bangladesh,10,fixed800
+bangladesh:384:49684,bangladesh,iub,lecture-room,2,2025-03-29 02:35:00+00:00,True,2025-03-29 02:25:00+00:00,10,,,bangladesh,10,fixed800
+bangladesh:384:49709,bangladesh,iub,lecture-room,2,2025-03-29 04:40:00+00:00,False,,,,,bangladesh,10,fixed800
+bangladesh:384:49723,bangladesh,iub,lecture-room,2,2025-03-29 05:50:00+00:00,False,,,,,bangladesh,10,fixed800
+bangladesh:384:49739,bangladesh,iub,lecture-room,2,2025-03-29 07:10:00+00:00,True,2025-03-29 07:00:00+00:00,10,,,bangladesh,10,fixed800
+bangladesh:387:49803,bangladesh,iub,lecture-room,2,2025-03-29 12:45:00+00:00,False,,,,,bangladesh,10,fixed800
+bangladesh:387:49968,bangladesh,iub,lecture-room,2,2025-03-30 02:30:00+00:00,True,2025-03-30 02:20:00+00:00,10,,,bangladesh,10,fixed800
+bangladesh:387:50025,bangladesh,iub,lecture-room,2,2025-03-30 07:15:00+00:00,True,2025-03-30 07:05:00+00:00,10,,,bangladesh,10,fixed800
+bangladesh:387:50090,bangladesh,iub,lecture-room,2,2025-03-30 12:40:00+00:00,False,,,,,bangladesh,10,fixed800
+bangladesh:387:50275,bangladesh,iub,lecture-room,2,2025-03-31 04:05:00+00:00,True,2025-03-31 03:55:00+00:00,10,,,bangladesh,10,fixed800
+bangladesh:387:50312,bangladesh,iub,lecture-room,2,2025-03-31 07:10:00+00:00,True,2025-03-31 07:05:00+00:00,5,,,bangladesh,10,fixed800
+bangladesh:387:50865,bangladesh,iub,lecture-room,2,2025-04-02 05:15:00+00:00,False,,,,,bangladesh,10,fixed800
+bangladesh:387:50927,bangladesh,iub,lecture-room,2,2025-04-02 10:25:00+00:00,True,2025-04-02 10:15:00+00:00,10,,,bangladesh,10,fixed800
+bangladesh:388:51110,bangladesh,iub,lecture-room,2,2025-04-03 02:15:00+00:00,True,2025-04-03 02:05:00+00:00,10,,,bangladesh,10,fixed800
+bangladesh:391:51136,bangladesh,iub,lecture-room,2,2025-04-03 15:00:00+00:00,False,,,,,bangladesh,10,fixed800
+bangladesh:391:51353,bangladesh,iub,lecture-room,2,2025-04-04 02:25:00+00:00,True,2025-04-04 02:15:00+00:00,10,,,bangladesh,10,fixed800
+bangladesh:401:51417,bangladesh,iub,lecture-room,2,2025-04-04 12:50:00+00:00,False,,,,,bangladesh,10,fixed800
+bangladesh:401:51584,bangladesh,iub,lecture-room,2,2025-04-05 02:45:00+00:00,False,,,,,bangladesh,10,fixed800
+bangladesh:401:51638,bangladesh,iub,lecture-room,2,2025-04-05 07:15:00+00:00,True,2025-04-05 07:05:00+00:00,10,,,bangladesh,10,fixed800
+bangladesh:401:51678,bangladesh,iub,lecture-room,2,2025-04-05 10:35:00+00:00,True,2025-04-05 10:25:00+00:00,10,,,bangladesh,10,fixed800
+bangladesh:401:51696,bangladesh,iub,lecture-room,2,2025-04-05 12:05:00+00:00,False,,,,,bangladesh,10,fixed800
+bangladesh:401:51703,bangladesh,iub,lecture-room,2,2025-04-05 12:40:00+00:00,False,,,,,bangladesh,10,fixed800
+bangladesh:402:51857,bangladesh,iub,lecture-room,2,2025-04-06 02:40:00+00:00,False,,,,,bangladesh,10,fixed800
+bangladesh:404:51886,bangladesh,iub,lecture-room,2,2025-04-06 05:30:00+00:00,True,2025-04-06 05:20:00+00:00,10,,,bangladesh,10,fixed800
+bangladesh:404:51907,bangladesh,iub,lecture-room,2,2025-04-06 07:15:00+00:00,True,2025-04-06 07:05:00+00:00,10,,,bangladesh,10,fixed800
+bangladesh:405:52167,bangladesh,iub,lecture-room,2,2025-04-07 06:10:00+00:00,False,,,,,bangladesh,10,fixed800
+bangladesh:407:52192,bangladesh,iub,lecture-room,2,2025-04-07 08:45:00+00:00,False,,,,,bangladesh,10,fixed800
+bangladesh:380:47384,bangladesh,iub,lecture-room,2,2025-03-19 07:30:00+00:00,False,,,,,bangladesh,10,fixed1000
+bangladesh:380:47641,bangladesh,iub,lecture-room,2,2025-03-20 04:55:00+00:00,False,,,,,bangladesh,10,fixed1000
+bangladesh:380:47650,bangladesh,iub,lecture-room,2,2025-03-20 05:40:00+00:00,False,,,,,bangladesh,10,fixed1000
+bangladesh:380:47899,bangladesh,iub,lecture-room,2,2025-03-21 02:25:00+00:00,False,,,,,bangladesh,10,fixed1000
+bangladesh:381:47953,bangladesh,iub,lecture-room,2,2025-03-21 07:00:00+00:00,False,,,,,bangladesh,10,fixed1000
+bangladesh:382:48256,bangladesh,iub,lecture-room,2,2025-03-24 03:20:00+00:00,False,,,,,bangladesh,10,fixed1000
+bangladesh:384:48299,bangladesh,iub,lecture-room,2,2025-03-24 07:10:00+00:00,False,,,,,bangladesh,10,fixed1000
+bangladesh:384:48339,bangladesh,iub,lecture-room,2,2025-03-24 10:30:00+00:00,False,,,,,bangladesh,10,fixed1000
+bangladesh:384:48820,bangladesh,iub,lecture-room,2,2025-03-26 02:35:00+00:00,False,,,,,bangladesh,10,fixed1000
+bangladesh:384:48860,bangladesh,iub,lecture-room,2,2025-03-26 05:55:00+00:00,False,,,,,bangladesh,10,fixed1000
+bangladesh:384:48896,bangladesh,iub,lecture-room,2,2025-03-26 08:55:00+00:00,False,,,,,bangladesh,10,fixed1000
+bangladesh:384:49129,bangladesh,iub,lecture-room,2,2025-03-27 04:20:00+00:00,False,,,,,bangladesh,10,fixed1000
+bangladesh:384:49391,bangladesh,iub,lecture-room,2,2025-03-28 02:10:00+00:00,False,,,,,bangladesh,10,fixed1000
+bangladesh:384:49451,bangladesh,iub,lecture-room,2,2025-03-28 07:10:00+00:00,False,,,,,bangladesh,10,fixed1000
+bangladesh:384:49684,bangladesh,iub,lecture-room,2,2025-03-29 02:35:00+00:00,False,,,,,bangladesh,10,fixed1000
+bangladesh:384:49709,bangladesh,iub,lecture-room,2,2025-03-29 04:40:00+00:00,False,,,,,bangladesh,10,fixed1000
+bangladesh:384:49723,bangladesh,iub,lecture-room,2,2025-03-29 05:50:00+00:00,False,,,,,bangladesh,10,fixed1000
+bangladesh:384:49739,bangladesh,iub,lecture-room,2,2025-03-29 07:10:00+00:00,False,,,,,bangladesh,10,fixed1000
+bangladesh:387:49803,bangladesh,iub,lecture-room,2,2025-03-29 12:45:00+00:00,False,,,,,bangladesh,10,fixed1000
+bangladesh:387:49968,bangladesh,iub,lecture-room,2,2025-03-30 02:30:00+00:00,False,,,,,bangladesh,10,fixed1000
+bangladesh:387:50025,bangladesh,iub,lecture-room,2,2025-03-30 07:15:00+00:00,False,,,,,bangladesh,10,fixed1000
+bangladesh:387:50090,bangladesh,iub,lecture-room,2,2025-03-30 12:40:00+00:00,False,,,,,bangladesh,10,fixed1000
+bangladesh:387:50275,bangladesh,iub,lecture-room,2,2025-03-31 04:05:00+00:00,False,,,,,bangladesh,10,fixed1000
+bangladesh:387:50312,bangladesh,iub,lecture-room,2,2025-03-31 07:10:00+00:00,False,,,,,bangladesh,10,fixed1000
+bangladesh:387:50865,bangladesh,iub,lecture-room,2,2025-04-02 05:15:00+00:00,False,,,,,bangladesh,10,fixed1000
+bangladesh:387:50927,bangladesh,iub,lecture-room,2,2025-04-02 10:25:00+00:00,False,,,,,bangladesh,10,fixed1000
+bangladesh:388:51110,bangladesh,iub,lecture-room,2,2025-04-03 02:15:00+00:00,False,,,,,bangladesh,10,fixed1000
+bangladesh:391:51136,bangladesh,iub,lecture-room,2,2025-04-03 15:00:00+00:00,False,,,,,bangladesh,10,fixed1000
+bangladesh:391:51353,bangladesh,iub,lecture-room,2,2025-04-04 02:25:00+00:00,False,,,,,bangladesh,10,fixed1000
+bangladesh:401:51417,bangladesh,iub,lecture-room,2,2025-04-04 12:50:00+00:00,False,,,,,bangladesh,10,fixed1000
+bangladesh:401:51584,bangladesh,iub,lecture-room,2,2025-04-05 02:45:00+00:00,False,,,,,bangladesh,10,fixed1000
+bangladesh:401:51638,bangladesh,iub,lecture-room,2,2025-04-05 07:15:00+00:00,False,,,,,bangladesh,10,fixed1000
+bangladesh:401:51678,bangladesh,iub,lecture-room,2,2025-04-05 10:35:00+00:00,False,,,,,bangladesh,10,fixed1000
+bangladesh:401:51696,bangladesh,iub,lecture-room,2,2025-04-05 12:05:00+00:00,False,,,,,bangladesh,10,fixed1000
+bangladesh:401:51703,bangladesh,iub,lecture-room,2,2025-04-05 12:40:00+00:00,False,,,,,bangladesh,10,fixed1000
+bangladesh:402:51857,bangladesh,iub,lecture-room,2,2025-04-06 02:40:00+00:00,False,,,,,bangladesh,10,fixed1000
+bangladesh:404:51886,bangladesh,iub,lecture-room,2,2025-04-06 05:30:00+00:00,False,,,,,bangladesh,10,fixed1000
+bangladesh:404:51907,bangladesh,iub,lecture-room,2,2025-04-06 07:15:00+00:00,False,,,,,bangladesh,10,fixed1000
+bangladesh:405:52167,bangladesh,iub,lecture-room,2,2025-04-07 06:10:00+00:00,False,,,,,bangladesh,10,fixed1000
+bangladesh:407:52192,bangladesh,iub,lecture-room,2,2025-04-07 08:45:00+00:00,False,,,,,bangladesh,10,fixed1000
+bangladesh:380:47384,bangladesh,iub,lecture-room,2,2025-03-19 07:30:00+00:00,True,2025-03-19 07:20:00+00:00,10,9.468541712,0.5314582884,bangladesh,10,ridge
+bangladesh:380:47641,bangladesh,iub,lecture-room,2,2025-03-20 04:55:00+00:00,False,,,,,bangladesh,10,ridge
+bangladesh:380:47650,bangladesh,iub,lecture-room,2,2025-03-20 05:40:00+00:00,True,2025-03-20 05:30:00+00:00,10,7.14202467,2.85797533,bangladesh,10,ridge
+bangladesh:380:47899,bangladesh,iub,lecture-room,2,2025-03-21 02:25:00+00:00,True,2025-03-21 02:15:00+00:00,10,7.893139845,2.106860155,bangladesh,10,ridge
+bangladesh:381:47953,bangladesh,iub,lecture-room,2,2025-03-21 07:00:00+00:00,False,,,,,bangladesh,10,ridge
+bangladesh:382:48256,bangladesh,iub,lecture-room,2,2025-03-24 03:20:00+00:00,False,,,,,bangladesh,10,ridge
+bangladesh:384:48299,bangladesh,iub,lecture-room,2,2025-03-24 07:10:00+00:00,True,2025-03-24 07:05:00+00:00,5,5.09891449,0.09891448977,bangladesh,10,ridge
+bangladesh:384:48339,bangladesh,iub,lecture-room,2,2025-03-24 10:30:00+00:00,True,2025-03-24 10:25:00+00:00,5,3.782012845,1.217987155,bangladesh,10,ridge
+bangladesh:384:48820,bangladesh,iub,lecture-room,2,2025-03-26 02:35:00+00:00,False,,,,,bangladesh,10,ridge
+bangladesh:384:48860,bangladesh,iub,lecture-room,2,2025-03-26 05:55:00+00:00,True,2025-03-26 05:45:00+00:00,10,6.525990402,3.474009598,bangladesh,10,ridge
+bangladesh:384:48896,bangladesh,iub,lecture-room,2,2025-03-26 08:55:00+00:00,True,2025-03-26 08:45:00+00:00,10,9.533375065,0.4666249348,bangladesh,10,ridge
+bangladesh:384:49129,bangladesh,iub,lecture-room,2,2025-03-27 04:20:00+00:00,True,2025-03-27 04:15:00+00:00,5,5.09043893,0.09043893038,bangladesh,10,ridge
+bangladesh:384:49391,bangladesh,iub,lecture-room,2,2025-03-28 02:10:00+00:00,True,2025-03-28 02:00:00+00:00,10,4.563658872,5.436341128,bangladesh,10,ridge
+bangladesh:384:49451,bangladesh,iub,lecture-room,2,2025-03-28 07:10:00+00:00,True,2025-03-28 07:05:00+00:00,5,4.120421556,0.8795784444,bangladesh,10,ridge
+bangladesh:384:49684,bangladesh,iub,lecture-room,2,2025-03-29 02:35:00+00:00,True,2025-03-29 02:25:00+00:00,10,9.98781462,0.01218537966,bangladesh,10,ridge
+bangladesh:384:49709,bangladesh,iub,lecture-room,2,2025-03-29 04:40:00+00:00,False,,,,,bangladesh,10,ridge
+bangladesh:384:49723,bangladesh,iub,lecture-room,2,2025-03-29 05:50:00+00:00,True,2025-03-29 05:40:00+00:00,10,6.97819244,3.02180756,bangladesh,10,ridge
+bangladesh:384:49739,bangladesh,iub,lecture-room,2,2025-03-29 07:10:00+00:00,True,2025-03-29 07:00:00+00:00,10,7.889571112,2.110428888,bangladesh,10,ridge
+bangladesh:387:49803,bangladesh,iub,lecture-room,2,2025-03-29 12:45:00+00:00,True,2025-03-29 12:40:00+00:00,5,2.946186822,2.053813178,bangladesh,10,ridge
+bangladesh:387:49968,bangladesh,iub,lecture-room,2,2025-03-30 02:30:00+00:00,True,2025-03-30 02:20:00+00:00,10,7.292390354,2.707609646,bangladesh,10,ridge
+bangladesh:387:50025,bangladesh,iub,lecture-room,2,2025-03-30 07:15:00+00:00,True,2025-03-30 07:05:00+00:00,10,7.45634075,2.54365925,bangladesh,10,ridge
+bangladesh:387:50090,bangladesh,iub,lecture-room,2,2025-03-30 12:40:00+00:00,False,,,,,bangladesh,10,ridge
+bangladesh:387:50275,bangladesh,iub,lecture-room,2,2025-03-31 04:05:00+00:00,True,2025-03-31 03:55:00+00:00,10,7.074450869,2.925549131,bangladesh,10,ridge
+bangladesh:387:50312,bangladesh,iub,lecture-room,2,2025-03-31 07:10:00+00:00,True,2025-03-31 07:05:00+00:00,5,4.111973409,0.8880265912,bangladesh,10,ridge
+bangladesh:387:50865,bangladesh,iub,lecture-room,2,2025-04-02 05:15:00+00:00,False,,,,,bangladesh,10,ridge
+bangladesh:387:50927,bangladesh,iub,lecture-room,2,2025-04-02 10:25:00+00:00,True,2025-04-02 10:20:00+00:00,5,0.5094993013,4.490500699,bangladesh,10,ridge
+bangladesh:388:51110,bangladesh,iub,lecture-room,2,2025-04-03 02:15:00+00:00,True,2025-04-03 02:05:00+00:00,10,7.319169374,2.680830626,bangladesh,10,ridge
+bangladesh:391:51136,bangladesh,iub,lecture-room,2,2025-04-03 15:00:00+00:00,False,,,,,bangladesh,10,ridge
+bangladesh:391:51353,bangladesh,iub,lecture-room,2,2025-04-04 02:25:00+00:00,True,2025-04-04 02:15:00+00:00,10,6.334825168,3.665174832,bangladesh,10,ridge
+bangladesh:401:51417,bangladesh,iub,lecture-room,2,2025-04-04 12:50:00+00:00,True,2025-04-04 12:40:00+00:00,10,5.566912096,4.433087904,bangladesh,10,ridge
+bangladesh:401:51584,bangladesh,iub,lecture-room,2,2025-04-05 02:45:00+00:00,False,,,,,bangladesh,10,ridge
+bangladesh:401:51638,bangladesh,iub,lecture-room,2,2025-04-05 07:15:00+00:00,True,2025-04-05 07:05:00+00:00,10,7.493426762,2.506573238,bangladesh,10,ridge
+bangladesh:401:51678,bangladesh,iub,lecture-room,2,2025-04-05 10:35:00+00:00,True,2025-04-05 10:25:00+00:00,10,8.401795201,1.598204799,bangladesh,10,ridge
+bangladesh:401:51696,bangladesh,iub,lecture-room,2,2025-04-05 12:05:00+00:00,False,,,,,bangladesh,10,ridge
+bangladesh:401:51703,bangladesh,iub,lecture-room,2,2025-04-05 12:40:00+00:00,False,,,,,bangladesh,10,ridge
+bangladesh:402:51857,bangladesh,iub,lecture-room,2,2025-04-06 02:40:00+00:00,True,2025-04-06 02:30:00+00:00,10,4.498879632,5.501120368,bangladesh,10,ridge
+bangladesh:404:51886,bangladesh,iub,lecture-room,2,2025-04-06 05:30:00+00:00,False,,,,,bangladesh,10,ridge
+bangladesh:404:51907,bangladesh,iub,lecture-room,2,2025-04-06 07:15:00+00:00,True,2025-04-06 07:10:00+00:00,5,0.8798753967,4.120124603,bangladesh,10,ridge
+bangladesh:405:52167,bangladesh,iub,lecture-room,2,2025-04-07 06:10:00+00:00,True,2025-04-07 06:05:00+00:00,5,1.922341691,3.077658309,bangladesh,10,ridge
+bangladesh:407:52192,bangladesh,iub,lecture-room,2,2025-04-07 08:45:00+00:00,True,2025-04-07 08:40:00+00:00,5,3.216727875,1.783272125,bangladesh,10,ridge
+bangladesh:380:47384,bangladesh,iub,lecture-room,2,2025-03-19 07:30:00+00:00,True,2025-03-19 07:20:00+00:00,10,6.038770829,3.961229171,bangladesh,10,random_forest
+bangladesh:380:47641,bangladesh,iub,lecture-room,2,2025-03-20 04:55:00+00:00,False,,,,,bangladesh,10,random_forest
+bangladesh:380:47650,bangladesh,iub,lecture-room,2,2025-03-20 05:40:00+00:00,True,2025-03-20 05:30:00+00:00,10,5.260424371,4.739575629,bangladesh,10,random_forest
+bangladesh:380:47899,bangladesh,iub,lecture-room,2,2025-03-21 02:25:00+00:00,True,2025-03-21 02:15:00+00:00,10,5.824824133,4.175175867,bangladesh,10,random_forest
+bangladesh:381:47953,bangladesh,iub,lecture-room,2,2025-03-21 07:00:00+00:00,False,,,,,bangladesh,10,random_forest
+bangladesh:382:48256,bangladesh,iub,lecture-room,2,2025-03-24 03:20:00+00:00,False,,,,,bangladesh,10,random_forest
+bangladesh:384:48299,bangladesh,iub,lecture-room,2,2025-03-24 07:10:00+00:00,True,2025-03-24 07:00:00+00:00,10,8.841540226,1.158459774,bangladesh,10,random_forest
+bangladesh:384:48339,bangladesh,iub,lecture-room,2,2025-03-24 10:30:00+00:00,True,2025-03-24 10:25:00+00:00,5,3.580833366,1.419166634,bangladesh,10,random_forest
+bangladesh:384:48820,bangladesh,iub,lecture-room,2,2025-03-26 02:35:00+00:00,False,,,,,bangladesh,10,random_forest
+bangladesh:384:48860,bangladesh,iub,lecture-room,2,2025-03-26 05:55:00+00:00,True,2025-03-26 05:45:00+00:00,10,5.036717053,4.963282947,bangladesh,10,random_forest
+bangladesh:384:48896,bangladesh,iub,lecture-room,2,2025-03-26 08:55:00+00:00,True,2025-03-26 08:45:00+00:00,10,6.365308532,3.634691468,bangladesh,10,random_forest
+bangladesh:384:49129,bangladesh,iub,lecture-room,2,2025-03-27 04:20:00+00:00,True,2025-03-27 04:10:00+00:00,10,6.948263773,3.051736227,bangladesh,10,random_forest
+bangladesh:384:49391,bangladesh,iub,lecture-room,2,2025-03-28 02:10:00+00:00,True,2025-03-28 02:00:00+00:00,10,5.130483034,4.869516966,bangladesh,10,random_forest
+bangladesh:384:49451,bangladesh,iub,lecture-room,2,2025-03-28 07:10:00+00:00,True,2025-03-28 07:05:00+00:00,5,3.013905102,1.986094898,bangladesh,10,random_forest
+bangladesh:384:49684,bangladesh,iub,lecture-room,2,2025-03-29 02:35:00+00:00,True,2025-03-29 02:25:00+00:00,10,6.358418971,3.641581029,bangladesh,10,random_forest
+bangladesh:384:49709,bangladesh,iub,lecture-room,2,2025-03-29 04:40:00+00:00,False,,,,,bangladesh,10,random_forest
+bangladesh:384:49723,bangladesh,iub,lecture-room,2,2025-03-29 05:50:00+00:00,False,,,,,bangladesh,10,random_forest
+bangladesh:384:49739,bangladesh,iub,lecture-room,2,2025-03-29 07:10:00+00:00,True,2025-03-29 07:00:00+00:00,10,7.449537918,2.550462082,bangladesh,10,random_forest
+bangladesh:387:49803,bangladesh,iub,lecture-room,2,2025-03-29 12:45:00+00:00,True,2025-03-29 12:40:00+00:00,5,2.440685966,2.559314034,bangladesh,10,random_forest
+bangladesh:387:49968,bangladesh,iub,lecture-room,2,2025-03-30 02:30:00+00:00,True,2025-03-30 02:20:00+00:00,10,5.686113777,4.313886223,bangladesh,10,random_forest
+bangladesh:387:50025,bangladesh,iub,lecture-room,2,2025-03-30 07:15:00+00:00,True,2025-03-30 07:05:00+00:00,10,6.941044519,3.058955481,bangladesh,10,random_forest
+bangladesh:387:50090,bangladesh,iub,lecture-room,2,2025-03-30 12:40:00+00:00,False,,,,,bangladesh,10,random_forest
+bangladesh:387:50275,bangladesh,iub,lecture-room,2,2025-03-31 04:05:00+00:00,True,2025-03-31 03:55:00+00:00,10,5.142282139,4.857717861,bangladesh,10,random_forest
+bangladesh:387:50312,bangladesh,iub,lecture-room,2,2025-03-31 07:10:00+00:00,True,2025-03-31 07:05:00+00:00,5,3.65329265,1.34670735,bangladesh,10,random_forest
+bangladesh:387:50865,bangladesh,iub,lecture-room,2,2025-04-02 05:15:00+00:00,False,,,,,bangladesh,10,random_forest
+bangladesh:387:50927,bangladesh,iub,lecture-room,2,2025-04-02 10:25:00+00:00,True,2025-04-02 10:15:00+00:00,10,8.729660556,1.270339444,bangladesh,10,random_forest
+bangladesh:388:51110,bangladesh,iub,lecture-room,2,2025-04-03 02:15:00+00:00,True,2025-04-03 02:05:00+00:00,10,5.686113777,4.313886223,bangladesh,10,random_forest
+bangladesh:391:51136,bangladesh,iub,lecture-room,2,2025-04-03 15:00:00+00:00,False,,,,,bangladesh,10,random_forest
+bangladesh:391:51353,bangladesh,iub,lecture-room,2,2025-04-04 02:25:00+00:00,True,2025-04-04 02:15:00+00:00,10,5.141904043,4.858095957,bangladesh,10,random_forest
+bangladesh:401:51417,bangladesh,iub,lecture-room,2,2025-04-04 12:50:00+00:00,True,2025-04-04 12:40:00+00:00,10,4.164241903,5.835758097,bangladesh,10,random_forest
+bangladesh:401:51584,bangladesh,iub,lecture-room,2,2025-04-05 02:45:00+00:00,False,,,,,bangladesh,10,random_forest
+bangladesh:401:51638,bangladesh,iub,lecture-room,2,2025-04-05 07:15:00+00:00,True,2025-04-05 07:05:00+00:00,10,6.293307812,3.706692188,bangladesh,10,random_forest
+bangladesh:401:51678,bangladesh,iub,lecture-room,2,2025-04-05 10:35:00+00:00,True,2025-04-05 10:25:00+00:00,10,6.709144901,3.290855099,bangladesh,10,random_forest
+bangladesh:401:51696,bangladesh,iub,lecture-room,2,2025-04-05 12:05:00+00:00,False,,,,,bangladesh,10,random_forest
+bangladesh:401:51703,bangladesh,iub,lecture-room,2,2025-04-05 12:40:00+00:00,True,2025-04-05 12:35:00+00:00,5,4.795355598,0.2046444018,bangladesh,10,random_forest
+bangladesh:402:51857,bangladesh,iub,lecture-room,2,2025-04-06 02:40:00+00:00,False,,,,,bangladesh,10,random_forest
+bangladesh:404:51886,bangladesh,iub,lecture-room,2,2025-04-06 05:30:00+00:00,True,2025-04-06 05:25:00+00:00,5,5.820193776,0.8201937755,bangladesh,10,random_forest
+bangladesh:404:51907,bangladesh,iub,lecture-room,2,2025-04-06 07:15:00+00:00,True,2025-04-06 07:10:00+00:00,5,0.7274707377,4.272529262,bangladesh,10,random_forest
+bangladesh:405:52167,bangladesh,iub,lecture-room,2,2025-04-07 06:10:00+00:00,False,,,,,bangladesh,10,random_forest
+bangladesh:407:52192,bangladesh,iub,lecture-room,2,2025-04-07 08:45:00+00:00,True,2025-04-07 08:40:00+00:00,5,2.511883729,2.488116271,bangladesh,10,random_forest
+bangladesh:380:47384,bangladesh,iub,lecture-room,2,2025-03-19 07:30:00+00:00,True,2025-03-19 07:20:00+00:00,10,5.509671664,4.490328336,bangladesh,10,hist_gradient
+bangladesh:380:47641,bangladesh,iub,lecture-room,2,2025-03-20 04:55:00+00:00,False,,,,,bangladesh,10,hist_gradient
+bangladesh:380:47650,bangladesh,iub,lecture-room,2,2025-03-20 05:40:00+00:00,False,,,,,bangladesh,10,hist_gradient
+bangladesh:380:47899,bangladesh,iub,lecture-room,2,2025-03-21 02:25:00+00:00,True,2025-03-21 02:15:00+00:00,10,6.517434303,3.482565697,bangladesh,10,hist_gradient
+bangladesh:381:47953,bangladesh,iub,lecture-room,2,2025-03-21 07:00:00+00:00,False,,,,,bangladesh,10,hist_gradient
+bangladesh:382:48256,bangladesh,iub,lecture-room,2,2025-03-24 03:20:00+00:00,False,,,,,bangladesh,10,hist_gradient
+bangladesh:384:48299,bangladesh,iub,lecture-room,2,2025-03-24 07:10:00+00:00,True,2025-03-24 07:05:00+00:00,5,4.375211802,0.6247881985,bangladesh,10,hist_gradient
+bangladesh:384:48339,bangladesh,iub,lecture-room,2,2025-03-24 10:30:00+00:00,True,2025-03-24 10:25:00+00:00,5,3.538616425,1.461383575,bangladesh,10,hist_gradient
+bangladesh:384:48820,bangladesh,iub,lecture-room,2,2025-03-26 02:35:00+00:00,False,,,,,bangladesh,10,hist_gradient
+bangladesh:384:48860,bangladesh,iub,lecture-room,2,2025-03-26 05:55:00+00:00,False,,,,,bangladesh,10,hist_gradient
+bangladesh:384:48896,bangladesh,iub,lecture-room,2,2025-03-26 08:55:00+00:00,True,2025-03-26 08:45:00+00:00,10,6.404586407,3.595413593,bangladesh,10,hist_gradient
+bangladesh:384:49129,bangladesh,iub,lecture-room,2,2025-03-27 04:20:00+00:00,False,,,,,bangladesh,10,hist_gradient
+bangladesh:384:49391,bangladesh,iub,lecture-room,2,2025-03-28 02:10:00+00:00,True,2025-03-28 02:00:00+00:00,10,4.434201637,5.565798363,bangladesh,10,hist_gradient
+bangladesh:384:49451,bangladesh,iub,lecture-room,2,2025-03-28 07:10:00+00:00,True,2025-03-28 07:05:00+00:00,5,3.464802922,1.535197078,bangladesh,10,hist_gradient
+bangladesh:384:49684,bangladesh,iub,lecture-room,2,2025-03-29 02:35:00+00:00,True,2025-03-29 02:25:00+00:00,10,6.690514116,3.309485884,bangladesh,10,hist_gradient
+bangladesh:384:49709,bangladesh,iub,lecture-room,2,2025-03-29 04:40:00+00:00,False,,,,,bangladesh,10,hist_gradient
+bangladesh:384:49723,bangladesh,iub,lecture-room,2,2025-03-29 05:50:00+00:00,False,,,,,bangladesh,10,hist_gradient
+bangladesh:384:49739,bangladesh,iub,lecture-room,2,2025-03-29 07:10:00+00:00,True,2025-03-29 07:00:00+00:00,10,7.802854791,2.197145209,bangladesh,10,hist_gradient
+bangladesh:387:49803,bangladesh,iub,lecture-room,2,2025-03-29 12:45:00+00:00,True,2025-03-29 12:40:00+00:00,5,1.509010566,3.490989434,bangladesh,10,hist_gradient
+bangladesh:387:49968,bangladesh,iub,lecture-room,2,2025-03-30 02:30:00+00:00,True,2025-03-30 02:20:00+00:00,10,6.360339534,3.639660466,bangladesh,10,hist_gradient
+bangladesh:387:50025,bangladesh,iub,lecture-room,2,2025-03-30 07:15:00+00:00,True,2025-03-30 07:05:00+00:00,10,5.71309162,4.28690838,bangladesh,10,hist_gradient
+bangladesh:387:50090,bangladesh,iub,lecture-room,2,2025-03-30 12:40:00+00:00,True,2025-03-30 12:35:00+00:00,5,8.846402988,3.846402988,bangladesh,10,hist_gradient
+bangladesh:387:50275,bangladesh,iub,lecture-room,2,2025-03-31 04:05:00+00:00,True,2025-03-31 03:55:00+00:00,10,5.892433273,4.107566727,bangladesh,10,hist_gradient
+bangladesh:387:50312,bangladesh,iub,lecture-room,2,2025-03-31 07:10:00+00:00,True,2025-03-31 07:05:00+00:00,5,3.670769438,1.329230562,bangladesh,10,hist_gradient
+bangladesh:387:50865,bangladesh,iub,lecture-room,2,2025-04-02 05:15:00+00:00,False,,,,,bangladesh,10,hist_gradient
+bangladesh:387:50927,bangladesh,iub,lecture-room,2,2025-04-02 10:25:00+00:00,True,2025-04-02 10:15:00+00:00,10,9.536401825,0.4635981749,bangladesh,10,hist_gradient
+bangladesh:388:51110,bangladesh,iub,lecture-room,2,2025-04-03 02:15:00+00:00,True,2025-04-03 02:05:00+00:00,10,6.122535335,3.877464665,bangladesh,10,hist_gradient
+bangladesh:391:51136,bangladesh,iub,lecture-room,2,2025-04-03 15:00:00+00:00,False,,,,,bangladesh,10,hist_gradient
+bangladesh:391:51353,bangladesh,iub,lecture-room,2,2025-04-04 02:25:00+00:00,True,2025-04-04 02:15:00+00:00,10,5.211145966,4.788854034,bangladesh,10,hist_gradient
+bangladesh:401:51417,bangladesh,iub,lecture-room,2,2025-04-04 12:50:00+00:00,True,2025-04-04 12:40:00+00:00,10,4.646132539,5.353867461,bangladesh,10,hist_gradient
+bangladesh:401:51584,bangladesh,iub,lecture-room,2,2025-04-05 02:45:00+00:00,False,,,,,bangladesh,10,hist_gradient
+bangladesh:401:51638,bangladesh,iub,lecture-room,2,2025-04-05 07:15:00+00:00,True,2025-04-05 07:05:00+00:00,10,4.985736849,5.014263151,bangladesh,10,hist_gradient
+bangladesh:401:51678,bangladesh,iub,lecture-room,2,2025-04-05 10:35:00+00:00,True,2025-04-05 10:25:00+00:00,10,8.130327051,1.869672949,bangladesh,10,hist_gradient
+bangladesh:401:51696,bangladesh,iub,lecture-room,2,2025-04-05 12:05:00+00:00,False,,,,,bangladesh,10,hist_gradient
+bangladesh:401:51703,bangladesh,iub,lecture-room,2,2025-04-05 12:40:00+00:00,True,2025-04-05 12:35:00+00:00,5,4.103353296,0.8966467042,bangladesh,10,hist_gradient
+bangladesh:402:51857,bangladesh,iub,lecture-room,2,2025-04-06 02:40:00+00:00,True,2025-04-06 02:30:00+00:00,10,3.247211462,6.752788538,bangladesh,10,hist_gradient
+bangladesh:404:51886,bangladesh,iub,lecture-room,2,2025-04-06 05:30:00+00:00,True,2025-04-06 05:25:00+00:00,5,5.495827518,0.4958275182,bangladesh,10,hist_gradient
+bangladesh:404:51907,bangladesh,iub,lecture-room,2,2025-04-06 07:15:00+00:00,True,2025-04-06 07:05:00+00:00,10,8.769504907,1.230495093,bangladesh,10,hist_gradient
+bangladesh:405:52167,bangladesh,iub,lecture-room,2,2025-04-07 06:10:00+00:00,False,,,,,bangladesh,10,hist_gradient
+bangladesh:407:52192,bangladesh,iub,lecture-room,2,2025-04-07 08:45:00+00:00,True,2025-04-07 08:40:00+00:00,5,2.161604013,2.838395987,bangladesh,10,hist_gradient
+bangladesh:380:47384,bangladesh,iub,lecture-room,2,2025-03-19 07:30:00+00:00,True,2025-03-19 07:20:00+00:00,10,5.87951116,4.12048884,bangladesh,10,xgboost
+bangladesh:380:47641,bangladesh,iub,lecture-room,2,2025-03-20 04:55:00+00:00,False,,,,,bangladesh,10,xgboost
+bangladesh:380:47650,bangladesh,iub,lecture-room,2,2025-03-20 05:40:00+00:00,True,2025-03-20 05:30:00+00:00,10,4.893608313,5.106391687,bangladesh,10,xgboost
+bangladesh:380:47899,bangladesh,iub,lecture-room,2,2025-03-21 02:25:00+00:00,True,2025-03-21 02:15:00+00:00,10,7.383567173,2.616432827,bangladesh,10,xgboost
+bangladesh:381:47953,bangladesh,iub,lecture-room,2,2025-03-21 07:00:00+00:00,False,,,,,bangladesh,10,xgboost
+bangladesh:382:48256,bangladesh,iub,lecture-room,2,2025-03-24 03:20:00+00:00,False,,,,,bangladesh,10,xgboost
+bangladesh:384:48299,bangladesh,iub,lecture-room,2,2025-03-24 07:10:00+00:00,True,2025-03-24 07:00:00+00:00,10,9.433054031,0.5669459695,bangladesh,10,xgboost
+bangladesh:384:48339,bangladesh,iub,lecture-room,2,2025-03-24 10:30:00+00:00,True,2025-03-24 10:25:00+00:00,5,3.073848626,1.926151374,bangladesh,10,xgboost
+bangladesh:384:48820,bangladesh,iub,lecture-room,2,2025-03-26 02:35:00+00:00,False,,,,,bangladesh,10,xgboost
+bangladesh:384:48860,bangladesh,iub,lecture-room,2,2025-03-26 05:55:00+00:00,True,2025-03-26 05:45:00+00:00,10,5.357682337,4.642317663,bangladesh,10,xgboost
+bangladesh:384:48896,bangladesh,iub,lecture-room,2,2025-03-26 08:55:00+00:00,True,2025-03-26 08:45:00+00:00,10,7.496349085,2.503650915,bangladesh,10,xgboost
+bangladesh:384:49129,bangladesh,iub,lecture-room,2,2025-03-27 04:20:00+00:00,True,2025-03-27 04:10:00+00:00,10,7.379336094,2.620663906,bangladesh,10,xgboost
+bangladesh:384:49391,bangladesh,iub,lecture-room,2,2025-03-28 02:10:00+00:00,True,2025-03-28 02:00:00+00:00,10,4.65187347,5.34812653,bangladesh,10,xgboost
+bangladesh:384:49451,bangladesh,iub,lecture-room,2,2025-03-28 07:10:00+00:00,True,2025-03-28 07:05:00+00:00,5,3.633197872,1.366802128,bangladesh,10,xgboost
+bangladesh:384:49684,bangladesh,iub,lecture-room,2,2025-03-29 02:35:00+00:00,True,2025-03-29 02:25:00+00:00,10,7.414875083,2.585124917,bangladesh,10,xgboost
+bangladesh:384:49709,bangladesh,iub,lecture-room,2,2025-03-29 04:40:00+00:00,False,,,,,bangladesh,10,xgboost
+bangladesh:384:49723,bangladesh,iub,lecture-room,2,2025-03-29 05:50:00+00:00,False,,,,,bangladesh,10,xgboost
+bangladesh:384:49739,bangladesh,iub,lecture-room,2,2025-03-29 07:10:00+00:00,True,2025-03-29 07:00:00+00:00,10,7.933983329,2.066016671,bangladesh,10,xgboost
+bangladesh:387:49803,bangladesh,iub,lecture-room,2,2025-03-29 12:45:00+00:00,True,2025-03-29 12:40:00+00:00,5,1.862686808,3.137313192,bangladesh,10,xgboost
+bangladesh:387:49968,bangladesh,iub,lecture-room,2,2025-03-30 02:30:00+00:00,True,2025-03-30 02:20:00+00:00,10,5.924377576,4.075622424,bangladesh,10,xgboost
+bangladesh:387:50025,bangladesh,iub,lecture-room,2,2025-03-30 07:15:00+00:00,True,2025-03-30 07:05:00+00:00,10,6.42824664,3.57175336,bangladesh,10,xgboost
+bangladesh:387:50090,bangladesh,iub,lecture-room,2,2025-03-30 12:40:00+00:00,True,2025-03-30 12:35:00+00:00,5,7.664308991,2.664308991,bangladesh,10,xgboost
+bangladesh:387:50275,bangladesh,iub,lecture-room,2,2025-03-31 04:05:00+00:00,True,2025-03-31 03:55:00+00:00,10,5.09855426,4.90144574,bangladesh,10,xgboost
+bangladesh:387:50312,bangladesh,iub,lecture-room,2,2025-03-31 07:10:00+00:00,True,2025-03-31 07:05:00+00:00,5,3.320372038,1.679627962,bangladesh,10,xgboost
+bangladesh:387:50865,bangladesh,iub,lecture-room,2,2025-04-02 05:15:00+00:00,False,,,,,bangladesh,10,xgboost
+bangladesh:387:50927,bangladesh,iub,lecture-room,2,2025-04-02 10:25:00+00:00,True,2025-04-02 10:15:00+00:00,10,9.320837454,0.679162546,bangladesh,10,xgboost
+bangladesh:388:51110,bangladesh,iub,lecture-room,2,2025-04-03 02:15:00+00:00,True,2025-04-03 02:05:00+00:00,10,5.670806514,4.329193486,bangladesh,10,xgboost
+bangladesh:391:51136,bangladesh,iub,lecture-room,2,2025-04-03 15:00:00+00:00,False,,,,,bangladesh,10,xgboost
+bangladesh:391:51353,bangladesh,iub,lecture-room,2,2025-04-04 02:25:00+00:00,True,2025-04-04 02:15:00+00:00,10,6.459331082,3.540668918,bangladesh,10,xgboost
+bangladesh:401:51417,bangladesh,iub,lecture-room,2,2025-04-04 12:50:00+00:00,True,2025-04-04 12:40:00+00:00,10,5.235944371,4.764055629,bangladesh,10,xgboost
+bangladesh:401:51584,bangladesh,iub,lecture-room,2,2025-04-05 02:45:00+00:00,False,,,,,bangladesh,10,xgboost
+bangladesh:401:51638,bangladesh,iub,lecture-room,2,2025-04-05 07:15:00+00:00,True,2025-04-05 07:05:00+00:00,10,4.882600966,5.117399034,bangladesh,10,xgboost
+bangladesh:401:51678,bangladesh,iub,lecture-room,2,2025-04-05 10:35:00+00:00,True,2025-04-05 10:25:00+00:00,10,7.380132255,2.619867745,bangladesh,10,xgboost
+bangladesh:401:51696,bangladesh,iub,lecture-room,2,2025-04-05 12:05:00+00:00,False,,,,,bangladesh,10,xgboost
+bangladesh:401:51703,bangladesh,iub,lecture-room,2,2025-04-05 12:40:00+00:00,True,2025-04-05 12:35:00+00:00,5,5.121639412,0.1216394125,bangladesh,10,xgboost
+bangladesh:402:51857,bangladesh,iub,lecture-room,2,2025-04-06 02:40:00+00:00,True,2025-04-06 02:30:00+00:00,10,2.979928487,7.020071513,bangladesh,10,xgboost
+bangladesh:404:51886,bangladesh,iub,lecture-room,2,2025-04-06 05:30:00+00:00,True,2025-04-06 05:25:00+00:00,5,5.996834395,0.9968343946,bangladesh,10,xgboost
+bangladesh:404:51907,bangladesh,iub,lecture-room,2,2025-04-06 07:15:00+00:00,True,2025-04-06 07:05:00+00:00,10,8.310668379,1.689331621,bangladesh,10,xgboost
+bangladesh:405:52167,bangladesh,iub,lecture-room,2,2025-04-07 06:10:00+00:00,False,,,,,bangladesh,10,xgboost
+bangladesh:407:52192,bangladesh,iub,lecture-room,2,2025-04-07 08:45:00+00:00,True,2025-04-07 08:40:00+00:00,5,2.393645219,2.606354781,bangladesh,10,xgboost
+bangladesh:380:47384,bangladesh,iub,lecture-room,2,2025-03-19 07:30:00+00:00,False,,,,,bangladesh,15,persistence
+bangladesh:380:47641,bangladesh,iub,lecture-room,2,2025-03-20 04:55:00+00:00,False,,,,,bangladesh,15,persistence
+bangladesh:380:47650,bangladesh,iub,lecture-room,2,2025-03-20 05:40:00+00:00,False,,,,,bangladesh,15,persistence
+bangladesh:380:47899,bangladesh,iub,lecture-room,2,2025-03-21 02:25:00+00:00,False,,,,,bangladesh,15,persistence
+bangladesh:381:47953,bangladesh,iub,lecture-room,2,2025-03-21 07:00:00+00:00,False,,,,,bangladesh,15,persistence
+bangladesh:382:48256,bangladesh,iub,lecture-room,2,2025-03-24 03:20:00+00:00,False,,,,,bangladesh,15,persistence
+bangladesh:384:48299,bangladesh,iub,lecture-room,2,2025-03-24 07:10:00+00:00,False,,,,,bangladesh,15,persistence
+bangladesh:384:48339,bangladesh,iub,lecture-room,2,2025-03-24 10:30:00+00:00,False,,,,,bangladesh,15,persistence
+bangladesh:384:48820,bangladesh,iub,lecture-room,2,2025-03-26 02:35:00+00:00,False,,,,,bangladesh,15,persistence
+bangladesh:384:48860,bangladesh,iub,lecture-room,2,2025-03-26 05:55:00+00:00,False,,,,,bangladesh,15,persistence
+bangladesh:384:48896,bangladesh,iub,lecture-room,2,2025-03-26 08:55:00+00:00,False,,,,,bangladesh,15,persistence
+bangladesh:384:49129,bangladesh,iub,lecture-room,2,2025-03-27 04:20:00+00:00,False,,,,,bangladesh,15,persistence
+bangladesh:384:49391,bangladesh,iub,lecture-room,2,2025-03-28 02:10:00+00:00,False,,,,,bangladesh,15,persistence
+bangladesh:384:49451,bangladesh,iub,lecture-room,2,2025-03-28 07:10:00+00:00,False,,,,,bangladesh,15,persistence
+bangladesh:384:49684,bangladesh,iub,lecture-room,2,2025-03-29 02:35:00+00:00,False,,,,,bangladesh,15,persistence
+bangladesh:384:49709,bangladesh,iub,lecture-room,2,2025-03-29 04:40:00+00:00,False,,,,,bangladesh,15,persistence
+bangladesh:384:49723,bangladesh,iub,lecture-room,2,2025-03-29 05:50:00+00:00,False,,,,,bangladesh,15,persistence
+bangladesh:384:49739,bangladesh,iub,lecture-room,2,2025-03-29 07:10:00+00:00,False,,,,,bangladesh,15,persistence
+bangladesh:387:49803,bangladesh,iub,lecture-room,2,2025-03-29 12:45:00+00:00,False,,,,,bangladesh,15,persistence
+bangladesh:387:49968,bangladesh,iub,lecture-room,2,2025-03-30 02:30:00+00:00,False,,,,,bangladesh,15,persistence
+bangladesh:387:50025,bangladesh,iub,lecture-room,2,2025-03-30 07:15:00+00:00,False,,,,,bangladesh,15,persistence
+bangladesh:387:50090,bangladesh,iub,lecture-room,2,2025-03-30 12:40:00+00:00,False,,,,,bangladesh,15,persistence
+bangladesh:387:50275,bangladesh,iub,lecture-room,2,2025-03-31 04:05:00+00:00,False,,,,,bangladesh,15,persistence
+bangladesh:387:50312,bangladesh,iub,lecture-room,2,2025-03-31 07:10:00+00:00,False,,,,,bangladesh,15,persistence
+bangladesh:387:50865,bangladesh,iub,lecture-room,2,2025-04-02 05:15:00+00:00,False,,,,,bangladesh,15,persistence
+bangladesh:387:50927,bangladesh,iub,lecture-room,2,2025-04-02 10:25:00+00:00,False,,,,,bangladesh,15,persistence
+bangladesh:388:51110,bangladesh,iub,lecture-room,2,2025-04-03 02:15:00+00:00,False,,,,,bangladesh,15,persistence
+bangladesh:391:51136,bangladesh,iub,lecture-room,2,2025-04-03 15:00:00+00:00,False,,,,,bangladesh,15,persistence
+bangladesh:391:51353,bangladesh,iub,lecture-room,2,2025-04-04 02:25:00+00:00,False,,,,,bangladesh,15,persistence
+bangladesh:401:51417,bangladesh,iub,lecture-room,2,2025-04-04 12:50:00+00:00,False,,,,,bangladesh,15,persistence
+bangladesh:401:51584,bangladesh,iub,lecture-room,2,2025-04-05 02:45:00+00:00,False,,,,,bangladesh,15,persistence
+bangladesh:401:51638,bangladesh,iub,lecture-room,2,2025-04-05 07:15:00+00:00,False,,,,,bangladesh,15,persistence
+bangladesh:401:51678,bangladesh,iub,lecture-room,2,2025-04-05 10:35:00+00:00,False,,,,,bangladesh,15,persistence
+bangladesh:401:51696,bangladesh,iub,lecture-room,2,2025-04-05 12:05:00+00:00,False,,,,,bangladesh,15,persistence
+bangladesh:401:51703,bangladesh,iub,lecture-room,2,2025-04-05 12:40:00+00:00,False,,,,,bangladesh,15,persistence
+bangladesh:402:51857,bangladesh,iub,lecture-room,2,2025-04-06 02:40:00+00:00,False,,,,,bangladesh,15,persistence
+bangladesh:404:51886,bangladesh,iub,lecture-room,2,2025-04-06 05:30:00+00:00,False,,,,,bangladesh,15,persistence
+bangladesh:404:51907,bangladesh,iub,lecture-room,2,2025-04-06 07:15:00+00:00,False,,,,,bangladesh,15,persistence
+bangladesh:405:52167,bangladesh,iub,lecture-room,2,2025-04-07 06:10:00+00:00,False,,,,,bangladesh,15,persistence
+bangladesh:407:52192,bangladesh,iub,lecture-room,2,2025-04-07 08:45:00+00:00,False,,,,,bangladesh,15,persistence
+bangladesh:380:47384,bangladesh,iub,lecture-room,2,2025-03-19 07:30:00+00:00,False,,,,,bangladesh,15,trend_common
+bangladesh:380:47641,bangladesh,iub,lecture-room,2,2025-03-20 04:55:00+00:00,False,,,,,bangladesh,15,trend_common
+bangladesh:380:47650,bangladesh,iub,lecture-room,2,2025-03-20 05:40:00+00:00,True,2025-03-20 05:25:00+00:00,15,12.73809524,2.261904762,bangladesh,15,trend_common
+bangladesh:380:47899,bangladesh,iub,lecture-room,2,2025-03-21 02:25:00+00:00,True,2025-03-21 02:10:00+00:00,15,13.09782609,1.902173913,bangladesh,15,trend_common
+bangladesh:381:47953,bangladesh,iub,lecture-room,2,2025-03-21 07:00:00+00:00,False,,,,,bangladesh,15,trend_common
+bangladesh:382:48256,bangladesh,iub,lecture-room,2,2025-03-24 03:20:00+00:00,False,,,,,bangladesh,15,trend_common
+bangladesh:384:48299,bangladesh,iub,lecture-room,2,2025-03-24 07:10:00+00:00,True,2025-03-24 06:55:00+00:00,15,10.44534413,4.55465587,bangladesh,15,trend_common
+bangladesh:384:48339,bangladesh,iub,lecture-room,2,2025-03-24 10:30:00+00:00,True,2025-03-24 10:20:00+00:00,10,10.94059406,0.9405940594,bangladesh,15,trend_common
+bangladesh:384:48820,bangladesh,iub,lecture-room,2,2025-03-26 02:35:00+00:00,False,,,,,bangladesh,15,trend_common
+bangladesh:384:48860,bangladesh,iub,lecture-room,2,2025-03-26 05:55:00+00:00,True,2025-03-26 05:40:00+00:00,15,11.35135135,3.648648649,bangladesh,15,trend_common
+bangladesh:384:48896,bangladesh,iub,lecture-room,2,2025-03-26 08:55:00+00:00,True,2025-03-26 08:45:00+00:00,10,7.621621622,2.378378378,bangladesh,15,trend_common
+bangladesh:384:49129,bangladesh,iub,lecture-room,2,2025-03-27 04:20:00+00:00,False,,,,,bangladesh,15,trend_common
+bangladesh:384:49391,bangladesh,iub,lecture-room,2,2025-03-28 02:10:00+00:00,True,2025-03-28 01:55:00+00:00,15,12.11009174,2.889908257,bangladesh,15,trend_common
+bangladesh:384:49451,bangladesh,iub,lecture-room,2,2025-03-28 07:10:00+00:00,True,2025-03-28 07:05:00+00:00,5,3.75,1.25,bangladesh,15,trend_common
+bangladesh:384:49684,bangladesh,iub,lecture-room,2,2025-03-29 02:35:00+00:00,True,2025-03-29 02:25:00+00:00,10,9.379310345,0.6206896552,bangladesh,15,trend_common
+bangladesh:384:49709,bangladesh,iub,lecture-room,2,2025-03-29 04:40:00+00:00,False,,,,,bangladesh,15,trend_common
+bangladesh:384:49723,bangladesh,iub,lecture-room,2,2025-03-29 05:50:00+00:00,False,,,,,bangladesh,15,trend_common
+bangladesh:384:49739,bangladesh,iub,lecture-room,2,2025-03-29 07:10:00+00:00,True,2025-03-29 07:00:00+00:00,10,7.194570136,2.805429864,bangladesh,15,trend_common
+bangladesh:387:49803,bangladesh,iub,lecture-room,2,2025-03-29 12:45:00+00:00,True,2025-03-29 12:40:00+00:00,5,2.872340426,2.127659574,bangladesh,15,trend_common
+bangladesh:387:49968,bangladesh,iub,lecture-room,2,2025-03-30 02:30:00+00:00,True,2025-03-30 02:15:00+00:00,15,11.0952381,3.904761905,bangladesh,15,trend_common
+bangladesh:387:50025,bangladesh,iub,lecture-room,2,2025-03-30 07:15:00+00:00,True,2025-03-30 07:05:00+00:00,10,7.197452229,2.802547771,bangladesh,15,trend_common
+bangladesh:387:50090,bangladesh,iub,lecture-room,2,2025-03-30 12:40:00+00:00,True,2025-03-30 12:35:00+00:00,5,10,5,bangladesh,15,trend_common
+bangladesh:387:50275,bangladesh,iub,lecture-room,2,2025-03-31 04:05:00+00:00,True,2025-03-31 03:55:00+00:00,10,6.284153005,3.715846995,bangladesh,15,trend_common
+bangladesh:387:50312,bangladesh,iub,lecture-room,2,2025-03-31 07:10:00+00:00,True,2025-03-31 07:00:00+00:00,10,11.08247423,1.082474227,bangladesh,15,trend_common
+bangladesh:387:50865,bangladesh,iub,lecture-room,2,2025-04-02 05:15:00+00:00,False,,,,,bangladesh,15,trend_common
+bangladesh:387:50927,bangladesh,iub,lecture-room,2,2025-04-02 10:25:00+00:00,True,2025-04-02 10:15:00+00:00,10,9.086538462,0.9134615385,bangladesh,15,trend_common
+bangladesh:388:51110,bangladesh,iub,lecture-room,2,2025-04-03 02:15:00+00:00,True,2025-04-03 02:00:00+00:00,15,10.22222222,4.777777778,bangladesh,15,trend_common
+bangladesh:391:51136,bangladesh,iub,lecture-room,2,2025-04-03 15:00:00+00:00,False,,,,,bangladesh,15,trend_common
+bangladesh:391:51353,bangladesh,iub,lecture-room,2,2025-04-04 02:25:00+00:00,True,2025-04-04 02:10:00+00:00,15,14.52380952,0.4761904762,bangladesh,15,trend_common
+bangladesh:401:51417,bangladesh,iub,lecture-room,2,2025-04-04 12:50:00+00:00,True,2025-04-04 12:40:00+00:00,10,5.25974026,4.74025974,bangladesh,15,trend_common
+bangladesh:401:51584,bangladesh,iub,lecture-room,2,2025-04-05 02:45:00+00:00,False,,,,,bangladesh,15,trend_common
+bangladesh:401:51638,bangladesh,iub,lecture-room,2,2025-04-05 07:15:00+00:00,True,2025-04-05 07:05:00+00:00,10,6.603773585,3.396226415,bangladesh,15,trend_common
+bangladesh:401:51678,bangladesh,iub,lecture-room,2,2025-04-05 10:35:00+00:00,True,2025-04-05 10:20:00+00:00,15,12.4,2.6,bangladesh,15,trend_common
+bangladesh:401:51696,bangladesh,iub,lecture-room,2,2025-04-05 12:05:00+00:00,False,,,,,bangladesh,15,trend_common
+bangladesh:401:51703,bangladesh,iub,lecture-room,2,2025-04-05 12:40:00+00:00,True,2025-04-05 12:35:00+00:00,5,9,4,bangladesh,15,trend_common
+bangladesh:402:51857,bangladesh,iub,lecture-room,2,2025-04-06 02:40:00+00:00,False,,,,,bangladesh,15,trend_common
+bangladesh:404:51886,bangladesh,iub,lecture-room,2,2025-04-06 05:30:00+00:00,True,2025-04-06 05:25:00+00:00,5,6.88,1.88,bangladesh,15,trend_common
+bangladesh:404:51907,bangladesh,iub,lecture-room,2,2025-04-06 07:15:00+00:00,True,2025-04-06 07:05:00+00:00,10,10.625,0.625,bangladesh,15,trend_common
+bangladesh:405:52167,bangladesh,iub,lecture-room,2,2025-04-07 06:10:00+00:00,True,2025-04-07 05:55:00+00:00,15,8.095238095,6.904761905,bangladesh,15,trend_common
+bangladesh:407:52192,bangladesh,iub,lecture-room,2,2025-04-07 08:45:00+00:00,True,2025-04-07 08:40:00+00:00,5,3.559322034,1.440677966,bangladesh,15,trend_common
+bangladesh:380:47384,bangladesh,iub,lecture-room,2,2025-03-19 07:30:00+00:00,False,,,,,bangladesh,15,trend_original
+bangladesh:380:47641,bangladesh,iub,lecture-room,2,2025-03-20 04:55:00+00:00,False,,,,,bangladesh,15,trend_original
+bangladesh:380:47650,bangladesh,iub,lecture-room,2,2025-03-20 05:40:00+00:00,True,2025-03-20 05:25:00+00:00,15,12.7,2.3,bangladesh,15,trend_original
+bangladesh:380:47899,bangladesh,iub,lecture-room,2,2025-03-21 02:25:00+00:00,True,2025-03-21 02:10:00+00:00,15,13.1,1.9,bangladesh,15,trend_original
+bangladesh:381:47953,bangladesh,iub,lecture-room,2,2025-03-21 07:00:00+00:00,False,,,,,bangladesh,15,trend_original
+bangladesh:382:48256,bangladesh,iub,lecture-room,2,2025-03-24 03:20:00+00:00,False,,,,,bangladesh,15,trend_original
+bangladesh:384:48299,bangladesh,iub,lecture-room,2,2025-03-24 07:10:00+00:00,True,2025-03-24 06:55:00+00:00,15,10.4,4.6,bangladesh,15,trend_original
+bangladesh:384:48339,bangladesh,iub,lecture-room,2,2025-03-24 10:30:00+00:00,True,2025-03-24 10:20:00+00:00,10,10.9,0.9,bangladesh,15,trend_original
+bangladesh:384:48820,bangladesh,iub,lecture-room,2,2025-03-26 02:35:00+00:00,False,,,,,bangladesh,15,trend_original
+bangladesh:384:48860,bangladesh,iub,lecture-room,2,2025-03-26 05:55:00+00:00,True,2025-03-26 05:40:00+00:00,15,11.4,3.6,bangladesh,15,trend_original
+bangladesh:384:48896,bangladesh,iub,lecture-room,2,2025-03-26 08:55:00+00:00,True,2025-03-26 08:45:00+00:00,10,7.6,2.4,bangladesh,15,trend_original
+bangladesh:384:49129,bangladesh,iub,lecture-room,2,2025-03-27 04:20:00+00:00,False,,,,,bangladesh,15,trend_original
+bangladesh:384:49391,bangladesh,iub,lecture-room,2,2025-03-28 02:10:00+00:00,True,2025-03-28 01:55:00+00:00,15,12.1,2.9,bangladesh,15,trend_original
+bangladesh:384:49451,bangladesh,iub,lecture-room,2,2025-03-28 07:10:00+00:00,True,2025-03-28 07:05:00+00:00,5,3.7,1.3,bangladesh,15,trend_original
+bangladesh:384:49684,bangladesh,iub,lecture-room,2,2025-03-29 02:35:00+00:00,True,2025-03-29 02:25:00+00:00,10,9.4,0.6,bangladesh,15,trend_original
+bangladesh:384:49709,bangladesh,iub,lecture-room,2,2025-03-29 04:40:00+00:00,False,,,,,bangladesh,15,trend_original
+bangladesh:384:49723,bangladesh,iub,lecture-room,2,2025-03-29 05:50:00+00:00,False,,,,,bangladesh,15,trend_original
+bangladesh:384:49739,bangladesh,iub,lecture-room,2,2025-03-29 07:10:00+00:00,True,2025-03-29 07:00:00+00:00,10,7.2,2.8,bangladesh,15,trend_original
+bangladesh:387:49803,bangladesh,iub,lecture-room,2,2025-03-29 12:45:00+00:00,True,2025-03-29 12:40:00+00:00,5,2.9,2.1,bangladesh,15,trend_original
+bangladesh:387:49968,bangladesh,iub,lecture-room,2,2025-03-30 02:30:00+00:00,True,2025-03-30 02:15:00+00:00,15,11.1,3.9,bangladesh,15,trend_original
+bangladesh:387:50025,bangladesh,iub,lecture-room,2,2025-03-30 07:15:00+00:00,True,2025-03-30 07:05:00+00:00,10,7.2,2.8,bangladesh,15,trend_original
+bangladesh:387:50090,bangladesh,iub,lecture-room,2,2025-03-30 12:40:00+00:00,True,2025-03-30 12:35:00+00:00,5,10,5,bangladesh,15,trend_original
+bangladesh:387:50275,bangladesh,iub,lecture-room,2,2025-03-31 04:05:00+00:00,True,2025-03-31 03:55:00+00:00,10,6.3,3.7,bangladesh,15,trend_original
+bangladesh:387:50312,bangladesh,iub,lecture-room,2,2025-03-31 07:10:00+00:00,True,2025-03-31 07:00:00+00:00,10,11.1,1.1,bangladesh,15,trend_original
+bangladesh:387:50865,bangladesh,iub,lecture-room,2,2025-04-02 05:15:00+00:00,False,,,,,bangladesh,15,trend_original
+bangladesh:387:50927,bangladesh,iub,lecture-room,2,2025-04-02 10:25:00+00:00,True,2025-04-02 10:15:00+00:00,10,9.1,0.9,bangladesh,15,trend_original
+bangladesh:388:51110,bangladesh,iub,lecture-room,2,2025-04-03 02:15:00+00:00,True,2025-04-03 02:00:00+00:00,15,10.2,4.8,bangladesh,15,trend_original
+bangladesh:391:51136,bangladesh,iub,lecture-room,2,2025-04-03 15:00:00+00:00,False,,,,,bangladesh,15,trend_original
+bangladesh:391:51353,bangladesh,iub,lecture-room,2,2025-04-04 02:25:00+00:00,True,2025-04-04 02:10:00+00:00,15,14.5,0.5,bangladesh,15,trend_original
+bangladesh:401:51417,bangladesh,iub,lecture-room,2,2025-04-04 12:50:00+00:00,True,2025-04-04 12:40:00+00:00,10,5.3,4.7,bangladesh,15,trend_original
+bangladesh:401:51584,bangladesh,iub,lecture-room,2,2025-04-05 02:45:00+00:00,False,,,,,bangladesh,15,trend_original
+bangladesh:401:51638,bangladesh,iub,lecture-room,2,2025-04-05 07:15:00+00:00,True,2025-04-05 07:05:00+00:00,10,6.6,3.4,bangladesh,15,trend_original
+bangladesh:401:51678,bangladesh,iub,lecture-room,2,2025-04-05 10:35:00+00:00,True,2025-04-05 10:20:00+00:00,15,12.4,2.6,bangladesh,15,trend_original
+bangladesh:401:51696,bangladesh,iub,lecture-room,2,2025-04-05 12:05:00+00:00,False,,,,,bangladesh,15,trend_original
+bangladesh:401:51703,bangladesh,iub,lecture-room,2,2025-04-05 12:40:00+00:00,True,2025-04-05 12:35:00+00:00,5,9,4,bangladesh,15,trend_original
+bangladesh:402:51857,bangladesh,iub,lecture-room,2,2025-04-06 02:40:00+00:00,False,,,,,bangladesh,15,trend_original
+bangladesh:404:51886,bangladesh,iub,lecture-room,2,2025-04-06 05:30:00+00:00,True,2025-04-06 05:25:00+00:00,5,6.9,1.9,bangladesh,15,trend_original
+bangladesh:404:51907,bangladesh,iub,lecture-room,2,2025-04-06 07:15:00+00:00,True,2025-04-06 07:05:00+00:00,10,10.6,0.6,bangladesh,15,trend_original
+bangladesh:405:52167,bangladesh,iub,lecture-room,2,2025-04-07 06:10:00+00:00,True,2025-04-07 05:55:00+00:00,15,8.1,6.9,bangladesh,15,trend_original
+bangladesh:407:52192,bangladesh,iub,lecture-room,2,2025-04-07 08:45:00+00:00,True,2025-04-07 08:40:00+00:00,5,3.6,1.4,bangladesh,15,trend_original
+bangladesh:380:47384,bangladesh,iub,lecture-room,2,2025-03-19 07:30:00+00:00,False,,,,,bangladesh,15,fixed800
+bangladesh:380:47641,bangladesh,iub,lecture-room,2,2025-03-20 04:55:00+00:00,False,,,,,bangladesh,15,fixed800
+bangladesh:380:47650,bangladesh,iub,lecture-room,2,2025-03-20 05:40:00+00:00,False,,,,,bangladesh,15,fixed800
+bangladesh:380:47899,bangladesh,iub,lecture-room,2,2025-03-21 02:25:00+00:00,True,2025-03-21 02:15:00+00:00,10,,,bangladesh,15,fixed800
+bangladesh:381:47953,bangladesh,iub,lecture-room,2,2025-03-21 07:00:00+00:00,False,,,,,bangladesh,15,fixed800
+bangladesh:382:48256,bangladesh,iub,lecture-room,2,2025-03-24 03:20:00+00:00,False,,,,,bangladesh,15,fixed800
+bangladesh:384:48299,bangladesh,iub,lecture-room,2,2025-03-24 07:10:00+00:00,True,2025-03-24 07:00:00+00:00,10,,,bangladesh,15,fixed800
+bangladesh:384:48339,bangladesh,iub,lecture-room,2,2025-03-24 10:30:00+00:00,True,2025-03-24 10:25:00+00:00,5,,,bangladesh,15,fixed800
+bangladesh:384:48820,bangladesh,iub,lecture-room,2,2025-03-26 02:35:00+00:00,False,,,,,bangladesh,15,fixed800
+bangladesh:384:48860,bangladesh,iub,lecture-room,2,2025-03-26 05:55:00+00:00,True,2025-03-26 05:40:00+00:00,15,,,bangladesh,15,fixed800
+bangladesh:384:48896,bangladesh,iub,lecture-room,2,2025-03-26 08:55:00+00:00,True,2025-03-26 08:45:00+00:00,10,,,bangladesh,15,fixed800
+bangladesh:384:49129,bangladesh,iub,lecture-room,2,2025-03-27 04:20:00+00:00,False,,,,,bangladesh,15,fixed800
+bangladesh:384:49391,bangladesh,iub,lecture-room,2,2025-03-28 02:10:00+00:00,True,2025-03-28 02:00:00+00:00,10,,,bangladesh,15,fixed800
+bangladesh:384:49451,bangladesh,iub,lecture-room,2,2025-03-28 07:10:00+00:00,True,2025-03-28 07:05:00+00:00,5,,,bangladesh,15,fixed800
+bangladesh:384:49684,bangladesh,iub,lecture-room,2,2025-03-29 02:35:00+00:00,True,2025-03-29 02:25:00+00:00,10,,,bangladesh,15,fixed800
+bangladesh:384:49709,bangladesh,iub,lecture-room,2,2025-03-29 04:40:00+00:00,False,,,,,bangladesh,15,fixed800
+bangladesh:384:49723,bangladesh,iub,lecture-room,2,2025-03-29 05:50:00+00:00,False,,,,,bangladesh,15,fixed800
+bangladesh:384:49739,bangladesh,iub,lecture-room,2,2025-03-29 07:10:00+00:00,True,2025-03-29 07:00:00+00:00,10,,,bangladesh,15,fixed800
+bangladesh:387:49803,bangladesh,iub,lecture-room,2,2025-03-29 12:45:00+00:00,False,,,,,bangladesh,15,fixed800
+bangladesh:387:49968,bangladesh,iub,lecture-room,2,2025-03-30 02:30:00+00:00,True,2025-03-30 02:20:00+00:00,10,,,bangladesh,15,fixed800
+bangladesh:387:50025,bangladesh,iub,lecture-room,2,2025-03-30 07:15:00+00:00,True,2025-03-30 07:05:00+00:00,10,,,bangladesh,15,fixed800
+bangladesh:387:50090,bangladesh,iub,lecture-room,2,2025-03-30 12:40:00+00:00,False,,,,,bangladesh,15,fixed800
+bangladesh:387:50275,bangladesh,iub,lecture-room,2,2025-03-31 04:05:00+00:00,True,2025-03-31 03:55:00+00:00,10,,,bangladesh,15,fixed800
+bangladesh:387:50312,bangladesh,iub,lecture-room,2,2025-03-31 07:10:00+00:00,True,2025-03-31 07:05:00+00:00,5,,,bangladesh,15,fixed800
+bangladesh:387:50865,bangladesh,iub,lecture-room,2,2025-04-02 05:15:00+00:00,True,2025-04-02 05:00:00+00:00,15,,,bangladesh,15,fixed800
+bangladesh:387:50927,bangladesh,iub,lecture-room,2,2025-04-02 10:25:00+00:00,True,2025-04-02 10:15:00+00:00,10,,,bangladesh,15,fixed800
+bangladesh:388:51110,bangladesh,iub,lecture-room,2,2025-04-03 02:15:00+00:00,True,2025-04-03 02:05:00+00:00,10,,,bangladesh,15,fixed800
+bangladesh:391:51136,bangladesh,iub,lecture-room,2,2025-04-03 15:00:00+00:00,False,,,,,bangladesh,15,fixed800
+bangladesh:391:51353,bangladesh,iub,lecture-room,2,2025-04-04 02:25:00+00:00,True,2025-04-04 02:15:00+00:00,10,,,bangladesh,15,fixed800
+bangladesh:401:51417,bangladesh,iub,lecture-room,2,2025-04-04 12:50:00+00:00,True,2025-04-04 12:35:00+00:00,15,,,bangladesh,15,fixed800
+bangladesh:401:51584,bangladesh,iub,lecture-room,2,2025-04-05 02:45:00+00:00,False,,,,,bangladesh,15,fixed800
+bangladesh:401:51638,bangladesh,iub,lecture-room,2,2025-04-05 07:15:00+00:00,True,2025-04-05 07:05:00+00:00,10,,,bangladesh,15,fixed800
+bangladesh:401:51678,bangladesh,iub,lecture-room,2,2025-04-05 10:35:00+00:00,True,2025-04-05 10:25:00+00:00,10,,,bangladesh,15,fixed800
+bangladesh:401:51696,bangladesh,iub,lecture-room,2,2025-04-05 12:05:00+00:00,False,,,,,bangladesh,15,fixed800
+bangladesh:401:51703,bangladesh,iub,lecture-room,2,2025-04-05 12:40:00+00:00,False,,,,,bangladesh,15,fixed800
+bangladesh:402:51857,bangladesh,iub,lecture-room,2,2025-04-06 02:40:00+00:00,False,,,,,bangladesh,15,fixed800
+bangladesh:404:51886,bangladesh,iub,lecture-room,2,2025-04-06 05:30:00+00:00,True,2025-04-06 05:20:00+00:00,10,,,bangladesh,15,fixed800
+bangladesh:404:51907,bangladesh,iub,lecture-room,2,2025-04-06 07:15:00+00:00,True,2025-04-06 07:05:00+00:00,10,,,bangladesh,15,fixed800
+bangladesh:405:52167,bangladesh,iub,lecture-room,2,2025-04-07 06:10:00+00:00,True,2025-04-07 05:55:00+00:00,15,,,bangladesh,15,fixed800
+bangladesh:407:52192,bangladesh,iub,lecture-room,2,2025-04-07 08:45:00+00:00,False,,,,,bangladesh,15,fixed800
+bangladesh:380:47384,bangladesh,iub,lecture-room,2,2025-03-19 07:30:00+00:00,False,,,,,bangladesh,15,fixed1000
+bangladesh:380:47641,bangladesh,iub,lecture-room,2,2025-03-20 04:55:00+00:00,False,,,,,bangladesh,15,fixed1000
+bangladesh:380:47650,bangladesh,iub,lecture-room,2,2025-03-20 05:40:00+00:00,False,,,,,bangladesh,15,fixed1000
+bangladesh:380:47899,bangladesh,iub,lecture-room,2,2025-03-21 02:25:00+00:00,False,,,,,bangladesh,15,fixed1000
+bangladesh:381:47953,bangladesh,iub,lecture-room,2,2025-03-21 07:00:00+00:00,False,,,,,bangladesh,15,fixed1000
+bangladesh:382:48256,bangladesh,iub,lecture-room,2,2025-03-24 03:20:00+00:00,False,,,,,bangladesh,15,fixed1000
+bangladesh:384:48299,bangladesh,iub,lecture-room,2,2025-03-24 07:10:00+00:00,False,,,,,bangladesh,15,fixed1000
+bangladesh:384:48339,bangladesh,iub,lecture-room,2,2025-03-24 10:30:00+00:00,False,,,,,bangladesh,15,fixed1000
+bangladesh:384:48820,bangladesh,iub,lecture-room,2,2025-03-26 02:35:00+00:00,False,,,,,bangladesh,15,fixed1000
+bangladesh:384:48860,bangladesh,iub,lecture-room,2,2025-03-26 05:55:00+00:00,False,,,,,bangladesh,15,fixed1000
+bangladesh:384:48896,bangladesh,iub,lecture-room,2,2025-03-26 08:55:00+00:00,False,,,,,bangladesh,15,fixed1000
+bangladesh:384:49129,bangladesh,iub,lecture-room,2,2025-03-27 04:20:00+00:00,False,,,,,bangladesh,15,fixed1000
+bangladesh:384:49391,bangladesh,iub,lecture-room,2,2025-03-28 02:10:00+00:00,False,,,,,bangladesh,15,fixed1000
+bangladesh:384:49451,bangladesh,iub,lecture-room,2,2025-03-28 07:10:00+00:00,False,,,,,bangladesh,15,fixed1000
+bangladesh:384:49684,bangladesh,iub,lecture-room,2,2025-03-29 02:35:00+00:00,False,,,,,bangladesh,15,fixed1000
+bangladesh:384:49709,bangladesh,iub,lecture-room,2,2025-03-29 04:40:00+00:00,False,,,,,bangladesh,15,fixed1000
+bangladesh:384:49723,bangladesh,iub,lecture-room,2,2025-03-29 05:50:00+00:00,False,,,,,bangladesh,15,fixed1000
+bangladesh:384:49739,bangladesh,iub,lecture-room,2,2025-03-29 07:10:00+00:00,False,,,,,bangladesh,15,fixed1000
+bangladesh:387:49803,bangladesh,iub,lecture-room,2,2025-03-29 12:45:00+00:00,False,,,,,bangladesh,15,fixed1000
+bangladesh:387:49968,bangladesh,iub,lecture-room,2,2025-03-30 02:30:00+00:00,False,,,,,bangladesh,15,fixed1000
+bangladesh:387:50025,bangladesh,iub,lecture-room,2,2025-03-30 07:15:00+00:00,False,,,,,bangladesh,15,fixed1000
+bangladesh:387:50090,bangladesh,iub,lecture-room,2,2025-03-30 12:40:00+00:00,False,,,,,bangladesh,15,fixed1000
+bangladesh:387:50275,bangladesh,iub,lecture-room,2,2025-03-31 04:05:00+00:00,False,,,,,bangladesh,15,fixed1000
+bangladesh:387:50312,bangladesh,iub,lecture-room,2,2025-03-31 07:10:00+00:00,False,,,,,bangladesh,15,fixed1000
+bangladesh:387:50865,bangladesh,iub,lecture-room,2,2025-04-02 05:15:00+00:00,False,,,,,bangladesh,15,fixed1000
+bangladesh:387:50927,bangladesh,iub,lecture-room,2,2025-04-02 10:25:00+00:00,False,,,,,bangladesh,15,fixed1000
+bangladesh:388:51110,bangladesh,iub,lecture-room,2,2025-04-03 02:15:00+00:00,False,,,,,bangladesh,15,fixed1000
+bangladesh:391:51136,bangladesh,iub,lecture-room,2,2025-04-03 15:00:00+00:00,False,,,,,bangladesh,15,fixed1000
+bangladesh:391:51353,bangladesh,iub,lecture-room,2,2025-04-04 02:25:00+00:00,False,,,,,bangladesh,15,fixed1000
+bangladesh:401:51417,bangladesh,iub,lecture-room,2,2025-04-04 12:50:00+00:00,False,,,,,bangladesh,15,fixed1000
+bangladesh:401:51584,bangladesh,iub,lecture-room,2,2025-04-05 02:45:00+00:00,False,,,,,bangladesh,15,fixed1000
+bangladesh:401:51638,bangladesh,iub,lecture-room,2,2025-04-05 07:15:00+00:00,False,,,,,bangladesh,15,fixed1000
+bangladesh:401:51678,bangladesh,iub,lecture-room,2,2025-04-05 10:35:00+00:00,False,,,,,bangladesh,15,fixed1000
+bangladesh:401:51696,bangladesh,iub,lecture-room,2,2025-04-05 12:05:00+00:00,False,,,,,bangladesh,15,fixed1000
+bangladesh:401:51703,bangladesh,iub,lecture-room,2,2025-04-05 12:40:00+00:00,False,,,,,bangladesh,15,fixed1000
+bangladesh:402:51857,bangladesh,iub,lecture-room,2,2025-04-06 02:40:00+00:00,False,,,,,bangladesh,15,fixed1000
+bangladesh:404:51886,bangladesh,iub,lecture-room,2,2025-04-06 05:30:00+00:00,False,,,,,bangladesh,15,fixed1000
+bangladesh:404:51907,bangladesh,iub,lecture-room,2,2025-04-06 07:15:00+00:00,False,,,,,bangladesh,15,fixed1000
+bangladesh:405:52167,bangladesh,iub,lecture-room,2,2025-04-07 06:10:00+00:00,False,,,,,bangladesh,15,fixed1000
+bangladesh:407:52192,bangladesh,iub,lecture-room,2,2025-04-07 08:45:00+00:00,False,,,,,bangladesh,15,fixed1000
+bangladesh:380:47384,bangladesh,iub,lecture-room,2,2025-03-19 07:30:00+00:00,True,2025-03-19 07:20:00+00:00,10,9.468541712,0.5314582884,bangladesh,15,ridge
+bangladesh:380:47641,bangladesh,iub,lecture-room,2,2025-03-20 04:55:00+00:00,False,,,,,bangladesh,15,ridge
+bangladesh:380:47650,bangladesh,iub,lecture-room,2,2025-03-20 05:40:00+00:00,True,2025-03-20 05:30:00+00:00,10,7.14202467,2.85797533,bangladesh,15,ridge
+bangladesh:380:47899,bangladesh,iub,lecture-room,2,2025-03-21 02:25:00+00:00,True,2025-03-21 02:15:00+00:00,10,7.893139845,2.106860155,bangladesh,15,ridge
+bangladesh:381:47953,bangladesh,iub,lecture-room,2,2025-03-21 07:00:00+00:00,False,,,,,bangladesh,15,ridge
+bangladesh:382:48256,bangladesh,iub,lecture-room,2,2025-03-24 03:20:00+00:00,True,2025-03-24 03:05:00+00:00,15,5.938123367,9.061876633,bangladesh,15,ridge
+bangladesh:384:48299,bangladesh,iub,lecture-room,2,2025-03-24 07:10:00+00:00,True,2025-03-24 06:55:00+00:00,15,14.16112556,0.838874444,bangladesh,15,ridge
+bangladesh:384:48339,bangladesh,iub,lecture-room,2,2025-03-24 10:30:00+00:00,True,2025-03-24 10:20:00+00:00,10,13.85693638,3.856936376,bangladesh,15,ridge
+bangladesh:384:48820,bangladesh,iub,lecture-room,2,2025-03-26 02:35:00+00:00,False,,,,,bangladesh,15,ridge
+bangladesh:384:48860,bangladesh,iub,lecture-room,2,2025-03-26 05:55:00+00:00,True,2025-03-26 05:45:00+00:00,10,6.525990402,3.474009598,bangladesh,15,ridge
+bangladesh:384:48896,bangladesh,iub,lecture-room,2,2025-03-26 08:55:00+00:00,True,2025-03-26 08:45:00+00:00,10,9.533375065,0.4666249348,bangladesh,15,ridge
+bangladesh:384:49129,bangladesh,iub,lecture-room,2,2025-03-27 04:20:00+00:00,True,2025-03-27 04:10:00+00:00,10,13.50483522,3.504835221,bangladesh,15,ridge
+bangladesh:384:49391,bangladesh,iub,lecture-room,2,2025-03-28 02:10:00+00:00,True,2025-03-28 02:00:00+00:00,10,4.563658872,5.436341128,bangladesh,15,ridge
+bangladesh:384:49451,bangladesh,iub,lecture-room,2,2025-03-28 07:10:00+00:00,True,2025-03-28 07:05:00+00:00,5,4.120421556,0.8795784444,bangladesh,15,ridge
+bangladesh:384:49684,bangladesh,iub,lecture-room,2,2025-03-29 02:35:00+00:00,True,2025-03-29 02:25:00+00:00,10,9.98781462,0.01218537966,bangladesh,15,ridge
+bangladesh:384:49709,bangladesh,iub,lecture-room,2,2025-03-29 04:40:00+00:00,False,,,,,bangladesh,15,ridge
+bangladesh:384:49723,bangladesh,iub,lecture-room,2,2025-03-29 05:50:00+00:00,True,2025-03-29 05:35:00+00:00,15,14.32773938,0.6722606206,bangladesh,15,ridge
+bangladesh:384:49739,bangladesh,iub,lecture-room,2,2025-03-29 07:10:00+00:00,True,2025-03-29 07:00:00+00:00,10,7.889571112,2.110428888,bangladesh,15,ridge
+bangladesh:387:49803,bangladesh,iub,lecture-room,2,2025-03-29 12:45:00+00:00,True,2025-03-29 12:40:00+00:00,5,2.946186822,2.053813178,bangladesh,15,ridge
+bangladesh:387:49968,bangladesh,iub,lecture-room,2,2025-03-30 02:30:00+00:00,True,2025-03-30 02:15:00+00:00,15,12.3418262,2.658173799,bangladesh,15,ridge
+bangladesh:387:50025,bangladesh,iub,lecture-room,2,2025-03-30 07:15:00+00:00,True,2025-03-30 07:05:00+00:00,10,7.45634075,2.54365925,bangladesh,15,ridge
+bangladesh:387:50090,bangladesh,iub,lecture-room,2,2025-03-30 12:40:00+00:00,False,,,,,bangladesh,15,ridge
+bangladesh:387:50275,bangladesh,iub,lecture-room,2,2025-03-31 04:05:00+00:00,True,2025-03-31 03:55:00+00:00,10,7.074450869,2.925549131,bangladesh,15,ridge
+bangladesh:387:50312,bangladesh,iub,lecture-room,2,2025-03-31 07:10:00+00:00,True,2025-03-31 07:00:00+00:00,10,14.99707984,4.997079843,bangladesh,15,ridge
+bangladesh:387:50865,bangladesh,iub,lecture-room,2,2025-04-02 05:15:00+00:00,False,,,,,bangladesh,15,ridge
+bangladesh:387:50927,bangladesh,iub,lecture-room,2,2025-04-02 10:25:00+00:00,True,2025-04-02 10:15:00+00:00,10,10.30141169,0.3014116893,bangladesh,15,ridge
+bangladesh:388:51110,bangladesh,iub,lecture-room,2,2025-04-03 02:15:00+00:00,True,2025-04-03 02:00:00+00:00,15,13.16292617,1.837073835,bangladesh,15,ridge
+bangladesh:391:51136,bangladesh,iub,lecture-room,2,2025-04-03 15:00:00+00:00,False,,,,,bangladesh,15,ridge
+bangladesh:391:51353,bangladesh,iub,lecture-room,2,2025-04-04 02:25:00+00:00,True,2025-04-04 02:15:00+00:00,10,6.334825168,3.665174832,bangladesh,15,ridge
+bangladesh:401:51417,bangladesh,iub,lecture-room,2,2025-04-04 12:50:00+00:00,True,2025-04-04 12:40:00+00:00,10,5.566912096,4.433087904,bangladesh,15,ridge
+bangladesh:401:51584,bangladesh,iub,lecture-room,2,2025-04-05 02:45:00+00:00,False,,,,,bangladesh,15,ridge
+bangladesh:401:51638,bangladesh,iub,lecture-room,2,2025-04-05 07:15:00+00:00,True,2025-04-05 07:05:00+00:00,10,7.493426762,2.506573238,bangladesh,15,ridge
+bangladesh:401:51678,bangladesh,iub,lecture-room,2,2025-04-05 10:35:00+00:00,True,2025-04-05 10:20:00+00:00,15,14.58322098,0.4167790221,bangladesh,15,ridge
+bangladesh:401:51696,bangladesh,iub,lecture-room,2,2025-04-05 12:05:00+00:00,False,,,,,bangladesh,15,ridge
+bangladesh:401:51703,bangladesh,iub,lecture-room,2,2025-04-05 12:40:00+00:00,False,,,,,bangladesh,15,ridge
+bangladesh:402:51857,bangladesh,iub,lecture-room,2,2025-04-06 02:40:00+00:00,False,,,,,bangladesh,15,ridge
+bangladesh:404:51886,bangladesh,iub,lecture-room,2,2025-04-06 05:30:00+00:00,True,2025-04-06 05:25:00+00:00,5,10.2166059,5.216605899,bangladesh,15,ridge
+bangladesh:404:51907,bangladesh,iub,lecture-room,2,2025-04-06 07:15:00+00:00,True,2025-04-06 07:05:00+00:00,10,12.76536546,2.765365458,bangladesh,15,ridge
+bangladesh:405:52167,bangladesh,iub,lecture-room,2,2025-04-07 06:10:00+00:00,True,2025-04-07 05:55:00+00:00,15,9.282218065,5.717781935,bangladesh,15,ridge
+bangladesh:407:52192,bangladesh,iub,lecture-room,2,2025-04-07 08:45:00+00:00,True,2025-04-07 08:40:00+00:00,5,3.216727875,1.783272125,bangladesh,15,ridge
+bangladesh:380:47384,bangladesh,iub,lecture-room,2,2025-03-19 07:30:00+00:00,True,2025-03-19 07:20:00+00:00,10,6.038770829,3.961229171,bangladesh,15,random_forest
+bangladesh:380:47641,bangladesh,iub,lecture-room,2,2025-03-20 04:55:00+00:00,False,,,,,bangladesh,15,random_forest
+bangladesh:380:47650,bangladesh,iub,lecture-room,2,2025-03-20 05:40:00+00:00,True,2025-03-20 05:25:00+00:00,15,11.61195991,3.388040094,bangladesh,15,random_forest
+bangladesh:380:47899,bangladesh,iub,lecture-room,2,2025-03-21 02:25:00+00:00,True,2025-03-21 02:10:00+00:00,15,14.85089022,0.1491097838,bangladesh,15,random_forest
+bangladesh:381:47953,bangladesh,iub,lecture-room,2,2025-03-21 07:00:00+00:00,False,,,,,bangladesh,15,random_forest
+bangladesh:382:48256,bangladesh,iub,lecture-room,2,2025-03-24 03:20:00+00:00,True,2025-03-24 03:05:00+00:00,15,3.577955669,11.42204433,bangladesh,15,random_forest
+bangladesh:384:48299,bangladesh,iub,lecture-room,2,2025-03-24 07:10:00+00:00,True,2025-03-24 06:55:00+00:00,15,14.32109674,0.6789032633,bangladesh,15,random_forest
+bangladesh:384:48339,bangladesh,iub,lecture-room,2,2025-03-24 10:30:00+00:00,True,2025-03-24 10:20:00+00:00,10,11.19672438,1.196724377,bangladesh,15,random_forest
+bangladesh:384:48820,bangladesh,iub,lecture-room,2,2025-03-26 02:35:00+00:00,False,,,,,bangladesh,15,random_forest
+bangladesh:384:48860,bangladesh,iub,lecture-room,2,2025-03-26 05:55:00+00:00,True,2025-03-26 05:40:00+00:00,15,13.97781046,1.022189543,bangladesh,15,random_forest
+bangladesh:384:48896,bangladesh,iub,lecture-room,2,2025-03-26 08:55:00+00:00,True,2025-03-26 08:45:00+00:00,10,6.365308532,3.634691468,bangladesh,15,random_forest
+bangladesh:384:49129,bangladesh,iub,lecture-room,2,2025-03-27 04:20:00+00:00,False,,,,,bangladesh,15,random_forest
+bangladesh:384:49391,bangladesh,iub,lecture-room,2,2025-03-28 02:10:00+00:00,True,2025-03-28 02:00:00+00:00,10,5.130483034,4.869516966,bangladesh,15,random_forest
+bangladesh:384:49451,bangladesh,iub,lecture-room,2,2025-03-28 07:10:00+00:00,True,2025-03-28 07:05:00+00:00,5,3.013905102,1.986094898,bangladesh,15,random_forest
+bangladesh:384:49684,bangladesh,iub,lecture-room,2,2025-03-29 02:35:00+00:00,True,2025-03-29 02:20:00+00:00,15,13.05781346,1.942186545,bangladesh,15,random_forest
+bangladesh:384:49709,bangladesh,iub,lecture-room,2,2025-03-29 04:40:00+00:00,False,,,,,bangladesh,15,random_forest
+bangladesh:384:49723,bangladesh,iub,lecture-room,2,2025-03-29 05:50:00+00:00,False,,,,,bangladesh,15,random_forest
+bangladesh:384:49739,bangladesh,iub,lecture-room,2,2025-03-29 07:10:00+00:00,True,2025-03-29 07:00:00+00:00,10,7.449537918,2.550462082,bangladesh,15,random_forest
+bangladesh:387:49803,bangladesh,iub,lecture-room,2,2025-03-29 12:45:00+00:00,True,2025-03-29 12:40:00+00:00,5,2.440685966,2.559314034,bangladesh,15,random_forest
+bangladesh:387:49968,bangladesh,iub,lecture-room,2,2025-03-30 02:30:00+00:00,True,2025-03-30 02:15:00+00:00,15,10.96386104,4.036138957,bangladesh,15,random_forest
+bangladesh:387:50025,bangladesh,iub,lecture-room,2,2025-03-30 07:15:00+00:00,True,2025-03-30 07:05:00+00:00,10,6.941044519,3.058955481,bangladesh,15,random_forest
+bangladesh:387:50090,bangladesh,iub,lecture-room,2,2025-03-30 12:40:00+00:00,True,2025-03-30 12:35:00+00:00,5,13.19261246,8.192612463,bangladesh,15,random_forest
+bangladesh:387:50275,bangladesh,iub,lecture-room,2,2025-03-31 04:05:00+00:00,True,2025-03-31 03:55:00+00:00,10,5.142282139,4.857717861,bangladesh,15,random_forest
+bangladesh:387:50312,bangladesh,iub,lecture-room,2,2025-03-31 07:10:00+00:00,True,2025-03-31 07:00:00+00:00,10,11.79125456,1.791254562,bangladesh,15,random_forest
+bangladesh:387:50865,bangladesh,iub,lecture-room,2,2025-04-02 05:15:00+00:00,False,,,,,bangladesh,15,random_forest
+bangladesh:387:50927,bangladesh,iub,lecture-room,2,2025-04-02 10:25:00+00:00,True,2025-04-02 10:15:00+00:00,10,8.729660556,1.270339444,bangladesh,15,random_forest
+bangladesh:388:51110,bangladesh,iub,lecture-room,2,2025-04-03 02:15:00+00:00,True,2025-04-03 02:00:00+00:00,15,11.05469758,3.945302421,bangladesh,15,random_forest
+bangladesh:391:51136,bangladesh,iub,lecture-room,2,2025-04-03 15:00:00+00:00,False,,,,,bangladesh,15,random_forest
+bangladesh:391:51353,bangladesh,iub,lecture-room,2,2025-04-04 02:25:00+00:00,True,2025-04-04 02:10:00+00:00,15,14.95988182,0.04011818274,bangladesh,15,random_forest
+bangladesh:401:51417,bangladesh,iub,lecture-room,2,2025-04-04 12:50:00+00:00,True,2025-04-04 12:40:00+00:00,10,4.164241903,5.835758097,bangladesh,15,random_forest
+bangladesh:401:51584,bangladesh,iub,lecture-room,2,2025-04-05 02:45:00+00:00,False,,,,,bangladesh,15,random_forest
+bangladesh:401:51638,bangladesh,iub,lecture-room,2,2025-04-05 07:15:00+00:00,True,2025-04-05 07:05:00+00:00,10,6.293307812,3.706692188,bangladesh,15,random_forest
+bangladesh:401:51678,bangladesh,iub,lecture-room,2,2025-04-05 10:35:00+00:00,True,2025-04-05 10:20:00+00:00,15,14.24960606,0.7503939358,bangladesh,15,random_forest
+bangladesh:401:51696,bangladesh,iub,lecture-room,2,2025-04-05 12:05:00+00:00,False,,,,,bangladesh,15,random_forest
+bangladesh:401:51703,bangladesh,iub,lecture-room,2,2025-04-05 12:40:00+00:00,True,2025-04-05 12:35:00+00:00,5,4.795355598,0.2046444018,bangladesh,15,random_forest
+bangladesh:402:51857,bangladesh,iub,lecture-room,2,2025-04-06 02:40:00+00:00,False,,,,,bangladesh,15,random_forest
+bangladesh:404:51886,bangladesh,iub,lecture-room,2,2025-04-06 05:30:00+00:00,True,2025-04-06 05:25:00+00:00,5,5.820193776,0.8201937755,bangladesh,15,random_forest
+bangladesh:404:51907,bangladesh,iub,lecture-room,2,2025-04-06 07:15:00+00:00,True,2025-04-06 07:05:00+00:00,10,10.00251291,0.002512913064,bangladesh,15,random_forest
+bangladesh:405:52167,bangladesh,iub,lecture-room,2,2025-04-07 06:10:00+00:00,False,,,,,bangladesh,15,random_forest
+bangladesh:407:52192,bangladesh,iub,lecture-room,2,2025-04-07 08:45:00+00:00,True,2025-04-07 08:40:00+00:00,5,2.511883729,2.488116271,bangladesh,15,random_forest
+bangladesh:380:47384,bangladesh,iub,lecture-room,2,2025-03-19 07:30:00+00:00,True,2025-03-19 07:20:00+00:00,10,5.509671664,4.490328336,bangladesh,15,hist_gradient
+bangladesh:380:47641,bangladesh,iub,lecture-room,2,2025-03-20 04:55:00+00:00,False,,,,,bangladesh,15,hist_gradient
+bangladesh:380:47650,bangladesh,iub,lecture-room,2,2025-03-20 05:40:00+00:00,True,2025-03-20 05:25:00+00:00,15,9.920218038,5.079781962,bangladesh,15,hist_gradient
+bangladesh:380:47899,bangladesh,iub,lecture-room,2,2025-03-21 02:25:00+00:00,True,2025-03-21 02:15:00+00:00,10,6.517434303,3.482565697,bangladesh,15,hist_gradient
+bangladesh:381:47953,bangladesh,iub,lecture-room,2,2025-03-21 07:00:00+00:00,False,,,,,bangladesh,15,hist_gradient
+bangladesh:382:48256,bangladesh,iub,lecture-room,2,2025-03-24 03:20:00+00:00,True,2025-03-24 03:05:00+00:00,15,2.079552258,12.92044774,bangladesh,15,hist_gradient
+bangladesh:384:48299,bangladesh,iub,lecture-room,2,2025-03-24 07:10:00+00:00,True,2025-03-24 07:00:00+00:00,10,10.69146638,0.6914663758,bangladesh,15,hist_gradient
+bangladesh:384:48339,bangladesh,iub,lecture-room,2,2025-03-24 10:30:00+00:00,True,2025-03-24 10:20:00+00:00,10,12.33582476,2.335824763,bangladesh,15,hist_gradient
+bangladesh:384:48820,bangladesh,iub,lecture-room,2,2025-03-26 02:35:00+00:00,False,,,,,bangladesh,15,hist_gradient
+bangladesh:384:48860,bangladesh,iub,lecture-room,2,2025-03-26 05:55:00+00:00,False,,,,,bangladesh,15,hist_gradient
+bangladesh:384:48896,bangladesh,iub,lecture-room,2,2025-03-26 08:55:00+00:00,True,2025-03-26 08:40:00+00:00,15,14.58537465,0.4146253512,bangladesh,15,hist_gradient
+bangladesh:384:49129,bangladesh,iub,lecture-room,2,2025-03-27 04:20:00+00:00,False,,,,,bangladesh,15,hist_gradient
+bangladesh:384:49391,bangladesh,iub,lecture-room,2,2025-03-28 02:10:00+00:00,True,2025-03-28 02:00:00+00:00,10,4.434201637,5.565798363,bangladesh,15,hist_gradient
+bangladesh:384:49451,bangladesh,iub,lecture-room,2,2025-03-28 07:10:00+00:00,True,2025-03-28 07:00:00+00:00,10,12.76649493,2.766494935,bangladesh,15,hist_gradient
+bangladesh:384:49684,bangladesh,iub,lecture-room,2,2025-03-29 02:35:00+00:00,True,2025-03-29 02:20:00+00:00,15,13.99533591,1.004664092,bangladesh,15,hist_gradient
+bangladesh:384:49709,bangladesh,iub,lecture-room,2,2025-03-29 04:40:00+00:00,False,,,,,bangladesh,15,hist_gradient
+bangladesh:384:49723,bangladesh,iub,lecture-room,2,2025-03-29 05:50:00+00:00,False,,,,,bangladesh,15,hist_gradient
+bangladesh:384:49739,bangladesh,iub,lecture-room,2,2025-03-29 07:10:00+00:00,True,2025-03-29 07:00:00+00:00,10,7.802854791,2.197145209,bangladesh,15,hist_gradient
+bangladesh:387:49803,bangladesh,iub,lecture-room,2,2025-03-29 12:45:00+00:00,True,2025-03-29 12:40:00+00:00,5,1.509010566,3.490989434,bangladesh,15,hist_gradient
+bangladesh:387:49968,bangladesh,iub,lecture-room,2,2025-03-30 02:30:00+00:00,True,2025-03-30 02:15:00+00:00,15,13.72120183,1.27879817,bangladesh,15,hist_gradient
+bangladesh:387:50025,bangladesh,iub,lecture-room,2,2025-03-30 07:15:00+00:00,True,2025-03-30 07:05:00+00:00,10,5.71309162,4.28690838,bangladesh,15,hist_gradient
+bangladesh:387:50090,bangladesh,iub,lecture-room,2,2025-03-30 12:40:00+00:00,True,2025-03-30 12:35:00+00:00,5,8.846402988,3.846402988,bangladesh,15,hist_gradient
+bangladesh:387:50275,bangladesh,iub,lecture-room,2,2025-03-31 04:05:00+00:00,True,2025-03-31 03:50:00+00:00,15,13.58824512,1.41175488,bangladesh,15,hist_gradient
+bangladesh:387:50312,bangladesh,iub,lecture-room,2,2025-03-31 07:10:00+00:00,True,2025-03-31 07:00:00+00:00,10,11.37685531,1.376855307,bangladesh,15,hist_gradient
+bangladesh:387:50865,bangladesh,iub,lecture-room,2,2025-04-02 05:15:00+00:00,False,,,,,bangladesh,15,hist_gradient
+bangladesh:387:50927,bangladesh,iub,lecture-room,2,2025-04-02 10:25:00+00:00,True,2025-04-02 10:15:00+00:00,10,9.536401825,0.4635981749,bangladesh,15,hist_gradient
+bangladesh:388:51110,bangladesh,iub,lecture-room,2,2025-04-03 02:15:00+00:00,True,2025-04-03 02:00:00+00:00,15,12.55663998,2.443360018,bangladesh,15,hist_gradient
+bangladesh:391:51136,bangladesh,iub,lecture-room,2,2025-04-03 15:00:00+00:00,False,,,,,bangladesh,15,hist_gradient
+bangladesh:391:51353,bangladesh,iub,lecture-room,2,2025-04-04 02:25:00+00:00,True,2025-04-04 02:15:00+00:00,10,5.211145966,4.788854034,bangladesh,15,hist_gradient
+bangladesh:401:51417,bangladesh,iub,lecture-room,2,2025-04-04 12:50:00+00:00,True,2025-04-04 12:35:00+00:00,15,14.63599255,0.3640074543,bangladesh,15,hist_gradient
+bangladesh:401:51584,bangladesh,iub,lecture-room,2,2025-04-05 02:45:00+00:00,False,,,,,bangladesh,15,hist_gradient
+bangladesh:401:51638,bangladesh,iub,lecture-room,2,2025-04-05 07:15:00+00:00,True,2025-04-05 07:05:00+00:00,10,4.985736849,5.014263151,bangladesh,15,hist_gradient
+bangladesh:401:51678,bangladesh,iub,lecture-room,2,2025-04-05 10:35:00+00:00,True,2025-04-05 10:25:00+00:00,10,8.130327051,1.869672949,bangladesh,15,hist_gradient
+bangladesh:401:51696,bangladesh,iub,lecture-room,2,2025-04-05 12:05:00+00:00,False,,,,,bangladesh,15,hist_gradient
+bangladesh:401:51703,bangladesh,iub,lecture-room,2,2025-04-05 12:40:00+00:00,True,2025-04-05 12:35:00+00:00,5,4.103353296,0.8966467042,bangladesh,15,hist_gradient
+bangladesh:402:51857,bangladesh,iub,lecture-room,2,2025-04-06 02:40:00+00:00,False,,,,,bangladesh,15,hist_gradient
+bangladesh:404:51886,bangladesh,iub,lecture-room,2,2025-04-06 05:30:00+00:00,True,2025-04-06 05:20:00+00:00,10,12.51733973,2.517339731,bangladesh,15,hist_gradient
+bangladesh:404:51907,bangladesh,iub,lecture-room,2,2025-04-06 07:15:00+00:00,True,2025-04-06 07:05:00+00:00,10,8.769504907,1.230495093,bangladesh,15,hist_gradient
+bangladesh:405:52167,bangladesh,iub,lecture-room,2,2025-04-07 06:10:00+00:00,False,,,,,bangladesh,15,hist_gradient
+bangladesh:407:52192,bangladesh,iub,lecture-room,2,2025-04-07 08:45:00+00:00,True,2025-04-07 08:40:00+00:00,5,2.161604013,2.838395987,bangladesh,15,hist_gradient
+bangladesh:380:47384,bangladesh,iub,lecture-room,2,2025-03-19 07:30:00+00:00,True,2025-03-19 07:20:00+00:00,10,5.87951116,4.12048884,bangladesh,15,xgboost
+bangladesh:380:47641,bangladesh,iub,lecture-room,2,2025-03-20 04:55:00+00:00,False,,,,,bangladesh,15,xgboost
+bangladesh:380:47650,bangladesh,iub,lecture-room,2,2025-03-20 05:40:00+00:00,True,2025-03-20 05:25:00+00:00,15,11.28056467,3.719435328,bangladesh,15,xgboost
+bangladesh:380:47899,bangladesh,iub,lecture-room,2,2025-03-21 02:25:00+00:00,True,2025-03-21 02:10:00+00:00,15,14.14681879,0.8531812125,bangladesh,15,xgboost
+bangladesh:381:47953,bangladesh,iub,lecture-room,2,2025-03-21 07:00:00+00:00,False,,,,,bangladesh,15,xgboost
+bangladesh:382:48256,bangladesh,iub,lecture-room,2,2025-03-24 03:20:00+00:00,True,2025-03-24 03:05:00+00:00,15,3.424565091,11.57543491,bangladesh,15,xgboost
+bangladesh:384:48299,bangladesh,iub,lecture-room,2,2025-03-24 07:10:00+00:00,True,2025-03-24 06:55:00+00:00,15,14.05555521,0.9444447881,bangladesh,15,xgboost
+bangladesh:384:48339,bangladesh,iub,lecture-room,2,2025-03-24 10:30:00+00:00,True,2025-03-24 10:20:00+00:00,10,11.12990858,1.129908583,bangladesh,15,xgboost
+bangladesh:384:48820,bangladesh,iub,lecture-room,2,2025-03-26 02:35:00+00:00,False,,,,,bangladesh,15,xgboost
+bangladesh:384:48860,bangladesh,iub,lecture-room,2,2025-03-26 05:55:00+00:00,False,,,,,bangladesh,15,xgboost
+bangladesh:384:48896,bangladesh,iub,lecture-room,2,2025-03-26 08:55:00+00:00,True,2025-03-26 08:45:00+00:00,10,7.496349085,2.503650915,bangladesh,15,xgboost
+bangladesh:384:49129,bangladesh,iub,lecture-room,2,2025-03-27 04:20:00+00:00,False,,,,,bangladesh,15,xgboost
+bangladesh:384:49391,bangladesh,iub,lecture-room,2,2025-03-28 02:10:00+00:00,True,2025-03-28 01:55:00+00:00,15,14.52853107,0.4714689313,bangladesh,15,xgboost
+bangladesh:384:49451,bangladesh,iub,lecture-room,2,2025-03-28 07:10:00+00:00,True,2025-03-28 07:00:00+00:00,10,11.80754416,1.807544155,bangladesh,15,xgboost
+bangladesh:384:49684,bangladesh,iub,lecture-room,2,2025-03-29 02:35:00+00:00,True,2025-03-29 02:20:00+00:00,15,14.69856525,0.3014347471,bangladesh,15,xgboost
+bangladesh:384:49709,bangladesh,iub,lecture-room,2,2025-03-29 04:40:00+00:00,False,,,,,bangladesh,15,xgboost
+bangladesh:384:49723,bangladesh,iub,lecture-room,2,2025-03-29 05:50:00+00:00,False,,,,,bangladesh,15,xgboost
+bangladesh:384:49739,bangladesh,iub,lecture-room,2,2025-03-29 07:10:00+00:00,True,2025-03-29 07:00:00+00:00,10,7.933983329,2.066016671,bangladesh,15,xgboost
+bangladesh:387:49803,bangladesh,iub,lecture-room,2,2025-03-29 12:45:00+00:00,True,2025-03-29 12:40:00+00:00,5,1.862686808,3.137313192,bangladesh,15,xgboost
+bangladesh:387:49968,bangladesh,iub,lecture-room,2,2025-03-30 02:30:00+00:00,True,2025-03-30 02:15:00+00:00,15,11.96253853,3.037461473,bangladesh,15,xgboost
+bangladesh:387:50025,bangladesh,iub,lecture-room,2,2025-03-30 07:15:00+00:00,True,2025-03-30 07:05:00+00:00,10,6.42824664,3.57175336,bangladesh,15,xgboost
+bangladesh:387:50090,bangladesh,iub,lecture-room,2,2025-03-30 12:40:00+00:00,True,2025-03-30 12:35:00+00:00,5,7.664308991,2.664308991,bangladesh,15,xgboost
+bangladesh:387:50275,bangladesh,iub,lecture-room,2,2025-03-31 04:05:00+00:00,True,2025-03-31 03:50:00+00:00,15,12.8040252,2.195974796,bangladesh,15,xgboost
+bangladesh:387:50312,bangladesh,iub,lecture-room,2,2025-03-31 07:10:00+00:00,True,2025-03-31 07:00:00+00:00,10,10.61337994,0.61337994,bangladesh,15,xgboost
+bangladesh:387:50865,bangladesh,iub,lecture-room,2,2025-04-02 05:15:00+00:00,False,,,,,bangladesh,15,xgboost
+bangladesh:387:50927,bangladesh,iub,lecture-room,2,2025-04-02 10:25:00+00:00,True,2025-04-02 10:15:00+00:00,10,9.320837454,0.679162546,bangladesh,15,xgboost
+bangladesh:388:51110,bangladesh,iub,lecture-room,2,2025-04-03 02:15:00+00:00,True,2025-04-03 02:00:00+00:00,15,11.95055559,3.049444408,bangladesh,15,xgboost
+bangladesh:391:51136,bangladesh,iub,lecture-room,2,2025-04-03 15:00:00+00:00,False,,,,,bangladesh,15,xgboost
+bangladesh:391:51353,bangladesh,iub,lecture-room,2,2025-04-04 02:25:00+00:00,True,2025-04-04 02:10:00+00:00,15,14.28272404,0.7172759615,bangladesh,15,xgboost
+bangladesh:401:51417,bangladesh,iub,lecture-room,2,2025-04-04 12:50:00+00:00,True,2025-04-04 12:40:00+00:00,10,5.235944371,4.764055629,bangladesh,15,xgboost
+bangladesh:401:51584,bangladesh,iub,lecture-room,2,2025-04-05 02:45:00+00:00,False,,,,,bangladesh,15,xgboost
+bangladesh:401:51638,bangladesh,iub,lecture-room,2,2025-04-05 07:15:00+00:00,True,2025-04-05 07:05:00+00:00,10,4.882600966,5.117399034,bangladesh,15,xgboost
+bangladesh:401:51678,bangladesh,iub,lecture-room,2,2025-04-05 10:35:00+00:00,True,2025-04-05 10:20:00+00:00,15,13.58814287,1.411857127,bangladesh,15,xgboost
+bangladesh:401:51696,bangladesh,iub,lecture-room,2,2025-04-05 12:05:00+00:00,False,,,,,bangladesh,15,xgboost
+bangladesh:401:51703,bangladesh,iub,lecture-room,2,2025-04-05 12:40:00+00:00,True,2025-04-05 12:35:00+00:00,5,5.121639412,0.1216394125,bangladesh,15,xgboost
+bangladesh:402:51857,bangladesh,iub,lecture-room,2,2025-04-06 02:40:00+00:00,False,,,,,bangladesh,15,xgboost
+bangladesh:404:51886,bangladesh,iub,lecture-room,2,2025-04-06 05:30:00+00:00,True,2025-04-06 05:20:00+00:00,10,14.01162876,4.01162876,bangladesh,15,xgboost
+bangladesh:404:51907,bangladesh,iub,lecture-room,2,2025-04-06 07:15:00+00:00,True,2025-04-06 07:05:00+00:00,10,8.310668379,1.689331621,bangladesh,15,xgboost
+bangladesh:405:52167,bangladesh,iub,lecture-room,2,2025-04-07 06:10:00+00:00,False,,,,,bangladesh,15,xgboost
+bangladesh:407:52192,bangladesh,iub,lecture-room,2,2025-04-07 08:45:00+00:00,True,2025-04-07 08:40:00+00:00,5,2.393645219,2.606354781,bangladesh,15,xgboost
+bangladesh:380:47384,bangladesh,iub,lecture-room,2,2025-03-19 07:30:00+00:00,False,,,,,bangladesh,20,persistence
+bangladesh:380:47641,bangladesh,iub,lecture-room,2,2025-03-20 04:55:00+00:00,False,,,,,bangladesh,20,persistence
+bangladesh:380:47650,bangladesh,iub,lecture-room,2,2025-03-20 05:40:00+00:00,False,,,,,bangladesh,20,persistence
+bangladesh:380:47899,bangladesh,iub,lecture-room,2,2025-03-21 02:25:00+00:00,False,,,,,bangladesh,20,persistence
+bangladesh:381:47953,bangladesh,iub,lecture-room,2,2025-03-21 07:00:00+00:00,False,,,,,bangladesh,20,persistence
+bangladesh:382:48256,bangladesh,iub,lecture-room,2,2025-03-24 03:20:00+00:00,False,,,,,bangladesh,20,persistence
+bangladesh:384:48299,bangladesh,iub,lecture-room,2,2025-03-24 07:10:00+00:00,False,,,,,bangladesh,20,persistence
+bangladesh:384:48339,bangladesh,iub,lecture-room,2,2025-03-24 10:30:00+00:00,False,,,,,bangladesh,20,persistence
+bangladesh:384:48820,bangladesh,iub,lecture-room,2,2025-03-26 02:35:00+00:00,False,,,,,bangladesh,20,persistence
+bangladesh:384:48860,bangladesh,iub,lecture-room,2,2025-03-26 05:55:00+00:00,False,,,,,bangladesh,20,persistence
+bangladesh:384:48896,bangladesh,iub,lecture-room,2,2025-03-26 08:55:00+00:00,False,,,,,bangladesh,20,persistence
+bangladesh:384:49129,bangladesh,iub,lecture-room,2,2025-03-27 04:20:00+00:00,False,,,,,bangladesh,20,persistence
+bangladesh:384:49391,bangladesh,iub,lecture-room,2,2025-03-28 02:10:00+00:00,False,,,,,bangladesh,20,persistence
+bangladesh:384:49451,bangladesh,iub,lecture-room,2,2025-03-28 07:10:00+00:00,False,,,,,bangladesh,20,persistence
+bangladesh:384:49684,bangladesh,iub,lecture-room,2,2025-03-29 02:35:00+00:00,False,,,,,bangladesh,20,persistence
+bangladesh:384:49709,bangladesh,iub,lecture-room,2,2025-03-29 04:40:00+00:00,False,,,,,bangladesh,20,persistence
+bangladesh:384:49723,bangladesh,iub,lecture-room,2,2025-03-29 05:50:00+00:00,False,,,,,bangladesh,20,persistence
+bangladesh:384:49739,bangladesh,iub,lecture-room,2,2025-03-29 07:10:00+00:00,False,,,,,bangladesh,20,persistence
+bangladesh:387:49803,bangladesh,iub,lecture-room,2,2025-03-29 12:45:00+00:00,False,,,,,bangladesh,20,persistence
+bangladesh:387:49968,bangladesh,iub,lecture-room,2,2025-03-30 02:30:00+00:00,False,,,,,bangladesh,20,persistence
+bangladesh:387:50025,bangladesh,iub,lecture-room,2,2025-03-30 07:15:00+00:00,False,,,,,bangladesh,20,persistence
+bangladesh:387:50090,bangladesh,iub,lecture-room,2,2025-03-30 12:40:00+00:00,False,,,,,bangladesh,20,persistence
+bangladesh:387:50275,bangladesh,iub,lecture-room,2,2025-03-31 04:05:00+00:00,False,,,,,bangladesh,20,persistence
+bangladesh:387:50312,bangladesh,iub,lecture-room,2,2025-03-31 07:10:00+00:00,False,,,,,bangladesh,20,persistence
+bangladesh:387:50865,bangladesh,iub,lecture-room,2,2025-04-02 05:15:00+00:00,False,,,,,bangladesh,20,persistence
+bangladesh:387:50927,bangladesh,iub,lecture-room,2,2025-04-02 10:25:00+00:00,False,,,,,bangladesh,20,persistence
+bangladesh:388:51110,bangladesh,iub,lecture-room,2,2025-04-03 02:15:00+00:00,False,,,,,bangladesh,20,persistence
+bangladesh:391:51136,bangladesh,iub,lecture-room,2,2025-04-03 15:00:00+00:00,False,,,,,bangladesh,20,persistence
+bangladesh:391:51353,bangladesh,iub,lecture-room,2,2025-04-04 02:25:00+00:00,False,,,,,bangladesh,20,persistence
+bangladesh:401:51417,bangladesh,iub,lecture-room,2,2025-04-04 12:50:00+00:00,False,,,,,bangladesh,20,persistence
+bangladesh:401:51584,bangladesh,iub,lecture-room,2,2025-04-05 02:45:00+00:00,False,,,,,bangladesh,20,persistence
+bangladesh:401:51638,bangladesh,iub,lecture-room,2,2025-04-05 07:15:00+00:00,False,,,,,bangladesh,20,persistence
+bangladesh:401:51678,bangladesh,iub,lecture-room,2,2025-04-05 10:35:00+00:00,False,,,,,bangladesh,20,persistence
+bangladesh:401:51696,bangladesh,iub,lecture-room,2,2025-04-05 12:05:00+00:00,False,,,,,bangladesh,20,persistence
+bangladesh:401:51703,bangladesh,iub,lecture-room,2,2025-04-05 12:40:00+00:00,False,,,,,bangladesh,20,persistence
+bangladesh:402:51857,bangladesh,iub,lecture-room,2,2025-04-06 02:40:00+00:00,False,,,,,bangladesh,20,persistence
+bangladesh:404:51886,bangladesh,iub,lecture-room,2,2025-04-06 05:30:00+00:00,False,,,,,bangladesh,20,persistence
+bangladesh:404:51907,bangladesh,iub,lecture-room,2,2025-04-06 07:15:00+00:00,False,,,,,bangladesh,20,persistence
+bangladesh:405:52167,bangladesh,iub,lecture-room,2,2025-04-07 06:10:00+00:00,False,,,,,bangladesh,20,persistence
+bangladesh:407:52192,bangladesh,iub,lecture-room,2,2025-04-07 08:45:00+00:00,False,,,,,bangladesh,20,persistence
+bangladesh:380:47384,bangladesh,iub,lecture-room,2,2025-03-19 07:30:00+00:00,False,,,,,bangladesh,20,trend_common
+bangladesh:380:47641,bangladesh,iub,lecture-room,2,2025-03-20 04:55:00+00:00,False,,,,,bangladesh,20,trend_common
+bangladesh:380:47650,bangladesh,iub,lecture-room,2,2025-03-20 05:40:00+00:00,True,2025-03-20 05:25:00+00:00,15,12.73809524,2.261904762,bangladesh,20,trend_common
+bangladesh:380:47899,bangladesh,iub,lecture-room,2,2025-03-21 02:25:00+00:00,True,2025-03-21 02:10:00+00:00,15,13.09782609,1.902173913,bangladesh,20,trend_common
+bangladesh:381:47953,bangladesh,iub,lecture-room,2,2025-03-21 07:00:00+00:00,False,,,,,bangladesh,20,trend_common
+bangladesh:382:48256,bangladesh,iub,lecture-room,2,2025-03-24 03:20:00+00:00,False,,,,,bangladesh,20,trend_common
+bangladesh:384:48299,bangladesh,iub,lecture-room,2,2025-03-24 07:10:00+00:00,True,2025-03-24 06:50:00+00:00,20,18.1025641,1.897435897,bangladesh,20,trend_common
+bangladesh:384:48339,bangladesh,iub,lecture-room,2,2025-03-24 10:30:00+00:00,True,2025-03-24 10:20:00+00:00,10,10.94059406,0.9405940594,bangladesh,20,trend_common
+bangladesh:384:48820,bangladesh,iub,lecture-room,2,2025-03-26 02:35:00+00:00,False,,,,,bangladesh,20,trend_common
+bangladesh:384:48860,bangladesh,iub,lecture-room,2,2025-03-26 05:55:00+00:00,True,2025-03-26 05:40:00+00:00,15,11.35135135,3.648648649,bangladesh,20,trend_common
+bangladesh:384:48896,bangladesh,iub,lecture-room,2,2025-03-26 08:55:00+00:00,True,2025-03-26 08:45:00+00:00,10,7.621621622,2.378378378,bangladesh,20,trend_common
+bangladesh:384:49129,bangladesh,iub,lecture-room,2,2025-03-27 04:20:00+00:00,False,,,,,bangladesh,20,trend_common
+bangladesh:384:49391,bangladesh,iub,lecture-room,2,2025-03-28 02:10:00+00:00,True,2025-03-28 01:55:00+00:00,15,12.11009174,2.889908257,bangladesh,20,trend_common
+bangladesh:384:49451,bangladesh,iub,lecture-room,2,2025-03-28 07:10:00+00:00,True,2025-03-28 07:00:00+00:00,10,17.08333333,7.083333333,bangladesh,20,trend_common
+bangladesh:384:49684,bangladesh,iub,lecture-room,2,2025-03-29 02:35:00+00:00,True,2025-03-29 02:15:00+00:00,20,19.51388889,0.4861111111,bangladesh,20,trend_common
+bangladesh:384:49709,bangladesh,iub,lecture-room,2,2025-03-29 04:40:00+00:00,False,,,,,bangladesh,20,trend_common
+bangladesh:384:49723,bangladesh,iub,lecture-room,2,2025-03-29 05:50:00+00:00,False,,,,,bangladesh,20,trend_common
+bangladesh:384:49739,bangladesh,iub,lecture-room,2,2025-03-29 07:10:00+00:00,True,2025-03-29 07:00:00+00:00,10,7.194570136,2.805429864,bangladesh,20,trend_common
+bangladesh:387:49803,bangladesh,iub,lecture-room,2,2025-03-29 12:45:00+00:00,True,2025-03-29 12:40:00+00:00,5,2.872340426,2.127659574,bangladesh,20,trend_common
+bangladesh:387:49968,bangladesh,iub,lecture-room,2,2025-03-30 02:30:00+00:00,True,2025-03-30 02:10:00+00:00,20,18.0952381,1.904761905,bangladesh,20,trend_common
+bangladesh:387:50025,bangladesh,iub,lecture-room,2,2025-03-30 07:15:00+00:00,True,2025-03-30 07:05:00+00:00,10,7.197452229,2.802547771,bangladesh,20,trend_common
+bangladesh:387:50090,bangladesh,iub,lecture-room,2,2025-03-30 12:40:00+00:00,True,2025-03-30 12:35:00+00:00,5,10,5,bangladesh,20,trend_common
+bangladesh:387:50275,bangladesh,iub,lecture-room,2,2025-03-31 04:05:00+00:00,True,2025-03-31 03:50:00+00:00,15,18.81355932,3.813559322,bangladesh,20,trend_common
+bangladesh:387:50312,bangladesh,iub,lecture-room,2,2025-03-31 07:10:00+00:00,True,2025-03-31 07:00:00+00:00,10,11.08247423,1.082474227,bangladesh,20,trend_common
+bangladesh:387:50865,bangladesh,iub,lecture-room,2,2025-04-02 05:15:00+00:00,True,2025-04-02 04:55:00+00:00,20,12.26190476,7.738095238,bangladesh,20,trend_common
+bangladesh:387:50927,bangladesh,iub,lecture-room,2,2025-04-02 10:25:00+00:00,True,2025-04-02 10:15:00+00:00,10,9.086538462,0.9134615385,bangladesh,20,trend_common
+bangladesh:388:51110,bangladesh,iub,lecture-room,2,2025-04-03 02:15:00+00:00,True,2025-04-03 02:00:00+00:00,15,10.22222222,4.777777778,bangladesh,20,trend_common
+bangladesh:391:51136,bangladesh,iub,lecture-room,2,2025-04-03 15:00:00+00:00,False,,,,,bangladesh,20,trend_common
+bangladesh:391:51353,bangladesh,iub,lecture-room,2,2025-04-04 02:25:00+00:00,True,2025-04-04 02:10:00+00:00,15,14.52380952,0.4761904762,bangladesh,20,trend_common
+bangladesh:401:51417,bangladesh,iub,lecture-room,2,2025-04-04 12:50:00+00:00,True,2025-04-04 12:40:00+00:00,10,5.25974026,4.74025974,bangladesh,20,trend_common
+bangladesh:401:51584,bangladesh,iub,lecture-room,2,2025-04-05 02:45:00+00:00,False,,,,,bangladesh,20,trend_common
+bangladesh:401:51638,bangladesh,iub,lecture-room,2,2025-04-05 07:15:00+00:00,True,2025-04-05 07:05:00+00:00,10,6.603773585,3.396226415,bangladesh,20,trend_common
+bangladesh:401:51678,bangladesh,iub,lecture-room,2,2025-04-05 10:35:00+00:00,True,2025-04-05 10:20:00+00:00,15,12.4,2.6,bangladesh,20,trend_common
+bangladesh:401:51696,bangladesh,iub,lecture-room,2,2025-04-05 12:05:00+00:00,False,,,,,bangladesh,20,trend_common
+bangladesh:401:51703,bangladesh,iub,lecture-room,2,2025-04-05 12:40:00+00:00,True,2025-04-05 12:35:00+00:00,5,9,4,bangladesh,20,trend_common
+bangladesh:402:51857,bangladesh,iub,lecture-room,2,2025-04-06 02:40:00+00:00,False,,,,,bangladesh,20,trend_common
+bangladesh:404:51886,bangladesh,iub,lecture-room,2,2025-04-06 05:30:00+00:00,True,2025-04-06 05:20:00+00:00,10,19.48051948,9.480519481,bangladesh,20,trend_common
+bangladesh:404:51907,bangladesh,iub,lecture-room,2,2025-04-06 07:15:00+00:00,True,2025-04-06 07:05:00+00:00,10,10.625,0.625,bangladesh,20,trend_common
+bangladesh:405:52167,bangladesh,iub,lecture-room,2,2025-04-07 06:10:00+00:00,False,,,,,bangladesh,20,trend_common
+bangladesh:407:52192,bangladesh,iub,lecture-room,2,2025-04-07 08:45:00+00:00,True,2025-04-07 08:40:00+00:00,5,3.559322034,1.440677966,bangladesh,20,trend_common
+bangladesh:380:47384,bangladesh,iub,lecture-room,2,2025-03-19 07:30:00+00:00,False,,,,,bangladesh,20,trend_original
+bangladesh:380:47641,bangladesh,iub,lecture-room,2,2025-03-20 04:55:00+00:00,False,,,,,bangladesh,20,trend_original
+bangladesh:380:47650,bangladesh,iub,lecture-room,2,2025-03-20 05:40:00+00:00,True,2025-03-20 05:25:00+00:00,15,12.7,2.3,bangladesh,20,trend_original
+bangladesh:380:47899,bangladesh,iub,lecture-room,2,2025-03-21 02:25:00+00:00,True,2025-03-21 02:10:00+00:00,15,13.1,1.9,bangladesh,20,trend_original
+bangladesh:381:47953,bangladesh,iub,lecture-room,2,2025-03-21 07:00:00+00:00,False,,,,,bangladesh,20,trend_original
+bangladesh:382:48256,bangladesh,iub,lecture-room,2,2025-03-24 03:20:00+00:00,False,,,,,bangladesh,20,trend_original
+bangladesh:384:48299,bangladesh,iub,lecture-room,2,2025-03-24 07:10:00+00:00,True,2025-03-24 06:50:00+00:00,20,18.1,1.9,bangladesh,20,trend_original
+bangladesh:384:48339,bangladesh,iub,lecture-room,2,2025-03-24 10:30:00+00:00,True,2025-03-24 10:20:00+00:00,10,10.9,0.9,bangladesh,20,trend_original
+bangladesh:384:48820,bangladesh,iub,lecture-room,2,2025-03-26 02:35:00+00:00,False,,,,,bangladesh,20,trend_original
+bangladesh:384:48860,bangladesh,iub,lecture-room,2,2025-03-26 05:55:00+00:00,True,2025-03-26 05:40:00+00:00,15,11.4,3.6,bangladesh,20,trend_original
+bangladesh:384:48896,bangladesh,iub,lecture-room,2,2025-03-26 08:55:00+00:00,True,2025-03-26 08:45:00+00:00,10,7.6,2.4,bangladesh,20,trend_original
+bangladesh:384:49129,bangladesh,iub,lecture-room,2,2025-03-27 04:20:00+00:00,False,,,,,bangladesh,20,trend_original
+bangladesh:384:49391,bangladesh,iub,lecture-room,2,2025-03-28 02:10:00+00:00,True,2025-03-28 01:55:00+00:00,15,12.1,2.9,bangladesh,20,trend_original
+bangladesh:384:49451,bangladesh,iub,lecture-room,2,2025-03-28 07:10:00+00:00,True,2025-03-28 07:00:00+00:00,10,17.1,7.1,bangladesh,20,trend_original
+bangladesh:384:49684,bangladesh,iub,lecture-room,2,2025-03-29 02:35:00+00:00,True,2025-03-29 02:15:00+00:00,20,19.5,0.5,bangladesh,20,trend_original
+bangladesh:384:49709,bangladesh,iub,lecture-room,2,2025-03-29 04:40:00+00:00,False,,,,,bangladesh,20,trend_original
+bangladesh:384:49723,bangladesh,iub,lecture-room,2,2025-03-29 05:50:00+00:00,False,,,,,bangladesh,20,trend_original
+bangladesh:384:49739,bangladesh,iub,lecture-room,2,2025-03-29 07:10:00+00:00,True,2025-03-29 07:00:00+00:00,10,7.2,2.8,bangladesh,20,trend_original
+bangladesh:387:49803,bangladesh,iub,lecture-room,2,2025-03-29 12:45:00+00:00,True,2025-03-29 12:40:00+00:00,5,2.9,2.1,bangladesh,20,trend_original
+bangladesh:387:49968,bangladesh,iub,lecture-room,2,2025-03-30 02:30:00+00:00,True,2025-03-30 02:10:00+00:00,20,18.1,1.9,bangladesh,20,trend_original
+bangladesh:387:50025,bangladesh,iub,lecture-room,2,2025-03-30 07:15:00+00:00,True,2025-03-30 07:05:00+00:00,10,7.2,2.8,bangladesh,20,trend_original
+bangladesh:387:50090,bangladesh,iub,lecture-room,2,2025-03-30 12:40:00+00:00,True,2025-03-30 12:35:00+00:00,5,10,5,bangladesh,20,trend_original
+bangladesh:387:50275,bangladesh,iub,lecture-room,2,2025-03-31 04:05:00+00:00,True,2025-03-31 03:50:00+00:00,15,18.8,3.8,bangladesh,20,trend_original
+bangladesh:387:50312,bangladesh,iub,lecture-room,2,2025-03-31 07:10:00+00:00,True,2025-03-31 07:00:00+00:00,10,11.1,1.1,bangladesh,20,trend_original
+bangladesh:387:50865,bangladesh,iub,lecture-room,2,2025-04-02 05:15:00+00:00,True,2025-04-02 04:55:00+00:00,20,12.3,7.7,bangladesh,20,trend_original
+bangladesh:387:50927,bangladesh,iub,lecture-room,2,2025-04-02 10:25:00+00:00,True,2025-04-02 10:15:00+00:00,10,9.1,0.9,bangladesh,20,trend_original
+bangladesh:388:51110,bangladesh,iub,lecture-room,2,2025-04-03 02:15:00+00:00,True,2025-04-03 02:00:00+00:00,15,10.2,4.8,bangladesh,20,trend_original
+bangladesh:391:51136,bangladesh,iub,lecture-room,2,2025-04-03 15:00:00+00:00,False,,,,,bangladesh,20,trend_original
+bangladesh:391:51353,bangladesh,iub,lecture-room,2,2025-04-04 02:25:00+00:00,True,2025-04-04 02:10:00+00:00,15,14.5,0.5,bangladesh,20,trend_original
+bangladesh:401:51417,bangladesh,iub,lecture-room,2,2025-04-04 12:50:00+00:00,True,2025-04-04 12:40:00+00:00,10,5.3,4.7,bangladesh,20,trend_original
+bangladesh:401:51584,bangladesh,iub,lecture-room,2,2025-04-05 02:45:00+00:00,False,,,,,bangladesh,20,trend_original
+bangladesh:401:51638,bangladesh,iub,lecture-room,2,2025-04-05 07:15:00+00:00,True,2025-04-05 07:05:00+00:00,10,6.6,3.4,bangladesh,20,trend_original
+bangladesh:401:51678,bangladesh,iub,lecture-room,2,2025-04-05 10:35:00+00:00,True,2025-04-05 10:20:00+00:00,15,12.4,2.6,bangladesh,20,trend_original
+bangladesh:401:51696,bangladesh,iub,lecture-room,2,2025-04-05 12:05:00+00:00,False,,,,,bangladesh,20,trend_original
+bangladesh:401:51703,bangladesh,iub,lecture-room,2,2025-04-05 12:40:00+00:00,True,2025-04-05 12:35:00+00:00,5,9,4,bangladesh,20,trend_original
+bangladesh:402:51857,bangladesh,iub,lecture-room,2,2025-04-06 02:40:00+00:00,False,,,,,bangladesh,20,trend_original
+bangladesh:404:51886,bangladesh,iub,lecture-room,2,2025-04-06 05:30:00+00:00,True,2025-04-06 05:20:00+00:00,10,19.5,9.5,bangladesh,20,trend_original
+bangladesh:404:51907,bangladesh,iub,lecture-room,2,2025-04-06 07:15:00+00:00,True,2025-04-06 07:05:00+00:00,10,10.6,0.6,bangladesh,20,trend_original
+bangladesh:405:52167,bangladesh,iub,lecture-room,2,2025-04-07 06:10:00+00:00,False,,,,,bangladesh,20,trend_original
+bangladesh:407:52192,bangladesh,iub,lecture-room,2,2025-04-07 08:45:00+00:00,True,2025-04-07 08:40:00+00:00,5,3.6,1.4,bangladesh,20,trend_original
+bangladesh:380:47384,bangladesh,iub,lecture-room,2,2025-03-19 07:30:00+00:00,True,2025-03-19 07:10:00+00:00,20,,,bangladesh,20,fixed800
+bangladesh:380:47641,bangladesh,iub,lecture-room,2,2025-03-20 04:55:00+00:00,False,,,,,bangladesh,20,fixed800
+bangladesh:380:47650,bangladesh,iub,lecture-room,2,2025-03-20 05:40:00+00:00,False,,,,,bangladesh,20,fixed800
+bangladesh:380:47899,bangladesh,iub,lecture-room,2,2025-03-21 02:25:00+00:00,True,2025-03-21 02:15:00+00:00,10,,,bangladesh,20,fixed800
+bangladesh:381:47953,bangladesh,iub,lecture-room,2,2025-03-21 07:00:00+00:00,False,,,,,bangladesh,20,fixed800
+bangladesh:382:48256,bangladesh,iub,lecture-room,2,2025-03-24 03:20:00+00:00,False,,,,,bangladesh,20,fixed800
+bangladesh:384:48299,bangladesh,iub,lecture-room,2,2025-03-24 07:10:00+00:00,True,2025-03-24 07:00:00+00:00,10,,,bangladesh,20,fixed800
+bangladesh:384:48339,bangladesh,iub,lecture-room,2,2025-03-24 10:30:00+00:00,True,2025-03-24 10:25:00+00:00,5,,,bangladesh,20,fixed800
+bangladesh:384:48820,bangladesh,iub,lecture-room,2,2025-03-26 02:35:00+00:00,True,2025-03-26 02:15:00+00:00,20,,,bangladesh,20,fixed800
+bangladesh:384:48860,bangladesh,iub,lecture-room,2,2025-03-26 05:55:00+00:00,True,2025-03-26 05:40:00+00:00,15,,,bangladesh,20,fixed800
+bangladesh:384:48896,bangladesh,iub,lecture-room,2,2025-03-26 08:55:00+00:00,True,2025-03-26 08:45:00+00:00,10,,,bangladesh,20,fixed800
+bangladesh:384:49129,bangladesh,iub,lecture-room,2,2025-03-27 04:20:00+00:00,True,2025-03-27 04:00:00+00:00,20,,,bangladesh,20,fixed800
+bangladesh:384:49391,bangladesh,iub,lecture-room,2,2025-03-28 02:10:00+00:00,True,2025-03-28 02:00:00+00:00,10,,,bangladesh,20,fixed800
+bangladesh:384:49451,bangladesh,iub,lecture-room,2,2025-03-28 07:10:00+00:00,True,2025-03-28 07:05:00+00:00,5,,,bangladesh,20,fixed800
+bangladesh:384:49684,bangladesh,iub,lecture-room,2,2025-03-29 02:35:00+00:00,True,2025-03-29 02:25:00+00:00,10,,,bangladesh,20,fixed800
+bangladesh:384:49709,bangladesh,iub,lecture-room,2,2025-03-29 04:40:00+00:00,False,,,,,bangladesh,20,fixed800
+bangladesh:384:49723,bangladesh,iub,lecture-room,2,2025-03-29 05:50:00+00:00,True,2025-03-29 05:30:00+00:00,20,,,bangladesh,20,fixed800
+bangladesh:384:49739,bangladesh,iub,lecture-room,2,2025-03-29 07:10:00+00:00,True,2025-03-29 07:00:00+00:00,10,,,bangladesh,20,fixed800
+bangladesh:387:49803,bangladesh,iub,lecture-room,2,2025-03-29 12:45:00+00:00,False,,,,,bangladesh,20,fixed800
+bangladesh:387:49968,bangladesh,iub,lecture-room,2,2025-03-30 02:30:00+00:00,True,2025-03-30 02:20:00+00:00,10,,,bangladesh,20,fixed800
+bangladesh:387:50025,bangladesh,iub,lecture-room,2,2025-03-30 07:15:00+00:00,True,2025-03-30 07:05:00+00:00,10,,,bangladesh,20,fixed800
+bangladesh:387:50090,bangladesh,iub,lecture-room,2,2025-03-30 12:40:00+00:00,False,,,,,bangladesh,20,fixed800
+bangladesh:387:50275,bangladesh,iub,lecture-room,2,2025-03-31 04:05:00+00:00,True,2025-03-31 03:55:00+00:00,10,,,bangladesh,20,fixed800
+bangladesh:387:50312,bangladesh,iub,lecture-room,2,2025-03-31 07:10:00+00:00,True,2025-03-31 07:05:00+00:00,5,,,bangladesh,20,fixed800
+bangladesh:387:50865,bangladesh,iub,lecture-room,2,2025-04-02 05:15:00+00:00,True,2025-04-02 05:00:00+00:00,15,,,bangladesh,20,fixed800
+bangladesh:387:50927,bangladesh,iub,lecture-room,2,2025-04-02 10:25:00+00:00,True,2025-04-02 10:15:00+00:00,10,,,bangladesh,20,fixed800
+bangladesh:388:51110,bangladesh,iub,lecture-room,2,2025-04-03 02:15:00+00:00,True,2025-04-03 02:05:00+00:00,10,,,bangladesh,20,fixed800
+bangladesh:391:51136,bangladesh,iub,lecture-room,2,2025-04-03 15:00:00+00:00,False,,,,,bangladesh,20,fixed800
+bangladesh:391:51353,bangladesh,iub,lecture-room,2,2025-04-04 02:25:00+00:00,True,2025-04-04 02:15:00+00:00,10,,,bangladesh,20,fixed800
+bangladesh:401:51417,bangladesh,iub,lecture-room,2,2025-04-04 12:50:00+00:00,True,2025-04-04 12:35:00+00:00,15,,,bangladesh,20,fixed800
+bangladesh:401:51584,bangladesh,iub,lecture-room,2,2025-04-05 02:45:00+00:00,True,2025-04-05 02:25:00+00:00,20,,,bangladesh,20,fixed800
+bangladesh:401:51638,bangladesh,iub,lecture-room,2,2025-04-05 07:15:00+00:00,True,2025-04-05 07:05:00+00:00,10,,,bangladesh,20,fixed800
+bangladesh:401:51678,bangladesh,iub,lecture-room,2,2025-04-05 10:35:00+00:00,True,2025-04-05 10:25:00+00:00,10,,,bangladesh,20,fixed800
+bangladesh:401:51696,bangladesh,iub,lecture-room,2,2025-04-05 12:05:00+00:00,False,,,,,bangladesh,20,fixed800
+bangladesh:401:51703,bangladesh,iub,lecture-room,2,2025-04-05 12:40:00+00:00,False,,,,,bangladesh,20,fixed800
+bangladesh:402:51857,bangladesh,iub,lecture-room,2,2025-04-06 02:40:00+00:00,True,2025-04-06 02:20:00+00:00,20,,,bangladesh,20,fixed800
+bangladesh:404:51886,bangladesh,iub,lecture-room,2,2025-04-06 05:30:00+00:00,True,2025-04-06 05:20:00+00:00,10,,,bangladesh,20,fixed800
+bangladesh:404:51907,bangladesh,iub,lecture-room,2,2025-04-06 07:15:00+00:00,True,2025-04-06 07:05:00+00:00,10,,,bangladesh,20,fixed800
+bangladesh:405:52167,bangladesh,iub,lecture-room,2,2025-04-07 06:10:00+00:00,True,2025-04-07 05:55:00+00:00,15,,,bangladesh,20,fixed800
+bangladesh:407:52192,bangladesh,iub,lecture-room,2,2025-04-07 08:45:00+00:00,False,,,,,bangladesh,20,fixed800
+bangladesh:380:47384,bangladesh,iub,lecture-room,2,2025-03-19 07:30:00+00:00,False,,,,,bangladesh,20,fixed1000
+bangladesh:380:47641,bangladesh,iub,lecture-room,2,2025-03-20 04:55:00+00:00,False,,,,,bangladesh,20,fixed1000
+bangladesh:380:47650,bangladesh,iub,lecture-room,2,2025-03-20 05:40:00+00:00,False,,,,,bangladesh,20,fixed1000
+bangladesh:380:47899,bangladesh,iub,lecture-room,2,2025-03-21 02:25:00+00:00,False,,,,,bangladesh,20,fixed1000
+bangladesh:381:47953,bangladesh,iub,lecture-room,2,2025-03-21 07:00:00+00:00,False,,,,,bangladesh,20,fixed1000
+bangladesh:382:48256,bangladesh,iub,lecture-room,2,2025-03-24 03:20:00+00:00,False,,,,,bangladesh,20,fixed1000
+bangladesh:384:48299,bangladesh,iub,lecture-room,2,2025-03-24 07:10:00+00:00,False,,,,,bangladesh,20,fixed1000
+bangladesh:384:48339,bangladesh,iub,lecture-room,2,2025-03-24 10:30:00+00:00,False,,,,,bangladesh,20,fixed1000
+bangladesh:384:48820,bangladesh,iub,lecture-room,2,2025-03-26 02:35:00+00:00,False,,,,,bangladesh,20,fixed1000
+bangladesh:384:48860,bangladesh,iub,lecture-room,2,2025-03-26 05:55:00+00:00,False,,,,,bangladesh,20,fixed1000
+bangladesh:384:48896,bangladesh,iub,lecture-room,2,2025-03-26 08:55:00+00:00,False,,,,,bangladesh,20,fixed1000
+bangladesh:384:49129,bangladesh,iub,lecture-room,2,2025-03-27 04:20:00+00:00,False,,,,,bangladesh,20,fixed1000
+bangladesh:384:49391,bangladesh,iub,lecture-room,2,2025-03-28 02:10:00+00:00,False,,,,,bangladesh,20,fixed1000
+bangladesh:384:49451,bangladesh,iub,lecture-room,2,2025-03-28 07:10:00+00:00,False,,,,,bangladesh,20,fixed1000
+bangladesh:384:49684,bangladesh,iub,lecture-room,2,2025-03-29 02:35:00+00:00,False,,,,,bangladesh,20,fixed1000
+bangladesh:384:49709,bangladesh,iub,lecture-room,2,2025-03-29 04:40:00+00:00,False,,,,,bangladesh,20,fixed1000
+bangladesh:384:49723,bangladesh,iub,lecture-room,2,2025-03-29 05:50:00+00:00,False,,,,,bangladesh,20,fixed1000
+bangladesh:384:49739,bangladesh,iub,lecture-room,2,2025-03-29 07:10:00+00:00,False,,,,,bangladesh,20,fixed1000
+bangladesh:387:49803,bangladesh,iub,lecture-room,2,2025-03-29 12:45:00+00:00,False,,,,,bangladesh,20,fixed1000
+bangladesh:387:49968,bangladesh,iub,lecture-room,2,2025-03-30 02:30:00+00:00,False,,,,,bangladesh,20,fixed1000
+bangladesh:387:50025,bangladesh,iub,lecture-room,2,2025-03-30 07:15:00+00:00,False,,,,,bangladesh,20,fixed1000
+bangladesh:387:50090,bangladesh,iub,lecture-room,2,2025-03-30 12:40:00+00:00,False,,,,,bangladesh,20,fixed1000
+bangladesh:387:50275,bangladesh,iub,lecture-room,2,2025-03-31 04:05:00+00:00,False,,,,,bangladesh,20,fixed1000
+bangladesh:387:50312,bangladesh,iub,lecture-room,2,2025-03-31 07:10:00+00:00,False,,,,,bangladesh,20,fixed1000
+bangladesh:387:50865,bangladesh,iub,lecture-room,2,2025-04-02 05:15:00+00:00,False,,,,,bangladesh,20,fixed1000
+bangladesh:387:50927,bangladesh,iub,lecture-room,2,2025-04-02 10:25:00+00:00,False,,,,,bangladesh,20,fixed1000
+bangladesh:388:51110,bangladesh,iub,lecture-room,2,2025-04-03 02:15:00+00:00,False,,,,,bangladesh,20,fixed1000
+bangladesh:391:51136,bangladesh,iub,lecture-room,2,2025-04-03 15:00:00+00:00,False,,,,,bangladesh,20,fixed1000
+bangladesh:391:51353,bangladesh,iub,lecture-room,2,2025-04-04 02:25:00+00:00,False,,,,,bangladesh,20,fixed1000
+bangladesh:401:51417,bangladesh,iub,lecture-room,2,2025-04-04 12:50:00+00:00,False,,,,,bangladesh,20,fixed1000
+bangladesh:401:51584,bangladesh,iub,lecture-room,2,2025-04-05 02:45:00+00:00,False,,,,,bangladesh,20,fixed1000
+bangladesh:401:51638,bangladesh,iub,lecture-room,2,2025-04-05 07:15:00+00:00,False,,,,,bangladesh,20,fixed1000
+bangladesh:401:51678,bangladesh,iub,lecture-room,2,2025-04-05 10:35:00+00:00,False,,,,,bangladesh,20,fixed1000
+bangladesh:401:51696,bangladesh,iub,lecture-room,2,2025-04-05 12:05:00+00:00,False,,,,,bangladesh,20,fixed1000
+bangladesh:401:51703,bangladesh,iub,lecture-room,2,2025-04-05 12:40:00+00:00,False,,,,,bangladesh,20,fixed1000
+bangladesh:402:51857,bangladesh,iub,lecture-room,2,2025-04-06 02:40:00+00:00,False,,,,,bangladesh,20,fixed1000
+bangladesh:404:51886,bangladesh,iub,lecture-room,2,2025-04-06 05:30:00+00:00,False,,,,,bangladesh,20,fixed1000
+bangladesh:404:51907,bangladesh,iub,lecture-room,2,2025-04-06 07:15:00+00:00,False,,,,,bangladesh,20,fixed1000
+bangladesh:405:52167,bangladesh,iub,lecture-room,2,2025-04-07 06:10:00+00:00,False,,,,,bangladesh,20,fixed1000
+bangladesh:407:52192,bangladesh,iub,lecture-room,2,2025-04-07 08:45:00+00:00,False,,,,,bangladesh,20,fixed1000
+bangladesh:380:47384,bangladesh,iub,lecture-room,2,2025-03-19 07:30:00+00:00,True,2025-03-19 07:20:00+00:00,10,9.468541712,0.5314582884,bangladesh,20,ridge
+bangladesh:380:47641,bangladesh,iub,lecture-room,2,2025-03-20 04:55:00+00:00,False,,,,,bangladesh,20,ridge
+bangladesh:380:47650,bangladesh,iub,lecture-room,2,2025-03-20 05:40:00+00:00,True,2025-03-20 05:30:00+00:00,10,7.14202467,2.85797533,bangladesh,20,ridge
+bangladesh:380:47899,bangladesh,iub,lecture-room,2,2025-03-21 02:25:00+00:00,True,2025-03-21 02:10:00+00:00,15,16.38138626,1.381386263,bangladesh,20,ridge
+bangladesh:381:47953,bangladesh,iub,lecture-room,2,2025-03-21 07:00:00+00:00,False,,,,,bangladesh,20,ridge
+bangladesh:382:48256,bangladesh,iub,lecture-room,2,2025-03-24 03:20:00+00:00,True,2025-03-24 03:05:00+00:00,15,5.938123367,9.061876633,bangladesh,20,ridge
+bangladesh:384:48299,bangladesh,iub,lecture-room,2,2025-03-24 07:10:00+00:00,True,2025-03-24 06:55:00+00:00,15,14.16112556,0.838874444,bangladesh,20,ridge
+bangladesh:384:48339,bangladesh,iub,lecture-room,2,2025-03-24 10:30:00+00:00,True,2025-03-24 10:20:00+00:00,10,13.85693638,3.856936376,bangladesh,20,ridge
+bangladesh:384:48820,bangladesh,iub,lecture-room,2,2025-03-26 02:35:00+00:00,False,,,,,bangladesh,20,ridge
+bangladesh:384:48860,bangladesh,iub,lecture-room,2,2025-03-26 05:55:00+00:00,True,2025-03-26 05:40:00+00:00,15,19.66336536,4.663365361,bangladesh,20,ridge
+bangladesh:384:48896,bangladesh,iub,lecture-room,2,2025-03-26 08:55:00+00:00,True,2025-03-26 08:45:00+00:00,10,9.533375065,0.4666249348,bangladesh,20,ridge
+bangladesh:384:49129,bangladesh,iub,lecture-room,2,2025-03-27 04:20:00+00:00,False,,,,,bangladesh,20,ridge
+bangladesh:384:49391,bangladesh,iub,lecture-room,2,2025-03-28 02:10:00+00:00,True,2025-03-28 01:55:00+00:00,15,15.67598353,0.6759835296,bangladesh,20,ridge
+bangladesh:384:49451,bangladesh,iub,lecture-room,2,2025-03-28 07:10:00+00:00,True,2025-03-28 07:05:00+00:00,5,4.120421556,0.8795784444,bangladesh,20,ridge
+bangladesh:384:49684,bangladesh,iub,lecture-room,2,2025-03-29 02:35:00+00:00,True,2025-03-29 02:25:00+00:00,10,9.98781462,0.01218537966,bangladesh,20,ridge
+bangladesh:384:49709,bangladesh,iub,lecture-room,2,2025-03-29 04:40:00+00:00,False,,,,,bangladesh,20,ridge
+bangladesh:384:49723,bangladesh,iub,lecture-room,2,2025-03-29 05:50:00+00:00,True,2025-03-29 05:35:00+00:00,15,14.32773938,0.6722606206,bangladesh,20,ridge
+bangladesh:384:49739,bangladesh,iub,lecture-room,2,2025-03-29 07:10:00+00:00,True,2025-03-29 07:00:00+00:00,10,7.889571112,2.110428888,bangladesh,20,ridge
+bangladesh:387:49803,bangladesh,iub,lecture-room,2,2025-03-29 12:45:00+00:00,True,2025-03-29 12:40:00+00:00,5,2.946186822,2.053813178,bangladesh,20,ridge
+bangladesh:387:49968,bangladesh,iub,lecture-room,2,2025-03-30 02:30:00+00:00,True,2025-03-30 02:15:00+00:00,15,12.3418262,2.658173799,bangladesh,20,ridge
+bangladesh:387:50025,bangladesh,iub,lecture-room,2,2025-03-30 07:15:00+00:00,True,2025-03-30 07:05:00+00:00,10,7.45634075,2.54365925,bangladesh,20,ridge
+bangladesh:387:50090,bangladesh,iub,lecture-room,2,2025-03-30 12:40:00+00:00,False,,,,,bangladesh,20,ridge
+bangladesh:387:50275,bangladesh,iub,lecture-room,2,2025-03-31 04:05:00+00:00,True,2025-03-31 03:55:00+00:00,10,7.074450869,2.925549131,bangladesh,20,ridge
+bangladesh:387:50312,bangladesh,iub,lecture-room,2,2025-03-31 07:10:00+00:00,True,2025-03-31 07:00:00+00:00,10,14.99707984,4.997079843,bangladesh,20,ridge
+bangladesh:387:50865,bangladesh,iub,lecture-room,2,2025-04-02 05:15:00+00:00,True,2025-04-02 04:55:00+00:00,20,12.78029447,7.21970553,bangladesh,20,ridge
+bangladesh:387:50927,bangladesh,iub,lecture-room,2,2025-04-02 10:25:00+00:00,True,2025-04-02 10:15:00+00:00,10,10.30141169,0.3014116893,bangladesh,20,ridge
+bangladesh:388:51110,bangladesh,iub,lecture-room,2,2025-04-03 02:15:00+00:00,True,2025-04-03 02:00:00+00:00,15,13.16292617,1.837073835,bangladesh,20,ridge
+bangladesh:391:51136,bangladesh,iub,lecture-room,2,2025-04-03 15:00:00+00:00,False,,,,,bangladesh,20,ridge
+bangladesh:391:51353,bangladesh,iub,lecture-room,2,2025-04-04 02:25:00+00:00,True,2025-04-04 02:10:00+00:00,15,17.25350079,2.253500789,bangladesh,20,ridge
+bangladesh:401:51417,bangladesh,iub,lecture-room,2,2025-04-04 12:50:00+00:00,True,2025-04-04 12:40:00+00:00,10,5.566912096,4.433087904,bangladesh,20,ridge
+bangladesh:401:51584,bangladesh,iub,lecture-room,2,2025-04-05 02:45:00+00:00,True,2025-04-05 02:25:00+00:00,20,13.70743639,6.292563613,bangladesh,20,ridge
+bangladesh:401:51638,bangladesh,iub,lecture-room,2,2025-04-05 07:15:00+00:00,True,2025-04-05 07:05:00+00:00,10,7.493426762,2.506573238,bangladesh,20,ridge
+bangladesh:401:51678,bangladesh,iub,lecture-room,2,2025-04-05 10:35:00+00:00,True,2025-04-05 10:20:00+00:00,15,14.58322098,0.4167790221,bangladesh,20,ridge
+bangladesh:401:51696,bangladesh,iub,lecture-room,2,2025-04-05 12:05:00+00:00,False,,,,,bangladesh,20,ridge
+bangladesh:401:51703,bangladesh,iub,lecture-room,2,2025-04-05 12:40:00+00:00,False,,,,,bangladesh,20,ridge
+bangladesh:402:51857,bangladesh,iub,lecture-room,2,2025-04-06 02:40:00+00:00,False,,,,,bangladesh,20,ridge
+bangladesh:404:51886,bangladesh,iub,lecture-room,2,2025-04-06 05:30:00+00:00,True,2025-04-06 05:25:00+00:00,5,10.2166059,5.216605899,bangladesh,20,ridge
+bangladesh:404:51907,bangladesh,iub,lecture-room,2,2025-04-06 07:15:00+00:00,True,2025-04-06 07:05:00+00:00,10,12.76536546,2.765365458,bangladesh,20,ridge
+bangladesh:405:52167,bangladesh,iub,lecture-room,2,2025-04-07 06:10:00+00:00,True,2025-04-07 05:50:00+00:00,20,19.18593112,0.8140688753,bangladesh,20,ridge
+bangladesh:407:52192,bangladesh,iub,lecture-room,2,2025-04-07 08:45:00+00:00,True,2025-04-07 08:40:00+00:00,5,3.216727875,1.783272125,bangladesh,20,ridge
+bangladesh:380:47384,bangladesh,iub,lecture-room,2,2025-03-19 07:30:00+00:00,True,2025-03-19 07:20:00+00:00,10,6.038770829,3.961229171,bangladesh,20,random_forest
+bangladesh:380:47641,bangladesh,iub,lecture-room,2,2025-03-20 04:55:00+00:00,False,,,,,bangladesh,20,random_forest
+bangladesh:380:47650,bangladesh,iub,lecture-room,2,2025-03-20 05:40:00+00:00,True,2025-03-20 05:25:00+00:00,15,11.61195991,3.388040094,bangladesh,20,random_forest
+bangladesh:380:47899,bangladesh,iub,lecture-room,2,2025-03-21 02:25:00+00:00,True,2025-03-21 02:10:00+00:00,15,14.85089022,0.1491097838,bangladesh,20,random_forest
+bangladesh:381:47953,bangladesh,iub,lecture-room,2,2025-03-21 07:00:00+00:00,False,,,,,bangladesh,20,random_forest
+bangladesh:382:48256,bangladesh,iub,lecture-room,2,2025-03-24 03:20:00+00:00,False,,,,,bangladesh,20,random_forest
+bangladesh:384:48299,bangladesh,iub,lecture-room,2,2025-03-24 07:10:00+00:00,True,2025-03-24 06:55:00+00:00,15,14.32109674,0.6789032633,bangladesh,20,random_forest
+bangladesh:384:48339,bangladesh,iub,lecture-room,2,2025-03-24 10:30:00+00:00,True,2025-03-24 10:20:00+00:00,10,11.19672438,1.196724377,bangladesh,20,random_forest
+bangladesh:384:48820,bangladesh,iub,lecture-room,2,2025-03-26 02:35:00+00:00,False,,,,,bangladesh,20,random_forest
+bangladesh:384:48860,bangladesh,iub,lecture-room,2,2025-03-26 05:55:00+00:00,True,2025-03-26 05:35:00+00:00,20,18.55534351,1.44465649,bangladesh,20,random_forest
+bangladesh:384:48896,bangladesh,iub,lecture-room,2,2025-03-26 08:55:00+00:00,True,2025-03-26 08:40:00+00:00,15,19.3804619,4.380461901,bangladesh,20,random_forest
+bangladesh:384:49129,bangladesh,iub,lecture-room,2,2025-03-27 04:20:00+00:00,False,,,,,bangladesh,20,random_forest
+bangladesh:384:49391,bangladesh,iub,lecture-room,2,2025-03-28 02:10:00+00:00,True,2025-03-28 01:55:00+00:00,15,15.27237478,0.2723747832,bangladesh,20,random_forest
+bangladesh:384:49451,bangladesh,iub,lecture-room,2,2025-03-28 07:10:00+00:00,True,2025-03-28 07:00:00+00:00,10,15.77224072,5.772240723,bangladesh,20,random_forest
+bangladesh:384:49684,bangladesh,iub,lecture-room,2,2025-03-29 02:35:00+00:00,True,2025-03-29 02:15:00+00:00,20,16.09135361,3.908646391,bangladesh,20,random_forest
+bangladesh:384:49709,bangladesh,iub,lecture-room,2,2025-03-29 04:40:00+00:00,False,,,,,bangladesh,20,random_forest
+bangladesh:384:49723,bangladesh,iub,lecture-room,2,2025-03-29 05:50:00+00:00,False,,,,,bangladesh,20,random_forest
+bangladesh:384:49739,bangladesh,iub,lecture-room,2,2025-03-29 07:10:00+00:00,True,2025-03-29 07:00:00+00:00,10,7.449537918,2.550462082,bangladesh,20,random_forest
+bangladesh:387:49803,bangladesh,iub,lecture-room,2,2025-03-29 12:45:00+00:00,True,2025-03-29 12:40:00+00:00,5,2.440685966,2.559314034,bangladesh,20,random_forest
+bangladesh:387:49968,bangladesh,iub,lecture-room,2,2025-03-30 02:30:00+00:00,True,2025-03-30 02:10:00+00:00,20,19.72004553,0.2799544715,bangladesh,20,random_forest
+bangladesh:387:50025,bangladesh,iub,lecture-room,2,2025-03-30 07:15:00+00:00,True,2025-03-30 07:05:00+00:00,10,6.941044519,3.058955481,bangladesh,20,random_forest
+bangladesh:387:50090,bangladesh,iub,lecture-room,2,2025-03-30 12:40:00+00:00,True,2025-03-30 12:35:00+00:00,5,13.19261246,8.192612463,bangladesh,20,random_forest
+bangladesh:387:50275,bangladesh,iub,lecture-room,2,2025-03-31 04:05:00+00:00,True,2025-03-31 03:50:00+00:00,15,16.25302391,1.253023908,bangladesh,20,random_forest
+bangladesh:387:50312,bangladesh,iub,lecture-room,2,2025-03-31 07:10:00+00:00,True,2025-03-31 07:00:00+00:00,10,11.79125456,1.791254562,bangladesh,20,random_forest
+bangladesh:387:50865,bangladesh,iub,lecture-room,2,2025-04-02 05:15:00+00:00,True,2025-04-02 04:55:00+00:00,20,11.17493324,8.825066758,bangladesh,20,random_forest
+bangladesh:387:50927,bangladesh,iub,lecture-room,2,2025-04-02 10:25:00+00:00,True,2025-04-02 10:15:00+00:00,10,8.729660556,1.270339444,bangladesh,20,random_forest
+bangladesh:388:51110,bangladesh,iub,lecture-room,2,2025-04-03 02:15:00+00:00,True,2025-04-03 02:00:00+00:00,15,11.05469758,3.945302421,bangladesh,20,random_forest
+bangladesh:391:51136,bangladesh,iub,lecture-room,2,2025-04-03 15:00:00+00:00,False,,,,,bangladesh,20,random_forest
+bangladesh:391:51353,bangladesh,iub,lecture-room,2,2025-04-04 02:25:00+00:00,True,2025-04-04 02:10:00+00:00,15,14.95988182,0.04011818274,bangladesh,20,random_forest
+bangladesh:401:51417,bangladesh,iub,lecture-room,2,2025-04-04 12:50:00+00:00,True,2025-04-04 12:35:00+00:00,15,16.102683,1.102682999,bangladesh,20,random_forest
+bangladesh:401:51584,bangladesh,iub,lecture-room,2,2025-04-05 02:45:00+00:00,False,,,,,bangladesh,20,random_forest
+bangladesh:401:51638,bangladesh,iub,lecture-room,2,2025-04-05 07:15:00+00:00,True,2025-04-05 07:00:00+00:00,15,17.70742354,2.707423537,bangladesh,20,random_forest
+bangladesh:401:51678,bangladesh,iub,lecture-room,2,2025-04-05 10:35:00+00:00,True,2025-04-05 10:20:00+00:00,15,14.24960606,0.7503939358,bangladesh,20,random_forest
+bangladesh:401:51696,bangladesh,iub,lecture-room,2,2025-04-05 12:05:00+00:00,False,,,,,bangladesh,20,random_forest
+bangladesh:401:51703,bangladesh,iub,lecture-room,2,2025-04-05 12:40:00+00:00,True,2025-04-05 12:35:00+00:00,5,4.795355598,0.2046444018,bangladesh,20,random_forest
+bangladesh:402:51857,bangladesh,iub,lecture-room,2,2025-04-06 02:40:00+00:00,False,,,,,bangladesh,20,random_forest
+bangladesh:404:51886,bangladesh,iub,lecture-room,2,2025-04-06 05:30:00+00:00,True,2025-04-06 05:20:00+00:00,10,15.37436631,5.37436631,bangladesh,20,random_forest
+bangladesh:404:51907,bangladesh,iub,lecture-room,2,2025-04-06 07:15:00+00:00,True,2025-04-06 07:05:00+00:00,10,10.00251291,0.002512913064,bangladesh,20,random_forest
+bangladesh:405:52167,bangladesh,iub,lecture-room,2,2025-04-07 06:10:00+00:00,False,,,,,bangladesh,20,random_forest
+bangladesh:407:52192,bangladesh,iub,lecture-room,2,2025-04-07 08:45:00+00:00,True,2025-04-07 08:40:00+00:00,5,2.511883729,2.488116271,bangladesh,20,random_forest
+bangladesh:380:47384,bangladesh,iub,lecture-room,2,2025-03-19 07:30:00+00:00,True,2025-03-19 07:20:00+00:00,10,5.509671664,4.490328336,bangladesh,20,hist_gradient
+bangladesh:380:47641,bangladesh,iub,lecture-room,2,2025-03-20 04:55:00+00:00,False,,,,,bangladesh,20,hist_gradient
+bangladesh:380:47650,bangladesh,iub,lecture-room,2,2025-03-20 05:40:00+00:00,True,2025-03-20 05:25:00+00:00,15,9.920218038,5.079781962,bangladesh,20,hist_gradient
+bangladesh:380:47899,bangladesh,iub,lecture-room,2,2025-03-21 02:25:00+00:00,True,2025-03-21 02:10:00+00:00,15,15.30295349,0.3029534936,bangladesh,20,hist_gradient
+bangladesh:381:47953,bangladesh,iub,lecture-room,2,2025-03-21 07:00:00+00:00,False,,,,,bangladesh,20,hist_gradient
+bangladesh:382:48256,bangladesh,iub,lecture-room,2,2025-03-24 03:20:00+00:00,True,2025-03-24 03:05:00+00:00,15,2.079552258,12.92044774,bangladesh,20,hist_gradient
+bangladesh:384:48299,bangladesh,iub,lecture-room,2,2025-03-24 07:10:00+00:00,True,2025-03-24 06:55:00+00:00,15,15.59377383,0.5937738349,bangladesh,20,hist_gradient
+bangladesh:384:48339,bangladesh,iub,lecture-room,2,2025-03-24 10:30:00+00:00,True,2025-03-24 10:20:00+00:00,10,12.33582476,2.335824763,bangladesh,20,hist_gradient
+bangladesh:384:48820,bangladesh,iub,lecture-room,2,2025-03-26 02:35:00+00:00,False,,,,,bangladesh,20,hist_gradient
+bangladesh:384:48860,bangladesh,iub,lecture-room,2,2025-03-26 05:55:00+00:00,True,2025-03-26 05:35:00+00:00,20,14.83074326,5.169256742,bangladesh,20,hist_gradient
+bangladesh:384:48896,bangladesh,iub,lecture-room,2,2025-03-26 08:55:00+00:00,True,2025-03-26 08:40:00+00:00,15,14.58537465,0.4146253512,bangladesh,20,hist_gradient
+bangladesh:384:49129,bangladesh,iub,lecture-room,2,2025-03-27 04:20:00+00:00,False,,,,,bangladesh,20,hist_gradient
+bangladesh:384:49391,bangladesh,iub,lecture-room,2,2025-03-28 02:10:00+00:00,True,2025-03-28 01:55:00+00:00,15,15.92272818,0.9227281795,bangladesh,20,hist_gradient
+bangladesh:384:49451,bangladesh,iub,lecture-room,2,2025-03-28 07:10:00+00:00,True,2025-03-28 07:00:00+00:00,10,12.76649493,2.766494935,bangladesh,20,hist_gradient
+bangladesh:384:49684,bangladesh,iub,lecture-room,2,2025-03-29 02:35:00+00:00,True,2025-03-29 02:15:00+00:00,20,17.41637366,2.583626341,bangladesh,20,hist_gradient
+bangladesh:384:49709,bangladesh,iub,lecture-room,2,2025-03-29 04:40:00+00:00,False,,,,,bangladesh,20,hist_gradient
+bangladesh:384:49723,bangladesh,iub,lecture-room,2,2025-03-29 05:50:00+00:00,False,,,,,bangladesh,20,hist_gradient
+bangladesh:384:49739,bangladesh,iub,lecture-room,2,2025-03-29 07:10:00+00:00,True,2025-03-29 07:00:00+00:00,10,7.802854791,2.197145209,bangladesh,20,hist_gradient
+bangladesh:387:49803,bangladesh,iub,lecture-room,2,2025-03-29 12:45:00+00:00,True,2025-03-29 12:40:00+00:00,5,1.509010566,3.490989434,bangladesh,20,hist_gradient
+bangladesh:387:49968,bangladesh,iub,lecture-room,2,2025-03-30 02:30:00+00:00,True,2025-03-30 02:15:00+00:00,15,13.72120183,1.27879817,bangladesh,20,hist_gradient
+bangladesh:387:50025,bangladesh,iub,lecture-room,2,2025-03-30 07:15:00+00:00,True,2025-03-30 07:05:00+00:00,10,5.71309162,4.28690838,bangladesh,20,hist_gradient
+bangladesh:387:50090,bangladesh,iub,lecture-room,2,2025-03-30 12:40:00+00:00,True,2025-03-30 12:35:00+00:00,5,8.846402988,3.846402988,bangladesh,20,hist_gradient
+bangladesh:387:50275,bangladesh,iub,lecture-room,2,2025-03-31 04:05:00+00:00,True,2025-03-31 03:50:00+00:00,15,13.58824512,1.41175488,bangladesh,20,hist_gradient
+bangladesh:387:50312,bangladesh,iub,lecture-room,2,2025-03-31 07:10:00+00:00,True,2025-03-31 07:00:00+00:00,10,11.37685531,1.376855307,bangladesh,20,hist_gradient
+bangladesh:387:50865,bangladesh,iub,lecture-room,2,2025-04-02 05:15:00+00:00,True,2025-04-02 04:55:00+00:00,20,12.16551617,7.83448383,bangladesh,20,hist_gradient
+bangladesh:387:50927,bangladesh,iub,lecture-room,2,2025-04-02 10:25:00+00:00,True,2025-04-02 10:15:00+00:00,10,9.536401825,0.4635981749,bangladesh,20,hist_gradient
+bangladesh:388:51110,bangladesh,iub,lecture-room,2,2025-04-03 02:15:00+00:00,True,2025-04-03 02:00:00+00:00,15,12.55663998,2.443360018,bangladesh,20,hist_gradient
+bangladesh:391:51136,bangladesh,iub,lecture-room,2,2025-04-03 15:00:00+00:00,False,,,,,bangladesh,20,hist_gradient
+bangladesh:391:51353,bangladesh,iub,lecture-room,2,2025-04-04 02:25:00+00:00,True,2025-04-04 02:10:00+00:00,15,15.53500283,0.5350028336,bangladesh,20,hist_gradient
+bangladesh:401:51417,bangladesh,iub,lecture-room,2,2025-04-04 12:50:00+00:00,True,2025-04-04 12:35:00+00:00,15,14.63599255,0.3640074543,bangladesh,20,hist_gradient
+bangladesh:401:51584,bangladesh,iub,lecture-room,2,2025-04-05 02:45:00+00:00,False,,,,,bangladesh,20,hist_gradient
+bangladesh:401:51638,bangladesh,iub,lecture-room,2,2025-04-05 07:15:00+00:00,True,2025-04-05 07:00:00+00:00,15,16.51777455,1.517774548,bangladesh,20,hist_gradient
+bangladesh:401:51678,bangladesh,iub,lecture-room,2,2025-04-05 10:35:00+00:00,True,2025-04-05 10:20:00+00:00,15,15.05665101,0.05665101403,bangladesh,20,hist_gradient
+bangladesh:401:51696,bangladesh,iub,lecture-room,2,2025-04-05 12:05:00+00:00,False,,,,,bangladesh,20,hist_gradient
+bangladesh:401:51703,bangladesh,iub,lecture-room,2,2025-04-05 12:40:00+00:00,True,2025-04-05 12:35:00+00:00,5,4.103353296,0.8966467042,bangladesh,20,hist_gradient
+bangladesh:402:51857,bangladesh,iub,lecture-room,2,2025-04-06 02:40:00+00:00,False,,,,,bangladesh,20,hist_gradient
+bangladesh:404:51886,bangladesh,iub,lecture-room,2,2025-04-06 05:30:00+00:00,True,2025-04-06 05:20:00+00:00,10,12.51733973,2.517339731,bangladesh,20,hist_gradient
+bangladesh:404:51907,bangladesh,iub,lecture-room,2,2025-04-06 07:15:00+00:00,True,2025-04-06 07:05:00+00:00,10,8.769504907,1.230495093,bangladesh,20,hist_gradient
+bangladesh:405:52167,bangladesh,iub,lecture-room,2,2025-04-07 06:10:00+00:00,False,,,,,bangladesh,20,hist_gradient
+bangladesh:407:52192,bangladesh,iub,lecture-room,2,2025-04-07 08:45:00+00:00,True,2025-04-07 08:40:00+00:00,5,2.161604013,2.838395987,bangladesh,20,hist_gradient
+bangladesh:380:47384,bangladesh,iub,lecture-room,2,2025-03-19 07:30:00+00:00,True,2025-03-19 07:20:00+00:00,10,5.87951116,4.12048884,bangladesh,20,xgboost
+bangladesh:380:47641,bangladesh,iub,lecture-room,2,2025-03-20 04:55:00+00:00,False,,,,,bangladesh,20,xgboost
+bangladesh:380:47650,bangladesh,iub,lecture-room,2,2025-03-20 05:40:00+00:00,True,2025-03-20 05:25:00+00:00,15,11.28056467,3.719435328,bangladesh,20,xgboost
+bangladesh:380:47899,bangladesh,iub,lecture-room,2,2025-03-21 02:25:00+00:00,True,2025-03-21 02:10:00+00:00,15,14.14681879,0.8531812125,bangladesh,20,xgboost
+bangladesh:381:47953,bangladesh,iub,lecture-room,2,2025-03-21 07:00:00+00:00,False,,,,,bangladesh,20,xgboost
+bangladesh:382:48256,bangladesh,iub,lecture-room,2,2025-03-24 03:20:00+00:00,True,2025-03-24 03:05:00+00:00,15,3.424565091,11.57543491,bangladesh,20,xgboost
+bangladesh:384:48299,bangladesh,iub,lecture-room,2,2025-03-24 07:10:00+00:00,True,2025-03-24 06:55:00+00:00,15,14.05555521,0.9444447881,bangladesh,20,xgboost
+bangladesh:384:48339,bangladesh,iub,lecture-room,2,2025-03-24 10:30:00+00:00,True,2025-03-24 10:20:00+00:00,10,11.12990858,1.129908583,bangladesh,20,xgboost
+bangladesh:384:48820,bangladesh,iub,lecture-room,2,2025-03-26 02:35:00+00:00,False,,,,,bangladesh,20,xgboost
+bangladesh:384:48860,bangladesh,iub,lecture-room,2,2025-03-26 05:55:00+00:00,True,2025-03-26 05:35:00+00:00,20,14.1243717,5.875628304,bangladesh,20,xgboost
+bangladesh:384:48896,bangladesh,iub,lecture-room,2,2025-03-26 08:55:00+00:00,True,2025-03-26 08:40:00+00:00,15,16.13535493,1.135354929,bangladesh,20,xgboost
+bangladesh:384:49129,bangladesh,iub,lecture-room,2,2025-03-27 04:20:00+00:00,False,,,,,bangladesh,20,xgboost
+bangladesh:384:49391,bangladesh,iub,lecture-room,2,2025-03-28 02:10:00+00:00,True,2025-03-28 01:55:00+00:00,15,14.52853107,0.4714689313,bangladesh,20,xgboost
+bangladesh:384:49451,bangladesh,iub,lecture-room,2,2025-03-28 07:10:00+00:00,True,2025-03-28 07:00:00+00:00,10,11.80754416,1.807544155,bangladesh,20,xgboost
+bangladesh:384:49684,bangladesh,iub,lecture-room,2,2025-03-29 02:35:00+00:00,True,2025-03-29 02:15:00+00:00,20,16.49761643,3.502383573,bangladesh,20,xgboost
+bangladesh:384:49709,bangladesh,iub,lecture-room,2,2025-03-29 04:40:00+00:00,False,,,,,bangladesh,20,xgboost
+bangladesh:384:49723,bangladesh,iub,lecture-room,2,2025-03-29 05:50:00+00:00,False,,,,,bangladesh,20,xgboost
+bangladesh:384:49739,bangladesh,iub,lecture-room,2,2025-03-29 07:10:00+00:00,True,2025-03-29 07:00:00+00:00,10,7.933983329,2.066016671,bangladesh,20,xgboost
+bangladesh:387:49803,bangladesh,iub,lecture-room,2,2025-03-29 12:45:00+00:00,True,2025-03-29 12:40:00+00:00,5,1.862686808,3.137313192,bangladesh,20,xgboost
+bangladesh:387:49968,bangladesh,iub,lecture-room,2,2025-03-30 02:30:00+00:00,True,2025-03-30 02:15:00+00:00,15,11.96253853,3.037461473,bangladesh,20,xgboost
+bangladesh:387:50025,bangladesh,iub,lecture-room,2,2025-03-30 07:15:00+00:00,True,2025-03-30 07:05:00+00:00,10,6.42824664,3.57175336,bangladesh,20,xgboost
+bangladesh:387:50090,bangladesh,iub,lecture-room,2,2025-03-30 12:40:00+00:00,True,2025-03-30 12:35:00+00:00,5,7.664308991,2.664308991,bangladesh,20,xgboost
+bangladesh:387:50275,bangladesh,iub,lecture-room,2,2025-03-31 04:05:00+00:00,True,2025-03-31 03:50:00+00:00,15,12.8040252,2.195974796,bangladesh,20,xgboost
+bangladesh:387:50312,bangladesh,iub,lecture-room,2,2025-03-31 07:10:00+00:00,True,2025-03-31 07:00:00+00:00,10,10.61337994,0.61337994,bangladesh,20,xgboost
+bangladesh:387:50865,bangladesh,iub,lecture-room,2,2025-04-02 05:15:00+00:00,True,2025-04-02 04:55:00+00:00,20,11.2227317,8.777268298,bangladesh,20,xgboost
+bangladesh:387:50927,bangladesh,iub,lecture-room,2,2025-04-02 10:25:00+00:00,True,2025-04-02 10:15:00+00:00,10,9.320837454,0.679162546,bangladesh,20,xgboost
+bangladesh:388:51110,bangladesh,iub,lecture-room,2,2025-04-03 02:15:00+00:00,True,2025-04-03 02:00:00+00:00,15,11.95055559,3.049444408,bangladesh,20,xgboost
+bangladesh:391:51136,bangladesh,iub,lecture-room,2,2025-04-03 15:00:00+00:00,False,,,,,bangladesh,20,xgboost
+bangladesh:391:51353,bangladesh,iub,lecture-room,2,2025-04-04 02:25:00+00:00,True,2025-04-04 02:10:00+00:00,15,14.28272404,0.7172759615,bangladesh,20,xgboost
+bangladesh:401:51417,bangladesh,iub,lecture-room,2,2025-04-04 12:50:00+00:00,True,2025-04-04 12:35:00+00:00,15,15.3106123,0.3106123022,bangladesh,20,xgboost
+bangladesh:401:51584,bangladesh,iub,lecture-room,2,2025-04-05 02:45:00+00:00,False,,,,,bangladesh,20,xgboost
+bangladesh:401:51638,bangladesh,iub,lecture-room,2,2025-04-05 07:15:00+00:00,True,2025-04-05 07:05:00+00:00,10,4.882600966,5.117399034,bangladesh,20,xgboost
+bangladesh:401:51678,bangladesh,iub,lecture-room,2,2025-04-05 10:35:00+00:00,True,2025-04-05 10:20:00+00:00,15,13.58814287,1.411857127,bangladesh,20,xgboost
+bangladesh:401:51696,bangladesh,iub,lecture-room,2,2025-04-05 12:05:00+00:00,False,,,,,bangladesh,20,xgboost
+bangladesh:401:51703,bangladesh,iub,lecture-room,2,2025-04-05 12:40:00+00:00,True,2025-04-05 12:35:00+00:00,5,5.121639412,0.1216394125,bangladesh,20,xgboost
+bangladesh:402:51857,bangladesh,iub,lecture-room,2,2025-04-06 02:40:00+00:00,False,,,,,bangladesh,20,xgboost
+bangladesh:404:51886,bangladesh,iub,lecture-room,2,2025-04-06 05:30:00+00:00,True,2025-04-06 05:20:00+00:00,10,14.01162876,4.01162876,bangladesh,20,xgboost
+bangladesh:404:51907,bangladesh,iub,lecture-room,2,2025-04-06 07:15:00+00:00,True,2025-04-06 07:05:00+00:00,10,8.310668379,1.689331621,bangladesh,20,xgboost
+bangladesh:405:52167,bangladesh,iub,lecture-room,2,2025-04-07 06:10:00+00:00,False,,,,,bangladesh,20,xgboost
+bangladesh:407:52192,bangladesh,iub,lecture-room,2,2025-04-07 08:45:00+00:00,True,2025-04-07 08:40:00+00:00,5,2.393645219,2.606354781,bangladesh,20,xgboost

@@ -1,0 +1,5 @@
+candidate,family,window,suite,median_ms,p95_ms,timed_windows,bytes,fit_total_s
+ridge-15-co2-0,ridge,15,co2,1.1491,1.40553,128,2466,0.0541902
+random_forest-15-co2-0,random_forest,15,co2,10.4653,11.532855,128,2013318,11.1054064
+hist_gradient-15-co2-0,hist_gradient,15,co2,2.89305,3.378605,128,231923,0.8657076
+xgboost-15-co2-0,xgboost,15,co2,0.9824500003,1.253905,128,135866,1.5319879

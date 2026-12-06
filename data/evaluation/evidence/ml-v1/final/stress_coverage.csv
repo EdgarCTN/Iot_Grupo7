@@ -1,0 +1,16 @@
+scenario,scope,anchors,observation_missing,research_available,trend_fallback,no_forecast,reactive_only
+clean,all,7843,0,7778,18,47,29
+clean,near_1000,183,0,180,1,2,0
+clean,slope_change_ge5,742,0,742,0,0,0
+noise_12ppm,all,7843,0,7778,18,47,29
+noise_12ppm,near_1000,183,0,180,1,2,0
+noise_12ppm,slope_change_ge5,742,0,742,0,0,0
+noise_30ppm,all,7843,0,7778,18,47,29
+noise_30ppm,near_1000,183,0,180,1,2,0
+noise_30ppm,slope_change_ge5,742,0,742,0,0,0
+missing_5pct,all,7843,382,6372,340,1131,156
+missing_5pct,near_1000,183,11,137,13,33,0
+missing_5pct,slope_change_ge5,742,48,568,39,135,64
+gap_4_of_96,all,7843,328,7205,99,539,61
+gap_4_of_96,near_1000,183,0,179,2,2,0
+gap_4_of_96,slope_change_ge5,742,23,691,10,41,12

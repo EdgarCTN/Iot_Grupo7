@@ -1,0 +1,99 @@
+{
+  "version": "aulaco2-ml-v1",
+  "family": "ridge",
+  "selected": true,
+  "training_id": "92b03586b86d7ca662ae06d285991c703f2043aa20bb4addc0f881631156ecc4",
+  "seed": 53017,
+  "artifact_provenance": {
+    "candidate": "ridge-15-co2-0",
+    "family": "ridge",
+    "window": 15,
+    "suite": "co2",
+    "option": 0,
+    "params": {
+      "alpha": 10.0
+    },
+    "mae": 26.02772396337575,
+    "trend_paired_mae": 31.358838603557842,
+    "coverage": 1.0,
+    "detected": 23,
+    "far": 0.0010758472296933835,
+    "precision": 0.7931034482758621,
+    "lead": 15.0,
+    "alert_coverage": 1.0,
+    "columns": [
+      "co2_ppm",
+      "co2_delta_5min",
+      "co2_lag_5min",
+      "co2_lag_10min",
+      "co2_lag_15min",
+      "co2_mean_15min",
+      "co2_sd_15min",
+      "co2_min_15min",
+      "co2_max_15min",
+      "co2_slope_15min",
+      "co2_slope_change_15min"
+    ],
+    "path": "models/ridge.joblib",
+    "sha256": "ca1d67668b909d3076f318ac9543440d34627e9184e3c8b985fa72fdb37896aa",
+    "bytes": 2466,
+    "median_ms": 1.1491000000205531,
+    "p95_ms": 1.4055299995106902,
+    "timed_windows": 128,
+    "selection_checks": {
+      "noninferior": true,
+      "meaningful": true,
+      "not_dominated": true,
+      "regression": true,
+      "coverage": true,
+      "latency": true,
+      "size": true
+    }
+  },
+  "horizons_min": [
+    5,
+    10,
+    15,
+    20
+  ],
+  "feature_order": [
+    "co2_ppm",
+    "co2_delta_5min",
+    "co2_lag_5min",
+    "co2_lag_10min",
+    "co2_lag_15min",
+    "co2_mean_15min",
+    "co2_sd_15min",
+    "co2_min_15min",
+    "co2_max_15min",
+    "co2_slope_15min",
+    "co2_slope_change_15min"
+  ],
+  "cadence_ms": 300000,
+  "python": "3.12.10",
+  "dependencies": {
+    "numpy": "2.1.3",
+    "pandas": "3.0.3",
+    "scipy": "1.17.1",
+    "scikit-learn": "1.9.0",
+    "xgboost": "3.1.3",
+    "joblib": "1.5.1",
+    "threadpoolctl": "3.6.0",
+    "matplotlib": "3.11.0"
+  },
+  "portable_check": {
+    "validation_rows": 8299,
+    "max_abs_difference_ppm": 0.0
+  },
+  "memory": {
+    "working_set_before_model_bytes": 86966272,
+    "working_set_after_validation_bytes": 245264384,
+    "scope": "full packaging process; second observation includes input tables and native libraries, not incremental model RAM"
+  },
+  "script_sha256": "9e8b2035d91130916447725bb0991b8bad722242a59dad071a8ff1603bfe5526",
+  "outputs": {
+    "example.json": "ef5713f5f8aa2b2a7183369cec994e99264db80e51e014735d4c29cc15c40e1a",
+    "ridge.joblib": "ca1d67668b909d3076f318ac9543440d34627e9184e3c8b985fa72fdb37896aa",
+    "ridge_parameters.json": "8d00d85b04b54063c60082e7f52037257b8668e65b45dc9336004ab8ad72ceb0"
+  }
+}

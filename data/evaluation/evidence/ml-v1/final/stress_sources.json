@@ -1,0 +1,7 @@
+{
+  "phase3_zip_sha256": "999796697c980a79d631ac67734a50125792974cd709372f9caca1545ff7b133",
+  "synthetic_csv": "principal/readings.csv",
+  "trace_used": "received observed ppm at exact minute; targets from same contiguous segment",
+  "masking": "seeded 5% or remove positions 35..38 every 96 readings in original segment",
+  "forecast_family": "ridge"
+}
