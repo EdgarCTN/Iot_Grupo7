@@ -10,8 +10,8 @@ Todos los comandos se escriben en **Git Bash** (no en CMD ni PowerShell). Cada p
 
 ```bash
 cd ~/Desktop/proyectos/aire-co2     # la carpeta donde descomprimiste el zip
-npm install                         # una sola vez (necesita Internet)
-npm test                            # opcional: debe decir "# pass 26" y "# fail 0"
+npm ci                              # instala el lockfile
+npm test                            # integración: solo en entorno aislado con loopback
 npm start                           # dejar esta ventana abierta
 # Abrir en el navegador: http://localhost:3000
 ```
@@ -65,25 +65,19 @@ ls
 grep better-sqlite3 package.json
 ```
 **Debes ver:** `"better-sqlite3": "12.9.0",` (exacto, sin `^`).
-Si ves otra cosa (por ejemplo `^13.0.3` o `^12.2.0`), corrígelo:
-```bash
-sed -i 's/"better-sqlite3": "[^"]*"/"better-sqlite3": "12.9.0"/' package.json
-```
+Si ves otra versión, verifica la revisión del repositorio antes de instalar.
 
 ### 2.4 Instalar dependencias
 ```bash
-rm -rf node_modules package-lock.json
-npm install
+npm ci
 ```
-**Debes ver:** `added 138 packages` y `found 0 vulnerabilities`.
-Es normal un aviso amarillo `npm warn deprecated prebuild-install ...`: se ignora.
+Conserva el lockfile. Si se necesita compilar el módulo nativo, usa una instalación descartable con el toolchain adecuado.
 
 ### 2.5 Ejecutar las pruebas (recomendado)
 ```bash
 npm test
 ```
-**Debes ver al final:** `# tests 26`, `# pass 26`, `# fail 0`.
-(Las líneas `1..21` y otros números intermedios no importan: lo que cuenta es `pass 26` y `fail 0`.)
+Registra el resultado real. Consulta las comprobaciones offline y las integraciones pendientes en el [informe de Fase 3](audit/FASE_3_CIERRE.md).
 
 ---
 
@@ -92,10 +86,10 @@ npm test
 ```bash
 npm start
 ```
-**Debes ver:** `Aire CO2 -> http://localhost:3000  (fuente: simulator)`
+**Debes ver:** `Aire CO2 -> http://127.0.0.1:3000  (fuente: simulator)`
 
-1. La primera vez, Windows puede mostrar el aviso del **Firewall**: elige **Permitir acceso** (redes privadas).
-2. Abre el navegador en **<http://localhost:3000>**.
+1. La demostración solo escucha en loopback; no hay que abrir el firewall.
+2. Abre el navegador en **<http://127.0.0.1:3000>**.
 3. **No cierres la ventana de Git Bash** mientras uses el sistema. Para detenerlo: `Ctrl + C`.
 
 **Debes ver en el navegador:** barra superior con “Tiempo real” en verde y “Fuente: Simulador”, tarjetas con valores y una gráfica de CO₂ ya con 24 h de historia que se sigue moviendo cada ~3 segundos.
@@ -135,7 +129,7 @@ El botón de la esquina superior derecha alterna **modo claro/oscuro**.
 | Detener el sistema | `Ctrl + C` en la ventana donde corre |
 | Volver a iniciarlo | `npm start` |
 | Usar otro puerto | `PORT=3001 npm start` → <http://localhost:3001> |
-| Borrar todo el historial y empezar de cero | Detener el sistema y `rm -f data/app.db*`; al iniciar de nuevo se regeneran 24 h simuladas |
+| Probar con historial nuevo | `DB_PATH=data/demo-fase3.db npm start` usando un nombre no usado |
 | Ver si el sistema responde | `curl -s localhost:3000/api/health` (debe mostrar `"ok":true`) |
 
 ---
@@ -152,9 +146,9 @@ Edita, guarda, detén el sistema (`Ctrl + C`) y vuelve a ejecutar `npm start`.
 |---|---|---|
 | `PORT` | `3000` | Puerto |
 | `DATA_SOURCE` | `simulator` | `simulator`, `mqtt` o `http` |
-| `MQTT_URL` | `mqtt://broker.hivemq.com:1883` | Broker MQTT |
+| `MQTT_URL` | `mqtt://127.0.0.1:1883` | Broker MQTT local; remoto exige TLS y credenciales |
 | `MQTT_TOPIC_BASE` | `iot/grupo07/aire` | Prefijo de tópicos |
-| `INGEST_TOKEN` | `cambia-este-token` | Token para el modo HTTP |
+| `INGEST_TOKEN` | sin valor | Configurar un token para ingesta HTTP |
 | `DEVICE_INTERVAL_SECONDS` | `300` | Intervalo esperado del ESP32 real |
 
 ---
@@ -164,7 +158,7 @@ Edita, guarda, detén el sistema (`Ctrl + C`) y vuelve a ejecutar `npm start`.
 ### 7.1 Opción A — MQTT (recomendada para el ESP32)
 
 1. En `.env`: `DATA_SOURCE=mqtt`.
-2. Si usas el broker público `broker.hivemq.com`, **cambia `MQTT_TOPIC_BASE` por uno único** (ej. `iot/grupo07-unmsm-2026/aire`): ese broker es compartido por todo el mundo.
+2. Usa Mosquitto local o un broker privado con TLS y ACL. Ver [operación](arquitectura/OPERACION.md).
 3. Reinicia con `npm start`. **Debes ver** “Fuente: MQTT” arriba, y al ejecutar `curl -s localhost:3000/api/health` aparece `"connected":true`.
 
 El panel del simulador desaparece y el dashboard estará vacío hasta que llegue el primer dato.
@@ -173,8 +167,7 @@ El panel del simulador desaparece y el dashboard estará vacío hasta que llegue
 ```bash
 export PATH="$PATH:/c/Program Files/mosquitto"     # solo para esta ventana
 BASE=iot/grupo07/aire/esp32-aula01                 # usa TU MQTT_TOPIC_BASE + /esp32-aula01
-mosquitto_pub -h broker.hivemq.com -t $BASE/estado -q 1 -m online
-mosquitto_pub -h broker.hivemq.com -t $BASE/telemetria \
+mosquitto_pub -h 127.0.0.1 -t $BASE/telemetria \
   -m '{"device_id":"esp32-aula01","co2_ppm":705,"temp_c":22.6,"hum_pct":49,"mq135":195}'
 ```
 **Debes ver** en el dashboard el CO₂ = 705 en pocos segundos. (Los tópicos no deben empezar con `/`.)
@@ -182,12 +175,12 @@ mosquitto_pub -h broker.hivemq.com -t $BASE/telemetria \
 Provocar una **alerta temprana** (sube el CO₂ cada 5 s):
 ```bash
 for v in 600 680 760 840 920; do
-  mosquitto_pub -h broker.hivemq.com -t $BASE/telemetria \
+  mosquitto_pub -h 127.0.0.1 -t $BASE/telemetria \
     -m "{\"device_id\":\"esp32-aula01\",\"co2_ppm\":$v,\"temp_c\":23,\"hum_pct\":50}"
   sleep 5
 done
 ```
-Simular desconexión: `mosquitto_pub -h broker.hivemq.com -t $BASE/estado -q 1 -m offline`.
+Simular desconexión: `mosquitto_pub -h 127.0.0.1 -t $BASE/estado -q 1 -m offline`.
 
 ### 7.2 Opción B — HTTP
 
@@ -195,12 +188,12 @@ Simular desconexión: `mosquitto_pub -h broker.hivemq.com -t $BASE/estado -q 1 -
 2. Enviar una lectura:
 ```bash
 curl -X POST http://localhost:3000/api/ingest \
-  -H "Authorization: Bearer un-token-propio" -H "Content-Type: application/json" \
+  -H "Authorization: Bearer $INGEST_TOKEN" -H "Content-Type: application/json" \
   -d '{"device_id":"esp32-aula01","co2_ppm":705,"temp_c":22.6,"hum_pct":49,"mq135":195}'
 ```
 Respuesta `{"ok":true,...}` = aceptada. `422` = descartada (formato o rango), `401` = token incorrecto, `409` = `DATA_SOURCE` no es `http`.
 
-Para enviar desde otro equipo, usa la IP de tu PC (`ipconfig | grep IPv4`), p. ej. `http://192.168.1.20:3000/api/ingest`, en la misma red y con el Firewall permitiendo el puerto. El firmware de ejemplo usa **MQTT**.
+Para redes remotas usar el proxy autenticado descrito en [operación](arquitectura/OPERACION.md). El firmware de referencia usa MQTT en una red privada.
 
 ---
 
@@ -208,9 +201,9 @@ Para enviar desde otro equipo, usa la IP de tu PC (`ipconfig | grep IPv4`), p. e
 
 1. *Archivo → Preferencias → URLs del gestor de tarjetas*: añade el paquete **esp32 de Espressif**, y luego instala **esp32** desde el *Gestor de tarjetas*.
 2. *Gestor de bibliotecas*: instala **PubSubClient**, **DHT sensor library** y **Adafruit Unified Sensor**.
-3. Abre `docs/firmware_esp32_ejemplo.ino` y edita al inicio `WIFI_SSID`, `WIFI_PASS`, `MQTT_HOST` y `TOPIC_BASE` (**igual** al `MQTT_TOPIC_BASE` del `.env`).
+3. Configura `esp32_secrets.local.h` según [operación](arquitectura/OPERACION.md); el prefijo debe coincidir con `MQTT_TOPIC_BASE`.
 4. *Herramientas →* placa **ESP32 Dev Module** y el **puerto COM** → **Subir**.
-5. *Monitor Serie* a **115200**: verás “Publicado: {…}” cada 5 minutos, tras ~3 minutos de calentamiento del MH-Z19B.
+5. *Monitor Serie* a **115200**: revisar mensajes de estado de red y fallos de sensor. La cadencia y actuación quedan por validar físicamente.
 
 Conexiones: MH-Z19B → GPIO16 (RX2) / GPIO17 (TX2) · DHT22 → GPIO4 · MQ-135 → GPIO34 · LED → GPIO27 · buzzer → GPIO26 · relé → GPIO25.
 
@@ -228,7 +221,7 @@ Conexiones: MH-Z19B → GPIO16 (RX2) / GPIO17 (TX2) · DHT22 → GPIO4 · MQ-135
 | `npm start` no muestra nada del servidor y el navegador no abre la página | Revisa que la ventana de Git Bash siga abierta con el mensaje `Aire CO2 -> http://localhost:3000`, que uses `http` (no `https`) y refresca con `Ctrl + F5`. |
 | Indicador “Reconectando…” | El servidor se detuvo: vuelve a `npm start`. |
 | Dashboard vacío en modo MQTT/HTTP | Normal hasta que llegue el primer dato. Revisa `curl -s localhost:3000/api/health` y `curl -s localhost:3000/api/discards`. |
-| Veo datos de otras personas en MQTT | Broker público compartido: usa un `MQTT_TOPIC_BASE` único. |
+| Veo datos de otros dispositivos en MQTT | Revisa la identidad y las ACL del broker privado. |
 | `mosquitto_pub: command not found` | Ejecuta el `export PATH=…` de la sección 7.1. |
 | Un dato enviado no aparece | `curl -s localhost:3000/api/discards` muestra el motivo (formato o valor fuera de rango). |
 | Dispositivo “Sin conexión” | No llegan datos hace 2× el intervalo (6 s con el simulador pausado; 10 min con el ESP32 por defecto). |
@@ -239,11 +232,11 @@ Conexiones: MH-Z19B → GPIO16 (RX2) / GPIO17 (TX2) · DHT22 → GPIO4 · MQ-135
 
 ```bash
 cd ~/Desktop/proyectos/aire-co2     # entrar al proyecto
-npm install                         # instalar (una vez)
-npm test                            # pruebas (# pass 26)
-npm start                           # iniciar → http://localhost:3000
+npm ci                              # instalar desde el lockfile
+npm test                            # ejecutar en entorno aislado
+npm start                           # iniciar → http://127.0.0.1:3000
 PORT=3001 npm start                 # otro puerto
-rm -f data/app.db*                  # borrar historial (con el sistema detenido)
+DB_PATH=data/demo-fase3.db npm start # usar una base independiente
 curl -s localhost:3000/api/health   # estado del sistema
 # Ctrl + C                          # detener
 ```

@@ -1,0 +1,13 @@
+sigma,transport,method,correct,positive,false_alarm,negative,censored,not_evaluable,omitted_preventive
+4,nominal,fixed800,270,270,0,0,0,0,0
+4,nominal,fixed1000,0,270,0,0,0,0,270
+4,nominal,trend,240,270,0,0,0,0,30
+4,interrupcion,fixed800,240,270,0,0,0,0,30
+4,interrupcion,fixed1000,0,270,0,0,0,0,270
+4,interrupcion,trend,210,270,0,0,0,0,60
+12,nominal,fixed800,264,270,0,0,0,0,6
+12,nominal,fixed1000,0,270,0,0,0,0,270
+12,nominal,trend,240,270,0,0,0,0,30
+12,interrupcion,fixed800,236,270,0,0,0,0,34
+12,interrupcion,fixed1000,0,270,0,0,0,0,270
+12,interrupcion,trend,210,270,0,0,0,0,60

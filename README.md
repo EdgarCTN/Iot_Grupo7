@@ -29,21 +29,22 @@ ESP32 ──Wi-Fi──▶ MQTT / HTTP ──▶ Backend (Node.js · SQLite) ─
 - [Estado del proyecto](PROGRESS.md) y [cierre de la Fase 2](docs/audit/FASE_2_CIERRE.md).
 - [Ejecutar una campaña nueva](evaluation/README.md) y [recuperar y verificar la evidencia canónica desde un clon](docs/audit/CONSERVACION_EVIDENCIA_FASE_2.md).
 - La campaña compara métodos convencionales sobre 9.000 sesiones simuladas. Las cifras históricas de 194/200 y 926/926 siguen sin verificarse. La suite de integración del producto y la validación física permanecen pendientes.
+- Fase 3: [especificación de AulaCO₂ y diagramas](docs/arquitectura/AULACO2.md), [operación segura y política temporal](docs/arquitectura/OPERACION.md), [simulador de balance de masa](docs/arquitectura/SIMULADOR.md), [contrato predictivo](docs/arquitectura/PREDICTORES.md) y [cierre](docs/audit/FASE_3_CIERRE.md).
 
 ## Requisitos
 
 - Node.js 20 o superior (`node -v`).
 - Navegador moderno. No requiere Internet para el dashboard (Chart.js se sirve localmente).
-- Solo para MQTT real: un broker accesible (p. ej. `broker.hivemq.com` o un Mosquitto local). El proyecto **no incluye broker**.
+- Solo para MQTT: un broker local o privado; el proyecto **no incluye broker**.
 
 ## Instalación y ejecución
 
 ```bash
-npm install
+npm ci
 npm start
 ```
 
-Abre <http://localhost:3000>. Sin archivo `.env` arranca con valores por defecto (simulador, puerto 3000). La base de datos `data/app.db` se crea sola y, en el primer arranque, se precargan 24 h de histórico simulado con varias alertas y ventilaciones.
+Abre <http://127.0.0.1:3000>. Sin archivo `.env` arranca con valores por defecto (simulador, puerto 3000). La base de datos `data/app.db` se crea sola y, en el primer arranque, se precargan 24 h de histórico simulado con varias alertas y ventilaciones. Los perfiles de seguridad y el proxy para despliegue remoto se detallan en [operación](docs/arquitectura/OPERACION.md).
 
 ## Configuración (`.env`, opcional)
 
@@ -58,8 +59,8 @@ Copia `.env.example` a `.env` y edita solo lo que necesites.
 | `SIM_INTERVAL_SECONDS` | `3` | Segundos reales por lectura simulada (= 5 min simulados) |
 | `SEED` | `true` | Precarga 24 h de histórico en el primer arranque (simulador) |
 | `DEVICE_INTERVAL_SECONDS` | `300` | Intervalo esperado de un ESP32 real; sin datos en 2× ese tiempo = *sin conexión* |
-| `INGEST_TOKEN` | `cambia-este-token` | Token Bearer para `POST /api/ingest` |
-| `MQTT_URL` | `mqtt://broker.hivemq.com:1883` | Broker |
+| `INGEST_TOKEN` | sin valor | Credencial obligatoria en modo HTTP, fuera del navegador |
+| `MQTT_URL` | `mqtt://127.0.0.1:1883` | Broker; para remoto se requiere `mqtts://` y autenticación |
 | `MQTT_TOPIC_BASE` | `iot/grupo07/aire` | Prefijo de tópicos |
 | `MQTT_USERNAME` / `MQTT_PASSWORD` | vacío | Credenciales del broker, si aplica |
 
@@ -86,7 +87,7 @@ Copia `.env.example` a `.env` y edita solo lo que necesites.
 
 ### Opción A — MQTT
 
-1. En `.env`: `DATA_SOURCE=mqtt`, `MQTT_URL=...` y, **si usas un broker público, un `MQTT_TOPIC_BASE` propio y único** (en `broker.hivemq.com` todos ven los mismos tópicos).
+1. En `.env`: `DATA_SOURCE=mqtt`, `MQTT_URL=...` y un `MQTT_TOPIC_BASE` autorizado en un broker local o privado. Use TLS y ACL por tópico para un broker remoto.
 2. `npm start`. El backend se suscribe a:
 
 | Tópico | QoS | Contenido |
@@ -101,7 +102,7 @@ En `.env`: `DATA_SOURCE=http` e `INGEST_TOKEN=<un token propio>`.
 
 ```bash
 curl -X POST http://localhost:3000/api/ingest \
-  -H "Authorization: Bearer cambia-este-token" -H "Content-Type: application/json" \
+  -H "Authorization: Bearer $INGEST_TOKEN" -H "Content-Type: application/json" \
   -d '{"device_id":"esp32-aula01","co2_ppm":705,"temp_c":22.6,"hum_pct":49,"mq135":195}'
 ```
 
@@ -113,7 +114,7 @@ Responde `202` si se aceptó, `422` si la lectura se descartó, `401` con token 
 {"device_id":"esp32-aula01","ts":"2026-10-10T09:05:00-05:00","co2_ppm":705,"temp_c":22.6,"hum_pct":49,"mq135":195}
 ```
 
-`ts` es opcional (si falta o no es válido se usa la hora del servidor); `mq135` es opcional.
+`ts` es opcional: si falta se usa la hora del servidor y se identifica ese reloj; si se envía, debe ser ISO 8601 con zona y válido. `mq135` es opcional.
 
 ## Probar MQTT sin hardware (`mosquitto_pub`)
 
@@ -121,8 +122,7 @@ Con `DATA_SOURCE=mqtt` y el backend corriendo (ajusta host y base a tu `.env`):
 
 ```bash
 BASE=iot/grupo07/aire/esp32-aula01
-mosquitto_pub -h broker.hivemq.com -t $BASE/estado -q 1 -m online
-mosquitto_pub -h broker.hivemq.com -t $BASE/telemetria \
+mosquitto_pub -h 127.0.0.1 -t $BASE/telemetria \
   -m '{"device_id":"esp32-aula01","co2_ppm":705,"temp_c":22.6,"hum_pct":49,"mq135":195}'
 ```
 
@@ -130,7 +130,7 @@ Para ver una **alerta temprana** (publica una subida de CO₂ cada 5 s; la tende
 
 ```bash
 for v in 600 680 760 840 920; do
-  mosquitto_pub -h broker.hivemq.com -t $BASE/telemetria \
+  mosquitto_pub -h 127.0.0.1 -t $BASE/telemetria \
     -m "{\"device_id\":\"esp32-aula01\",\"co2_ppm\":$v,\"temp_c\":23,\"hum_pct\":50}"
   sleep 5
 done
@@ -150,7 +150,7 @@ Para ver *sin conexión*: `mosquitto_pub ... -t $BASE/estado -q 1 -m offline`, o
 npm test
 ```
 
-26 pruebas con el runner nativo `node:test`: filtrado, tendencia, estado, alertas, actuadores, KPIs, API REST, ingesta HTTP y modo simulador con histórico.
+El runner nativo cubre filtrado, tendencia, estados, actuadores, KPIs, persistencia y API REST. Consultar el [registro de Fase 3](docs/audit/FASE_3_CIERRE.md) para los checks ejecutados y las integraciones pendientes. La suite HTTP requiere un entorno aislado que permita loopback.
 
 ## API
 
@@ -185,7 +185,7 @@ WebSocket `/ws` emite `{type, data}` con `type` ∈ `reading`, `alert`, `device_
 | Síntoma | Causa y solución |
 |---|---|
 | `Segmentation fault` al hacer `npm start`, o `exitCode: 3221225477` en `npm test` | Es el módulo `better-sqlite3` incompatible con tu versión de Node. Solución: `npm install better-sqlite3@12` (funciona con Node 20, 22 y superiores) y vuelve a `npm start`. Alternativa: pasar a Node 22 (`nvm install 22` y `nvm use 22`), luego `rm -rf node_modules` y `npm install`. |
-| `npm install` falla en `better-sqlite3` (`node-gyp`) | El proyecto no incluye `package-lock.json` a propósito: con un lockfile presente, algunas versiones de npm intentan compilar `better-sqlite3` en lugar de usar su binario precompilado. Si ves ese error, borra `node_modules` y `package-lock.json` y repite `npm install`. Usa Node 20+. Si no hay binario precompilado para tu sistema, instala herramientas de compilación (Windows: *Build Tools for Visual Studio*; Linux: `build-essential` y `python3`). |
+| `npm ci` falla en `better-sqlite3` (`node-gyp`) | Conserva el lockfile y verifica primero la versión de Node y disponibilidad del binario nativo. El entorno comprobado usa Node 22 x64 y npm 10; si tu plataforma no tiene binario, prepara el toolchain nativo en un ambiente descartable. |
 | “Puerto en uso” | Cambia `PORT` en `.env`. |
 | Dashboard vacío en modo MQTT/HTTP | No hay histórico precargado: llegarán datos cuando el dispositivo publique. Revisa `GET /api/health` (`source.connected`) y la consola del backend. |
 | Llegan datos ajenos o mezclados en MQTT | El broker público es compartido: usa un `MQTT_TOPIC_BASE` único. |
@@ -193,4 +193,4 @@ WebSocket `/ws` emite `{type, data}` con `type` ∈ `reading`, `alert`, `device_
 | `409` en `/api/ingest` o `/api/simulator/scenario` | `DATA_SOURCE` no es `http` / `simulator`. |
 | Lecturas que no aparecen | Revisa `GET /api/discards`: el motivo (esquema o rango) queda registrado. |
 | Horas raras en el dashboard | En simulador son horas simuladas. Con ESP32 real, sincroniza la hora por NTP o no envíes `ts`. |
-| Quiero empezar de cero | Detén el servidor y borra `data/app.db*`. |
+| Quiero un historial de prueba nuevo | Arranca con un `DB_PATH` distinto, sin tocar el historial operativo. |

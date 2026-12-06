@@ -1,0 +1,203 @@
+{
+  "protocol": "evaluation/advanced/PROTOCOL.md",
+  "version": "aulaco2-advanced-v1",
+  "seedMaster": 42,
+  "revision": "97f7929ef31ec92926e370c0b0aa52aebf8a7c28",
+  "node": "v22.20.0",
+  "v8": "12.4.254.21-node.33",
+  "platform": "win32",
+  "architecture": "x64",
+  "mode": "open",
+  "duration": 150,
+  "cadence": 5,
+  "replicates": 30,
+  "sigmas": [
+    4,
+    12
+  ],
+  "links": [
+    "nominal",
+    "interrupcion"
+  ],
+  "room": {
+    "volume_m3": 160,
+    "initial_ppm": 450,
+    "outdoor_ppm": 420,
+    "occupants": 16,
+    "generation_l_s_person": 0.0042,
+    "ach": 0.35,
+    "fan_ach": 2,
+    "noise_ppm": 4
+  },
+  "environments": {
+    "constante": [
+      [
+        0,
+        1,
+        0
+      ]
+    ],
+    "acelerada": [
+      [
+        0,
+        0.45,
+        0
+      ],
+      [
+        20,
+        0.75,
+        0
+      ],
+      [
+        40,
+        1,
+        0
+      ],
+      [
+        60,
+        1.5,
+        0
+      ]
+    ],
+    "desacelerada": [
+      [
+        0,
+        1.5,
+        0
+      ],
+      [
+        25,
+        1,
+        0
+      ],
+      [
+        50,
+        0.65,
+        0
+      ],
+      [
+        75,
+        0.3,
+        0
+      ]
+    ],
+    "cambio_pendiente": [
+      [
+        0,
+        0.35,
+        0
+      ],
+      [
+        35,
+        1.6,
+        0
+      ],
+      [
+        85,
+        0.25,
+        0
+      ]
+    ],
+    "estabilizacion": [
+      [
+        0,
+        1.1,
+        0
+      ],
+      [
+        30,
+        0.65,
+        1.1
+      ]
+    ],
+    "ventilacion_repentina": [
+      [
+        0,
+        1.3,
+        0
+      ],
+      [
+        45,
+        1,
+        3
+      ],
+      [
+        75,
+        1.3,
+        0
+      ]
+    ],
+    "ventilacion_gradual": [
+      [
+        0,
+        1.3,
+        0
+      ],
+      [
+        40,
+        1,
+        0.6
+      ],
+      [
+        55,
+        1,
+        1.2
+      ],
+      [
+        70,
+        1,
+        2.4
+      ]
+    ],
+    "generacion_intermitente": [
+      [
+        0,
+        1.5,
+        0
+      ],
+      [
+        30,
+        0,
+        1.4
+      ],
+      [
+        55,
+        1.5,
+        0
+      ],
+      [
+        85,
+        0,
+        1.4
+      ],
+      [
+        110,
+        1.5,
+        0
+      ]
+    ]
+  },
+  "methods": [
+    "fixed800",
+    "fixed1000",
+    "trend"
+  ],
+  "illustration": "generacion_intermitente/4/interrupcion/1",
+  "sources": {
+    "evaluation/advanced/run.js": "7a062e935c0d293b84b87844f9e69c185aedd53a17a55dff31dda115cf0b1c63",
+    "evaluation/advanced/episodes.js": "7d01511f04f770c03d72c93b97bf6eb4404bdf5364dff2560385cf012abaa2d0",
+    "evaluation/advanced/PROTOCOL.md": "a72e4d815ab4563ab7e204bb8c5b30eb3210fa9254740a3fa272c459c8e664b8",
+    "evaluation/src/files.js": "62188d5549cc0dd7030b977fea4044424f75c7c18928227a30e505b7a69d3f0d",
+    "evaluation/src/metrics.js": "61a505e768bda7042e579228ae298b6db278c192940e02f806687d72a765bfce",
+    "src/simulation/environment.js": "4064f977e8e27a1a9acea553be157c394574df21dfb15470dea9c1b8bbf6627c",
+    "src/sources/random.js": "1bf3486469205821af5353319a62999dc0a5445035db48b266837c0bf72a13c7",
+    "src/core/trend.js": "5cca69f0f2470c0476a6328ac4824448f7090059fdbd721683127d762f1b8d8e",
+    "src/core/status.js": "7297fe0b0ec56625e3477116bbcf54b40783a2a854c6fc6a39f97b59a7426b8d",
+    "src/core/time.js": "ae570f0e7c156d760c7622f9f9910a6ec0c4252888124a95ec84220363600b41"
+  },
+  "sessions": 960,
+  "latent_1min_samples": 144960,
+  "readings": 29760,
+  "received": 27840,
+  "episode_detector_rows": 3240
+}

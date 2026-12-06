@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="710" height="340" viewBox="0 0 710 340" role="img" aria-label="CO₂ sintético, generación intermitente, con pérdida de comunicaciones">
+  <rect width="710" height="340" fill="white"/>
+  <g fill="#222" font-family="sans-serif" font-size="13">
+  <text x="55" y="20">Generación intermitente · σ=4 ppm · réplica 1 · lazo abierto</text>
+  <text x="55" y="318">Minutos · línea gris: latente; puntos azules: observaciones recibidas</text>
+  <line x1="55" y1="285" x2="655" y2="285" stroke="#222"/>
+  <line x1="55" y1="200.5" x2="655" y2="200.5" stroke="#a03025" stroke-dasharray="4 4"/>
+  <text x="8" y="204.5">1000</text>
+  <text x="55" y="301">0</text>
+<text x="175" y="301">30</text>
+<text x="295" y="301">60</text>
+<text x="415" y="301">90</text>
+<text x="535" y="301">120</text>
+<text x="655" y="301">150</text>
+  <line x1="116.11854003813522" x2="116.11854003813522" y1="34" y2="285" stroke="#a03025" stroke-dasharray="3 5"/>
+<line x1="282.64020122818056" x2="282.64020122818056" y1="34" y2="285" stroke="#a03025" stroke-dasharray="3 5"/>
+  <polyline points="55,272.00 75,247.90 95,224.49 115,201.75 135,179.67 155,158.22 175,137.38 195,156.18 215,172.43 235,186.47 255,198.60 275,209.09 295,186.80 315,165.14 335,144.11 355,123.69 375,103.85 395,84.58 415,110.54 435,132.98 455,152.37 475,169.13 495,183.62 515,162.06 535,141.12 555,120.78 575,101.02 595,81.83 615,63.20 635,45.09 655,27.51" fill="none" stroke="#555"/><circle cx="55" cy="271.65" r="3" fill="#1d4c8d"/>
+<circle cx="75" cy="248.05" r="3" fill="#1d4c8d"/>
+<circle cx="95" cy="225.17" r="3" fill="#1d4c8d"/>
+<circle cx="115" cy="201.55" r="3" fill="#1d4c8d"/>
+<circle cx="135" cy="179.79" r="3" fill="#1d4c8d"/>
+<circle cx="155" cy="158.38" r="3" fill="#1d4c8d"/>
+<circle cx="175" cy="137.18" r="3" fill="#1d4c8d"/>
+<circle cx="275" cy="208.33" r="3" fill="#1d4c8d"/>
+<circle cx="295" cy="186.53" r="3" fill="#1d4c8d"/>
+<circle cx="315" cy="165.63" r="3" fill="#1d4c8d"/>
+<circle cx="335" cy="143.52" r="3" fill="#1d4c8d"/>
+<circle cx="355" cy="124.98" r="3" fill="#1d4c8d"/>
+<circle cx="375" cy="103.76" r="3" fill="#1d4c8d"/>
+<circle cx="395" cy="83.76" r="3" fill="#1d4c8d"/>
+<circle cx="415" cy="110.77" r="3" fill="#1d4c8d"/>
+<circle cx="435" cy="133.37" r="3" fill="#1d4c8d"/>
+<circle cx="455" cy="152.60" r="3" fill="#1d4c8d"/>
+<circle cx="475" cy="169.33" r="3" fill="#1d4c8d"/>
+<circle cx="495" cy="183.86" r="3" fill="#1d4c8d"/>
+<circle cx="515" cy="161.39" r="3" fill="#1d4c8d"/>
+<circle cx="535" cy="141.44" r="3" fill="#1d4c8d"/>
+<circle cx="555" cy="121.01" r="3" fill="#1d4c8d"/>
+<circle cx="575" cy="101.72" r="3" fill="#1d4c8d"/>
+<circle cx="595" cy="81.17" r="3" fill="#1d4c8d"/>
+<circle cx="615" cy="62.83" r="3" fill="#1d4c8d"/>
+<circle cx="635" cy="45.01" r="3" fill="#1d4c8d"/>
+<circle cx="655" cy="28.21" r="3" fill="#1d4c8d"/>
+  </g></svg>

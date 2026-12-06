@@ -1,0 +1,35 @@
+{
+  "version": "aulaco2-advanced-low-v1",
+  "node": "v22.20.0",
+  "v8": "12.4.254.21-node.33",
+  "platform": "win32",
+  "room": {
+    "volume_m3": 160,
+    "initial_ppm": 450,
+    "outdoor_ppm": 420,
+    "occupants": 4,
+    "generation_l_s_person": 0.0042,
+    "ach": 0.95,
+    "fan_ach": 2,
+    "noise_ppm": 4
+  },
+  "duration_min": 150,
+  "step_min": 5,
+  "seed_master": 42,
+  "mode": "open",
+  "sessions": 640,
+  "readings": 19840,
+  "episode_detector_rows": 1920,
+  "sources": {
+    "evaluation/advanced/PROTOCOL_LOW_LOAD.md": "ce8fbefa4bd327f82e7674c675259c4c5407dc34d19191da9ddc89ca54021b07",
+    "evaluation/advanced/PROTOCOL.md": "a72e4d815ab4563ab7e204bb8c5b30eb3210fa9254740a3fa272c459c8e664b8",
+    "evaluation/advanced/run-low.js": "3069dd521c2915fc61eec7f0a364ab14db7c6678301675ded2b8c855a166e4f7",
+    "evaluation/advanced/episodes.js": "7d01511f04f770c03d72c93b97bf6eb4404bdf5364dff2560385cf012abaa2d0",
+    "evaluation/src/files.js": "62188d5549cc0dd7030b977fea4044424f75c7c18928227a30e505b7a69d3f0d",
+    "src/simulation/environment.js": "4064f977e8e27a1a9acea553be157c394574df21dfb15470dea9c1b8bbf6627c",
+    "src/sources/random.js": "1bf3486469205821af5353319a62999dc0a5445035db48b266837c0bf72a13c7",
+    "src/core/trend.js": "5cca69f0f2470c0476a6328ac4824448f7090059fdbd721683127d762f1b8d8e",
+    "src/core/time.js": "ae570f0e7c156d760c7622f9f9910a6ec0c4252888124a95ec84220363600b41",
+    "src/core/status.js": "7297fe0b0ec56625e3477116bbcf54b40783a2a854c6fc6a39f97b59a7426b8d"
+  }
+}
