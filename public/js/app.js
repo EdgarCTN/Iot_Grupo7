@@ -1,4 +1,4 @@
-import { store, SOURCE_LABEL } from './store.js';
+import { store, SOURCE_LABEL, esc } from './store.js';
 import { api } from './api.js';
 import { connectWs } from './ws.js';
 
@@ -29,7 +29,7 @@ function shell() {
   root.innerHTML = `
   <div class="app">
     <aside class="sidebar">
-      <div class="brand"><img src="/favicon.svg" alt=""><div><strong>Aire CO₂</strong><small>Alerta temprana</small></div></div>
+      <div class="brand"><img src="/favicon.svg" alt=""><div><strong>Aire CO₂</strong><small>Implementación de AulaCO₂</small></div></div>
       <nav>${Object.entries(ROUTES).map(([k, r]) => `<a href="#/${k}" data-r="${k}">${r.icon}<span>${r.label}</span></a>`).join('')}</nav>
       <div class="side-foot">UNMSM · Grupo 07<br>Internet de las Cosas</div>
     </aside>
@@ -84,7 +84,7 @@ async function route() {
     window.scrollTo(0, 0);
   } catch (e) {
     console.error(e);
-    view.innerHTML = `<div class="state-box err panel">No se pudo cargar la vista: ${e.message}</div>`;
+    view.innerHTML = `<div class="state-box err panel">No se pudo cargar la vista: ${esc(e.message)}</div>`;
   }
 }
 
@@ -94,7 +94,7 @@ async function boot() {
     const [health, settings, devs, conn] = await Promise.all([api.get('/api/health'), api.get('/api/settings'), api.get('/api/devices'), api.get('/api/connection')]);
     Object.assign(store.state, { health, settings, conn, devices: devs.items, deviceId: devs.items[0]?.device_id ?? conn.device_id });
   } catch (e) {
-    root.innerHTML = `<div class="state-box err" style="padding-top:20vh">No se pudo iniciar: ${e.message}<br><br><button class="btn primary" id="retry">Reintentar</button></div>`;
+    root.innerHTML = `<div class="state-box err" style="padding-top:20vh">No se pudo iniciar: ${esc(e.message)}<br><br><button class="btn primary" id="retry">Reintentar</button></div>`;
     document.getElementById('retry').onclick = boot;
     return;
   }

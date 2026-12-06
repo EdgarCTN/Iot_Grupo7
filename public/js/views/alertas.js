@@ -36,6 +36,7 @@ export function mount(root) {
   $('#dev').onchange = load;
   $('#refresh').onclick = load;
   const off = store.on('alert', load);
+  const resync = store.on('resync', load);
   load();
-  return off;
+  return () => { off(); resync(); };
 }

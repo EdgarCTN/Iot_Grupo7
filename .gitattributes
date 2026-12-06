@@ -6,3 +6,10 @@
 /evaluation/** text eol=lf
 /docs/audit/FASE_1_1_CIERRE.md text eol=lf
 /docs/audit/FASE_2_PROTOCOLO_PROPUESTO.md text eol=lf
+
+# Preserve the exact input bytes recorded by the Phase 3 manifests.
+/src/core/time.js text eol=lf
+/src/simulation/environment.js text eol=lf
+/src/sources/random.js text eol=lf
+/src/core/status.js text eol=crlf
+/src/core/trend.js text eol=crlf

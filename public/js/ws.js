@@ -1,10 +1,24 @@
 import { store } from './store.js';
+import { api } from './api.js';
 
 let retry = 1000;
 
 export function connectWs() {
   const sock = new WebSocket(`${location.protocol === 'https:' ? 'wss' : 'ws'}://${location.host}/ws`);
-  sock.onopen = () => { retry = 1000; store.set({ ws: true }); };
+  const updatedDevices = new Set();
+  sock.onopen = async () => {
+    try {
+      const [devices, health] = await Promise.all([api.get('/api/devices'), api.get('/api/health')]);
+      if (sock.readyState !== WebSocket.OPEN) return;
+      const latest = new Map(devices.items.map((d) => [d.device_id, d]));
+      for (const d of store.state.devices) if (updatedDevices.has(d.device_id)) latest.set(d.device_id, d);
+      retry = 1000;
+      store.set({ ws: true, devices: [...latest.values()], health });
+      store.emit('resync');
+    } catch {
+      sock.close();
+    }
+  };
   sock.onclose = () => {
     store.set({ ws: false });
     setTimeout(connectWs, retry);
@@ -17,6 +31,8 @@ export function connectWs() {
     const S = store.state;
     if (m.type === 'settings') S.settings = m.data;
     if (m.type === 'reading') {
+      if (S.latest[m.data.device_id]?.ts >= m.data.ts) return;
+      updatedDevices.add(m.data.device_id);
       S.latest[m.data.device_id] = m.data;
       let d = S.devices.find((x) => x.device_id === m.data.device_id);
       if (!d) { d = { device_id: m.data.device_id, online: true }; S.devices.push(d); }
@@ -25,6 +41,7 @@ export function connectWs() {
       if (!S.deviceId) S.deviceId = d.device_id;
     }
     if (m.type === 'device_status') {
+      updatedDevices.add(m.data.device_id);
       const d = S.devices.find((x) => x.device_id === m.data.device_id);
       if (d) d.online = m.data.online;
       else S.devices.push({ device_id: m.data.device_id, online: m.data.online, last_seen: m.data.last_seen });

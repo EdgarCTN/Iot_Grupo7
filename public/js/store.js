@@ -1,7 +1,7 @@
 const subs = new Map();
 
 export const store = {
-  state: { settings: null, devices: [], deviceId: null, latest: {}, conn: null, health: null, ws: false },
+  state: { settings: null, devices: [], deviceId: null, latest: Object.create(null), conn: null, health: null, ws: false },
   on(evt, fn) {
     if (!subs.has(evt)) subs.set(evt, new Set());
     subs.get(evt).add(fn);

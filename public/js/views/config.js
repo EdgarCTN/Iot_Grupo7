@@ -9,7 +9,6 @@ const FIELDS = [
   ['fan_off_ppm', 'Apagar ventilador bajo (ppm)', 'Debe ser menor que el umbral', 400, 5000, 1],
   ['fan_on_readings', 'Lecturas en alerta para ventilar', 'Alertas seguidas que encienden el ventilador', 1, 20, 1],
 ];
-const DEFAULTS = { threshold_ppm: 1000, trend_n: 3, eta_alert_min: 20, rise_ppm_min: 2, fan_off_ppm: 700, fan_on_readings: 2 };
 const MEMBERS = ['Espinoza Llacma Karim Andre', 'Victoria Escudero Raul Antonio', 'Romani Moscoso Anthony Paolo', 'Tejeda Navarro Edgar Carlos', 'Gutierrez Campos Edson Luis', 'Rojas Huamaní Percy Ares'];
 
 const box = (x, w, t, s, hl) => `<rect class="${hl ? 'hl' : ''}" x="${x}" y="30" width="${w}" height="64" rx="10"/><text x="${x + w / 2}" y="58">${t}</text><text class="s" x="${x + w / 2}" y="77">${s}</text>`;
@@ -19,7 +18,7 @@ const DIAGRAM = `<svg viewBox="0 0 880 124" role="img" aria-label="Arquitectura:
 export function mount(root) {
   const S = store.state;
   const c = S.conn;
-  const cur = { ...DEFAULTS, ...S.settings };
+  const cur = S.settings;
   const topic = (k) => c.mqtt.topics[k].replace('<device_id>', c.device_id);
   const copy = (id) => `<button class="btn" data-copy="${id}">Copiar</button>`;
   const example = JSON.stringify(c.example, null, 2);
@@ -38,7 +37,7 @@ export function mount(root) {
       <dt>Alerta (QoS 1)</dt><dd><code>${esc(topic('alerta'))}</code></dd>
       <dt>Estado / Last Will (QoS 1)</dt><dd><code>${esc(topic('estado'))}</code> — <code>online</code> / <code>offline</code></dd>
       <dt>Endpoint HTTP</dt><dd><code>POST ${esc(location.origin)}${esc(c.http.endpoint)}</code></dd>
-      <dt>Cabecera</dt><dd><code>Authorization: Bearer <span id="tok">••••••••</span></code> <button class="btn" id="showTok" style="padding:.15rem .5rem">Mostrar</button></dd>
+      <dt>Cabecera</dt><dd><code>${esc(c.http.header)}</code> · Configurar fuera del navegador.</dd>
       <dt>JSON de ejemplo</dt><dd><div class="copy"><pre id="ex">${esc(example)}</pre>${copy('ex')}</div></dd>
     </dl></section>
 
@@ -65,14 +64,7 @@ export function mount(root) {
       toast(err.message, 'err');
     }
   };
-  $('#reset').onclick = () => FIELDS.forEach(([k]) => { form.elements[k].value = DEFAULTS[k]; });
-
-  $('#showTok').onclick = (e) => {
-    const t = $('#tok');
-    const hidden = t.textContent.startsWith('•');
-    t.textContent = hidden ? c.http.token : '••••••••';
-    e.target.textContent = hidden ? 'Ocultar' : 'Mostrar';
-  };
+  $('#reset').onclick = () => FIELDS.forEach(([k]) => { form.elements[k].value = c.defaults[k]; });
   root.addEventListener('click', async (e) => {
     const id = e.target.dataset?.copy;
     if (!id) return;

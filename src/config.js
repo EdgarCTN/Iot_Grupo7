@@ -34,16 +34,43 @@ export function loadConfig(overrides = {}) {
     simStepMinutes: 5,
     seed: env.SEED !== 'false',
     deviceIntervalSeconds: num('DEVICE_INTERVAL_SECONDS', 300),
-    ingestToken: env.INGEST_TOKEN || 'cambia-este-token',
+    appMode: env.APP_MODE || 'local',
+    publicOrigin: env.PUBLIC_ORIGIN || '',
+    proxyToken: env.PROXY_TOKEN || '',
+    ingestToken: env.INGEST_TOKEN || '',
     quiet: false,
     mqtt: {
-      url: env.MQTT_URL || 'mqtt://broker.hivemq.com:1883',
+      url: env.MQTT_URL || 'mqtt://127.0.0.1:1883',
       base: (env.MQTT_TOPIC_BASE || 'iot/grupo07/aire').replace(/\/+$/, ''),
       username: env.MQTT_USERNAME || undefined,
       password: env.MQTT_PASSWORD || undefined,
     },
   };
   const cfg = { ...base, ...overrides, mqtt: { ...base.mqtt, ...overrides.mqtt } };
+  if (!['local', 'development', 'remote'].includes(cfg.appMode)) throw new Error('APP_MODE inválido');
+  if (cfg.appMode === 'remote') {
+    let origin;
+    try { origin = new URL(cfg.publicOrigin); } catch { throw new Error('PUBLIC_ORIGIN HTTPS obligatorio'); }
+    if (origin.protocol !== 'https:' || origin.origin !== cfg.publicOrigin || cfg.proxyToken.length < 32) {
+      throw new Error('Modo remoto requiere PUBLIC_ORIGIN HTTPS y PROXY_TOKEN de al menos 32 caracteres');
+    }
+  }
+  if (cfg.dataSource === 'http' && (!cfg.ingestToken || cfg.ingestToken === 'cambia-este-token'
+    || (cfg.appMode === 'remote' && (cfg.ingestToken.length < 32 || cfg.ingestToken === cfg.proxyToken)))) {
+    throw new Error('Configura un INGEST_TOKEN propio, distinto del token del proxy');
+  }
+  let broker;
+  try { broker = new URL(cfg.mqtt.url); } catch { throw new Error('MQTT_URL inválida'); }
+  if (!['mqtt:', 'mqtts:'].includes(broker.protocol) || broker.username || broker.password || broker.search
+    || broker.hash || !['', '/'].includes(broker.pathname) || !broker.hostname
+    || !/^[\w.-]+(?:\/[\w.-]+)*$/.test(cfg.mqtt.base)) throw new Error('Configuración MQTT inválida');
+  if (cfg.dataSource === 'mqtt') {
+    const localBroker = ['localhost', '127.0.0.1', '[::1]'].includes(broker.hostname);
+    if ((!localBroker || cfg.appMode === 'remote') &&
+      (broker.protocol !== 'mqtts:' || !cfg.mqtt.username || !cfg.mqtt.password)) {
+      throw new Error('MQTT remoto requiere TLS y credenciales de un broker autorizado');
+    }
+  }
   if (cfg.dbPath !== ':memory:' && !isAbsolute(cfg.dbPath)) cfg.dbPath = resolve(ROOT, cfg.dbPath);
   return cfg;
 }

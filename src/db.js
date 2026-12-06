@@ -7,6 +7,7 @@ const iso = (t) => new Date(t).toISOString();
 const r1 = (x) => Math.round(x * 10) / 10;
 
 export function toApi(r) {
+  const simulated = r.source === 'simulator' || r.source === 'seed';
   return {
     device_id: r.device_id,
     ts: r.ts,
@@ -19,6 +20,15 @@ export function toApi(r) {
     status: r.status,
     actuators: { led: r.led, buzzer: !!r.buzzer, fan: !!r.fan },
     source: r.source,
+    provenance: simulated ? 'simulated' : 'unverified_telemetry',
+    transport: simulated ? 'internal' : r.source,
+    received_at: r.received_t == null ? null : iso(r.received_t),
+    clock: r.clock,
+    disposition: r.disposition ?? 'live',
+    temporal_quality: r.quality,
+    decision: r.decision,
+    simulation: r.simulation ? JSON.parse(r.simulation) : null,
+    forecast: r.forecast ? JSON.parse(r.forecast) : null,
   };
 }
 
@@ -34,17 +44,21 @@ export function alertToApi(a) {
     co2_max: a.co2_max,
     eta_initial_min: a.eta_initial_min,
     threshold_ppm: a.threshold,
+    trigger: a.trigger,
+    close_reason: a.close_reason,
+    settings: a.decision_settings ? JSON.parse(a.decision_settings) : null,
     open,
   };
 }
 
-function where({ device_id, fromMs, toMs, status }, col = 't') {
+function where({ device_id, fromMs, toMs, status, liveOnly }, col = 't') {
   const c = [];
   const p = {};
   if (device_id) { c.push('device_id = @device_id'); p.device_id = device_id; }
   if (fromMs != null) { c.push(`${col} >= @fromMs`); p.fromMs = fromMs; }
   if (toMs != null) { c.push(`${col} <= @toMs`); p.toMs = toMs; }
   if (status) { c.push('status = @status'); p.status = status; }
+  if (liveOnly) c.push("disposition = 'live'");
   return { sql: c.length ? `WHERE ${c.join(' AND ')}` : '', p };
 }
 
@@ -72,7 +86,28 @@ export function openDb(path) {
     CREATE TABLE IF NOT EXISTS discards (
       id INTEGER PRIMARY KEY, created_at TEXT NOT NULL, device_id TEXT, reason TEXT NOT NULL, payload TEXT
     );
+    CREATE TABLE IF NOT EXISTS simulation_events (
+      id INTEGER PRIMARY KEY, device_id TEXT NOT NULL, simulated_ts TEXT NOT NULL,
+      kind TEXT NOT NULL, details TEXT NOT NULL
+    );
   `);
+  // Add columns without rebuilding tables or rewriting historical readings.
+  db.transaction(() => {
+    const additions = {
+      readings: {
+        received_t: 'INTEGER', clock: 'TEXT', disposition: "TEXT NOT NULL DEFAULT 'live'",
+        quality: 'TEXT', decision: 'TEXT', simulation: 'TEXT', forecast: 'TEXT',
+      },
+      alerts: { trigger: 'TEXT', close_reason: 'TEXT', decision_settings: 'TEXT' },
+    };
+    for (const [table, definitions] of Object.entries(additions)) {
+      const existing = new Set(db.pragma(`table_info(${table})`).map(({ name }) => name));
+      for (const [name, type] of Object.entries(definitions)) {
+        if (!existing.has(name)) db.exec(`ALTER TABLE ${table} ADD COLUMN ${name} ${type}`);
+      }
+    }
+  }).immediate();
+  db.exec('CREATE UNIQUE INDEX IF NOT EXISTS idx_readings_new_dev_t ON readings(device_id, t) WHERE received_t IS NOT NULL');
 
   let cache = null;
   const settings = () => {
@@ -92,35 +127,45 @@ export function openDb(path) {
   };
 
   const insReading = db.prepare(`INSERT INTO readings
-    (device_id, ts, t, co2_ppm, temp_c, hum_pct, mq135, trend, eta_min, status, led, buzzer, fan, streak, source)
-    VALUES (@device_id, @ts, @t, @co2_ppm, @temp_c, @hum_pct, @mq135, @trend, @eta_min, @status, @led, @buzzer, @fan, @streak, @source)`);
+    (device_id, ts, t, co2_ppm, temp_c, hum_pct, mq135, trend, eta_min, status, led, buzzer, fan, streak, source,
+      received_t, clock, disposition, quality, decision, simulation, forecast)
+    VALUES (@device_id, @ts, @t, @co2_ppm, @temp_c, @hum_pct, @mq135, @trend, @eta_min, @status, @led, @buzzer, @fan, @streak, @source,
+      @received_t, @clock, @disposition, @quality, @decision, @simulation, @forecast)`);
   const upDevice = db.prepare(`INSERT INTO devices(device_id, last_seen, last_t, source) VALUES (?, ?, ?, ?)
     ON CONFLICT(device_id) DO UPDATE SET last_seen = excluded.last_seen, last_t = excluded.last_t, source = excluded.source
     WHERE excluded.last_t >= devices.last_t`);
-  const insAlert = db.prepare(`INSERT INTO alerts (device_id, start_t, end_t, co2_start, co2_max, eta_initial_min, threshold)
-    VALUES (@device_id, @start_t, @end_t, @co2_start, @co2_max, @eta_initial_min, @threshold)`);
-  const updAlert = db.prepare('UPDATE alerts SET end_t = @end_t, co2_max = @co2_max WHERE id = @id');
+  const insAlert = db.prepare(`INSERT INTO alerts (device_id, start_t, end_t, co2_start, co2_max,
+    eta_initial_min, threshold, trigger, decision_settings)
+    VALUES (@device_id, @start_t, @end_t, @co2_start, @co2_max, @eta_initial_min, @threshold, @trigger, @decision_settings)`);
+  const updAlert = db.prepare(`UPDATE alerts SET end_t = @end_t, co2_max = @co2_max,
+    close_reason = @close_reason WHERE id = @id`);
+  const sameTime = db.prepare('SELECT 1 FROM readings WHERE device_id = ? AND t = ? LIMIT 1');
 
   return {
     raw: db,
-    tx: (fn) => db.transaction(fn)(),
+    tx: (fn) => db.transaction(fn).immediate(),
     close: () => db.close(),
     settings,
     updateSettings,
 
     insertReading: (row) => insReading.run(row),
+    logSimulation: (id, ts, kind, details) => db.prepare(
+      'INSERT INTO simulation_events(device_id, simulated_ts, kind, details) VALUES (?, ?, ?, ?)',
+    ).run(id, ts, kind, JSON.stringify(details)),
+    simulationEvents: (id) => db.prepare(
+      'SELECT simulated_ts, kind, details FROM simulation_events WHERE device_id = ? ORDER BY id DESC LIMIT 12',
+    ).all(id).map((row) => ({ ...row, details: JSON.parse(row.details) })),
+    hasReadingAt: (id, t) => !!sameTime.get(id, t),
     upsertDevice: (id, ts, t, source) => upDevice.run(id, ts, t, source),
     devices: () => db.prepare('SELECT device_id, last_seen, source FROM devices ORDER BY last_t DESC').all(),
     defaultDeviceId() { return this.devices()[0]?.device_id ?? null; },
-    latestT(device_id) {
-      const row = device_id
-        ? db.prepare('SELECT MAX(t) AS m FROM readings WHERE device_id = ?').get(device_id)
-        : db.prepare('SELECT MAX(t) AS m FROM readings').get();
-      return row?.m ?? null;
+    latestT(device_id, liveOnly = false) {
+      const { sql, p } = where({ device_id, liveOnly });
+      return db.prepare(`SELECT MAX(t) AS m FROM readings ${sql}`).get(p)?.m ?? null;
     },
-    latest: (device_id) => db.prepare('SELECT * FROM readings WHERE device_id = ? ORDER BY t DESC, id DESC LIMIT 1').get(device_id),
+    latest: (device_id) => db.prepare("SELECT * FROM readings WHERE device_id = ? AND disposition = 'live' ORDER BY t DESC, id DESC LIMIT 1").get(device_id),
     lastReadings: (device_id, n) => db.prepare(
-      'SELECT * FROM (SELECT * FROM readings WHERE device_id = ? ORDER BY t DESC, id DESC LIMIT ?) ORDER BY t ASC, id ASC',
+      "SELECT * FROM (SELECT * FROM readings WHERE device_id = ? AND disposition = 'live' ORDER BY t DESC, id DESC LIMIT ?) ORDER BY t ASC, id ASC",
     ).all(device_id, n),
 
     /** q: {device_id, fromMs, toMs, status, limit, offset, order}. 'asc' devuelve la ventana mas reciente en orden ascendente. */
@@ -137,7 +182,7 @@ export function openDb(path) {
 
     openAlert: (device_id) => db.prepare('SELECT * FROM alerts WHERE device_id = ? AND end_t IS NULL ORDER BY start_t DESC LIMIT 1').get(device_id) ?? null,
     insertAlert: (ev) => Number(insAlert.run(ev).lastInsertRowid),
-    updateAlert: (ev) => updAlert.run({ id: ev.id, end_t: ev.end_t, co2_max: ev.co2_max }),
+    updateAlert: (ev) => updAlert.run({ id: ev.id, end_t: ev.end_t, co2_max: ev.co2_max, close_reason: ev.close_reason ?? null }),
     alerts(q) {
       const { sql, p } = where({ device_id: q.device_id, fromMs: q.fromMs, toMs: q.toMs }, 'start_t');
       return db.prepare(`SELECT * FROM alerts ${sql} ORDER BY start_t DESC LIMIT @lim`).all({ ...p, lim: q.limit ?? 200 }).map(alertToApi);

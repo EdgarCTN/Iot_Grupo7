@@ -1,22 +1,31 @@
 import test, { before, after } from 'node:test';
 import assert from 'node:assert/strict';
+import { once } from 'node:events';
+import WebSocket from 'ws';
 import { start } from '../src/server.js';
 
 const T0 = Date.parse('2026-10-10T09:00:00-05:00');
 const auth = { 'content-type': 'application/json', authorization: 'Bearer tok' };
 
 test('API en modo http: ingesta, alerta, cierre, CSV, ajustes', async (t) => {
-  const app = await start({ port: 0, dataSource: 'http', dbPath: ':memory:', ingestToken: 'tok', seed: false, quiet: true });
+  let now = T0;
+  const app = await start({ port: 0, dataSource: 'http', dbPath: ':memory:', ingestToken: 'tok', seed: false, quiet: true, now: () => now });
   const base = `http://127.0.0.1:${app.server.address().port}`;
   t.after(() => app.close());
   const get = (p) => fetch(base + p).then(async (r) => ({ status: r.status, body: await r.json() }));
-  const post = (min, co2, extra = {}) => fetch(`${base}/api/ingest`, {
+  const post = (min, co2, extra = {}) => {
+    now = Math.max(now, T0 + min * 60000);
+    return fetch(`${base}/api/ingest`, {
     method: 'POST',
     headers: auth,
     body: JSON.stringify({ device_id: 'esp32-aula01', ts: new Date(T0 + min * 60000).toISOString(), co2_ppm: co2, temp_c: 22.6, hum_pct: 49, mq135: 195, ...extra }),
-  });
+    });
+  };
 
   assert.equal((await get('/api/health')).body.data_source, 'http');
+  assert.equal(Object.hasOwn((await get('/api/connection')).body.http, 'token'), false);
+  assert.equal((await fetch(`${base}/api/settings`, { method: 'PUT',
+    headers: { origin: 'https://other.example', 'content-type': 'application/json' }, body: '{}' })).status, 403);
 
   await t.test('ingesta exige token y valida', async () => {
     assert.equal((await fetch(`${base}/api/ingest`, { method: 'POST', headers: { 'content-type': 'application/json' }, body: '{}' })).status, 401);
@@ -24,6 +33,16 @@ test('API en modo http: ingesta, alerta, cierre, CSV, ajustes', async (t) => {
     assert.equal((await post(0, 600, { temp_c: 'x' })).status, 422);
     assert.equal((await get('/api/discards')).body.total, 2);
     assert.equal((await get('/api/readings')).body.total, 0);
+  });
+
+  await t.test('WebSocket de mismo origen recibe la configuración inicial', async () => {
+    const socket = new WebSocket(base.replace('http:', 'ws:') + '/ws', { origin: base });
+    try {
+      const [message] = await once(socket, 'message', { signal: AbortSignal.timeout(5000) });
+      const event = JSON.parse(message.toString());
+      assert.equal(event.type, 'settings');
+      assert.equal(event.data.threshold_ppm, 1000);
+    } finally { socket.terminate(); }
   });
 
   await t.test('alerta temprana, actuadores y cierre', async () => {

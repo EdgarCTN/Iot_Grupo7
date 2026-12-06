@@ -8,7 +8,7 @@ export function mount(root) {
   let range = 1440;
   let seq = 0;
   root.innerHTML = `
-  <div class="view-head"><h2>Indicadores (KPIs)</h2>
+  <div class="view-head"><h2>Indicadores operativos</h2>
     <div class="toolbar"><label class="field inline"><span>Dispositivo</span><select id="dev">${S.devices.map((d) => `<option value="${esc(d.device_id)}" ${d.device_id === S.deviceId ? 'selected' : ''}>${esc(d.device_id)}</option>`).join('')}</select></label>
     <div class="segmented" id="ranges">${RANGES.map(([l, m]) => `<button data-m="${m}" class="${m === range ? 'on' : ''}">${l}</button>`).join('')}</div></div></div>
   <div id="msg" class="state-box loading">Cargando…</div>

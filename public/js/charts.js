@@ -54,7 +54,13 @@ export function makeCo2Chart(canvas) {
     type: 'line',
     data: {
       datasets: [
-        { label: 'CO₂ (ppm)', data: co2, borderWidth: 2, pointRadius: 0, tension: 0.25, borderColor: css('--accent'), segment: { borderColor: (c) => statusColor(co2[c.p1DataIndex]?.s) } },
+        {
+          label: 'CO₂ (ppm)', data: co2, borderWidth: 2, pointRadius: 0, tension: 0.25, borderColor: css('--accent'),
+          segment: {
+            borderColor: (c) => statusColor(co2[c.p1DataIndex]?.s),
+            borderDash: (c) => co2[c.p1DataIndex]?.gap ? [4, 5] : undefined,
+          },
+        },
         { label: 'Umbral', data: [], borderWidth: 1.5, borderDash: [6, 4], pointRadius: 0, borderColor: css('--bad') },
       ],
     },

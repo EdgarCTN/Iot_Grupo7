@@ -1,6 +1,7 @@
 import { store, esc, fmtDate, num, STATUS_CLASS, SOURCE_LABEL, toast } from '../store.js';
 import { api } from '../api.js';
 import { makeCo2Chart, makeEnvChart } from '../charts.js';
+import { mergeLive } from '../live-data.js';
 
 const RANGES = [['1 h', 60], ['6 h', 360], ['24 h', 1440], ['7 d', 10080]];
 const SCEN = [
@@ -40,13 +41,13 @@ export function mount(root) {
     ${card('mq', 'MQ-135 (analógico)', '')}${card('trend', 'Tendencia', 'ppm/min')}${card('eta', 'ETA al umbral', '')}
   </section>
   <div class="grid2">
-    <section class="panel"><h3>CO₂ en el tiempo</h3><div class="chart-box"><canvas id="co2"></canvas></div><div id="chartMsg" class="state-box hidden"></div></section>
+    <section class="panel"><h3>CO₂ en el tiempo</h3><div class="chart-box"><canvas id="co2" aria-label="Serie de CO₂ y umbral"></canvas></div><p class="hint">El trazo discontinuo de la serie indica un hueco o reinicio.</p><div id="chartMsg" class="state-box hidden"></div></section>
     <section class="panel">
       <h3>Actuadores virtuales</h3>
       <div class="act"><span>LED</span><span class="leds"><i class="led g" id="led-verde" title="Verde"></i><i class="led y" id="led-amarillo" title="Amarillo"></i><i class="led r" id="led-rojo" title="Rojo"></i></span></div>
       <div class="act"><span>Buzzer</span><span class="chip" id="buz">Silencio</span></div>
       <div class="act"><span>Ventilador</span><span class="chip fan" id="fan">${FAN}<span>Apagado</span></span></div>
-      <p class="hint">El buzzer suena solo en alerta. El ventilador se enciende tras 2 lecturas seguidas en alerta y se apaga con CO₂ &lt; 700 ppm.</p>
+      <p class="hint" id="fan-rule"></p>
     </section>
   </div>
   <div class="grid2">
@@ -58,7 +59,7 @@ export function mount(root) {
   const co2Chart = makeCo2Chart($('#co2'));
   const envChart = makeEnvChart($('#env'));
 
-  const point = (r) => ({ x: Date.parse(r.ts), y: r.co2_ppm, s: r.status });
+  const point = (r) => ({ x: Date.parse(r.ts), y: r.co2_ppm, s: r.status, gap: r.temporal_quality === 'gap' });
   const envPoint = (r) => ({ x: Date.parse(r.ts), t: r.temp_c, h: r.hum_pct });
   const device = () => S.devices.find((d) => d.device_id === S.deviceId);
 
@@ -74,14 +75,18 @@ export function mount(root) {
   function renderBanner() {
     const b = $('#banner');
     const r = latest;
-    if (r && device() && !device().online) {
+    if (r && (!S.ws || (device() && !device().online))) {
       b.className = 'banner idle';
-      b.textContent = 'Dispositivo sin conexión: no se reciben datos (se muestra la última lectura).';
+      b.textContent = 'Datos desactualizados o conexión en recuperación. Se muestra la última lectura.';
     } else if (r?.status === 'Alerta temprana') {
       b.className = 'banner bad';
-      b.innerHTML = r.co2_ppm >= thr()
-        ? `<strong>ALERTA:</strong> el CO₂ (${r.co2_ppm} ppm) superó el umbral de ${thr()} ppm. Ventile el ambiente.`
-        : `<strong>ALERTA TEMPRANA:</strong> el CO₂ alcanzaría ${thr()} ppm en ~${Math.round(r.eta_min)} min. Ventile el ambiente.`;
+      const reactive = r.decision ? r.decision === 'reactive' : r.co2_ppm >= thr();
+      b.textContent = reactive
+        ? `Aviso reactivo: se alcanzó el umbral configurado (${r.co2_ppm} ppm).`
+        : `Alerta preventiva: tiempo estimado al umbral ~${Math.round(r.eta_min)} min.`;
+    } else if (r?.temporal_quality === 'gap' || r?.temporal_quality === 'irregular') {
+      b.className = 'banner idle';
+      b.textContent = r.temporal_quality === 'gap' ? 'Hueco de datos: se reinició la ventana.' : 'Intervalo irregular de muestreo.';
     } else b.className = 'banner hidden';
   }
 
@@ -92,6 +97,7 @@ export function mount(root) {
     $('#badge').className = `badge xl ${cls || 'idle'}`;
     $('#badge').textContent = r?.status ?? 'Sin datos';
     $('#c-co2').className = `card ${cls}`;
+    $('#fan-rule').textContent = `Ventilador virtual: ${S.settings.fan_on_readings} lecturas en alerta; apagado por debajo de ${S.settings.fan_off_ppm} ppm.`;
     if (!r) {
       ['co2', 'temp', 'hum', 'mq', 'trend', 'eta'].forEach((k) => set(k, '—'));
       $('#meta').textContent = 'Esperando datos del dispositivo…';
@@ -103,7 +109,16 @@ export function mount(root) {
       set('mq', r.mq135 ?? '—', 'Valor crudo ADC');
       set('trend', `${t > 0 ? '+' : ''}${num(t, 2)}`, t > 0.5 ? '↑ subiendo' : t < -0.5 ? '↓ bajando' : '→ estable');
       set('eta', r.eta_min === null ? '—' : r.eta_min === 0 ? 'Superado' : `${Math.round(r.eta_min)} min`, r.eta_min === null ? 'Sin tendencia al alza' : `hasta ${thr()} ppm`);
-      $('#meta').innerHTML = `Última lectura: <strong>${fmtDate(r.ts, true)}</strong>${isSim ? ' (hora simulada)' : ''}<br>Fuente: ${esc(SOURCE_LABEL[r.source] ?? r.source)}`;
+      const provenance = r.simulation
+        ? `Simulación ambiental: ${r.simulation.scenario.replaceAll('_', ' ')} · ${r.simulation.mode === 'closed' ? 'lazo cerrado' : 'lazo abierto'}`
+        : isSim ? 'Simulación' : `Telemetría vía ${SOURCE_LABEL[r.source] ?? r.source} · origen físico no verificado`;
+      const intervalMs = S.conn.reading_interval_s * 1000;
+      const forecast = r.forecast?.available && S.ws && device()?.online
+        && Date.now() - Date.parse(r.received_at) < intervalMs
+        ? 'Tendencia convencional disponible' : 'Pronóstico no disponible o desactualizado';
+      const environment = r.simulation
+        ? ` Latente ${num(r.simulation.latent_ppm, 1)} ppm; renovación ${num(r.simulation.controls.ach, 2)} h⁻¹; aporte virtual ${r.simulation.fan_applied ? 'aplicado' : 'inactivo'}.` : '';
+      $('#meta').textContent = `Última lectura: ${fmtDate(r.ts, true)} · ${provenance}. ${forecast}.${environment}`;
     }
     const a = r?.actuators;
     ['verde', 'amarillo', 'rojo'].forEach((c) => $(`#led-${c}`).classList.toggle('on', a?.led === c));
@@ -123,9 +138,51 @@ export function mount(root) {
       side.innerHTML = `<h3>Fuente de datos</h3><p>Modo <strong>${esc(SOURCE_LABEL[S.health?.data_source])}</strong>. ${S.health?.data_source === 'mqtt' ? `Broker: <code>${esc(c?.url ?? '')}</code> (${c?.connected ? 'conectado' : 'sin conexión'}).` : 'Los datos llegan por <code>POST /api/ingest</code>.'}</p><p class="hint">Los datos de conexión para el ESP32 están en Configuración.</p>`;
       return;
     }
-    side.innerHTML = `<h3>Simulador</h3>
-      <div class="scen">${SCEN.map(([k, l, d]) => `<button data-s="${k}" class="${sim?.scenario === k ? 'on' : ''}">${l}<small>${d}</small></button>`).join('')}</div>
-      <p style="margin:.75rem 0 0" class="toolbar"><button class="btn" id="pause">${sim?.paused ? '▶ Reanudar' : '⏸ Pausar'}</button><span class="hint" style="margin:0">Cada ${sim?.interval_s ?? 3} s = 5 min simulados</span></p>`;
+    const advanced = sim?.advanced;
+    const modes = [['open', 'Lazo abierto'], ['closed', 'Lazo cerrado']];
+    const fields = [
+      ['volume_m3', 'Volumen (m³)', 30, 2000, 1], ['initial_ppm', 'CO₂ inicial (ppm)', 400, 4000, 1],
+      ['outdoor_ppm', 'CO₂ exterior (ppm)', 400, 1000, 1], ['occupants', 'Ocupantes sintéticos', 0, 100, 1],
+      ['generation_l_s_person', 'Generación (L/s por persona)', 0, 0.03, 0.0001], ['ach', 'Renovación (h⁻¹)', 0, 20, 0.01],
+      ['fan_ach', 'Aporte virtual (h⁻¹)', 0, 20, 0.01], ['noise_ppm', 'Ruido σ (ppm)', 0, 40, 0.1],
+    ];
+    side.innerHTML = `<h3>Simulador · escenarios clásicos</h3>
+      <div class="scen">${SCEN.map(([k, l, d]) => `<button type="button" data-s="${k}" aria-pressed="${sim?.scenario === k}" class="${sim?.scenario === k ? 'on' : ''}">${l}<small>${d}</small></button>`).join('')}</div>
+      <h3>Simulación ambiental</h3>
+      <form id="environment-form" class="form-grid">
+        <label class="field">Escenario <select name="scenario" required>${(sim?.advanced_scenarios ?? []).map((id) =>
+          `<option value="${esc(id)}"${id === sim?.scenario ? ' selected' : ''}>${esc(id.replaceAll('_', ' '))}</option>`).join('')}</select></label>
+        <label class="field">Modo <select name="mode">${modes.map(([id, label]) =>
+          `<option value="${id}"${id === advanced?.mode ? ' selected' : ''}>${label}</option>`).join('')}</select></label>
+        <label class="field">Transporte <select name="transport">${(sim?.transports ?? []).map((id) =>
+          `<option value="${esc(id)}"${id === advanced?.transport ? ' selected' : ''}>${esc(id)}</option>`).join('')}</select></label>
+        <label class="field">Semilla <input name="seed" type="number" value="${advanced?.seed ?? 42}" min="0" max="4294967295" required></label>
+        ${fields.map(([key, label, min, max, step]) =>
+          `<label class="field">${label}<input name="${key}" type="number" min="${min}" max="${max}" step="${step}" value="${advanced?.parameters[key] ?? ''}" placeholder="Predeterminado"></label>`).join('')}
+        <button class="btn primary" type="submit"${sim ? '' : ' disabled'}>Iniciar escenario</button>
+      </form>
+      <p class="hint">En lazo cerrado, el ventilador cambia la renovación simulada; no representa una intervención medida.</p>
+      <p class="hint" id="sim-event" aria-live="polite"></p>
+      <p class="toolbar"><button type="button" class="btn" id="pause">${sim?.paused ? 'Reanudar' : 'Pausar'}</button><span class="hint">Cada ${sim?.interval_s ?? 3} s = ${sim?.step_minutes ?? 5} min simulados</span></p>`;
+    $('#environment-form').onsubmit = (e) => {
+      e.preventDefault();
+      const form = new FormData(e.currentTarget);
+      const parameters = Object.fromEntries(fields.map(([key]) => [key, form.get(key)])
+        .filter(([, value]) => value !== '').map(([key, value]) => [key, Number(value)]));
+      simCall({ scenario: form.get('scenario'), mode: form.get('mode'), transport: form.get('transport'),
+        seed: Number(form.get('seed')), parameters, paused: false });
+    };
+    renderSimEvent();
+  }
+
+  function renderSimEvent() {
+    const note = $('#sim-event');
+    if (!note) return;
+    const event = sim?.advanced?.recent_events[0];
+    const activeMode = sim?.advanced ? `Escenario activo: ${sim.scenario.replaceAll('_', ' ')} · ${sim.advanced.mode === 'closed' ? 'lazo cerrado' : 'lazo abierto'}.` : '';
+    const text = sim?.failure ? 'Simulador detenido por un error de operación.'
+      : `${activeMode}${event ? ` Último evento: ${event.kind.replaceAll('_', ' ')}.` : ''}`.trim();
+    if (note.textContent !== text) note.textContent = text;
   }
 
   async function simCall(body) {
@@ -138,9 +195,10 @@ export function mount(root) {
     msg.className = 'state-box loading';
     msg.textContent = 'Cargando datos…';
     try {
-      const r = await api.get('/api/readings', { device_id: S.deviceId, last_minutes: range, limit: 5000 });
+      const id = S.deviceId;
+      const r = await api.get('/api/readings', { device_id: id, last_minutes: range, scope: 'live', limit: 5000 });
       if (my !== seq) return;
-      series = r.items;
+      series = mergeLive(id, range, r.items, series);
       latest = series.at(-1) ?? latest;
       co2Chart.setData(series.map(point), thr());
       envChart.setData(series.map(envPoint));
@@ -171,7 +229,7 @@ export function mount(root) {
 
   const offs = [
     store.on('reading', (r) => {
-      if (r.device_id !== S.deviceId) return;
+      if (r.device_id !== S.deviceId || latest?.ts >= r.ts) return;
       const first = !latest;
       latest = r;
       if (first && !series.length) { renderDevice(); return loadSeries(); }
@@ -184,6 +242,8 @@ export function mount(root) {
       renderLatest();
     }),
     store.on('device_status', () => { renderDevice(); renderBanner(); }),
+    store.on('state', renderLatest),
+    store.on('resync', () => { renderDevice(); loadSeries(); }),
     store.on('settings', () => { co2Chart.setThreshold(thr()); renderLatest(); }),
     store.on('theme', () => { co2Chart.applyTheme(); envChart.applyTheme(); }),
   ];
@@ -192,7 +252,27 @@ export function mount(root) {
   renderLatest();
   renderSide();
   loadSeries();
-  if (isSim) api.get('/api/simulator/status').then((s) => { sim = s; renderSide(); }).catch(() => {});
+  let active = true;
+  if (isSim) api.get('/api/simulator/status').then((s) => { if (active) { sim = s; renderSide(); } }).catch(() => {});
+  const refreshSim = isSim && setInterval(async () => {
+    try {
+      const current = await api.get('/api/simulator/status');
+      if (!active) return;
+      const changed = current.scenario !== sim?.scenario || current.paused !== sim?.paused;
+      sim = current;
+      if (changed && !$('#environment-form')?.contains(document.activeElement)) renderSide();
+      else renderSimEvent();
+    } catch { /* the connection pill exposes connectivity */ }
+  }, 5000);
+  const refreshFreshness = setInterval(renderLatest, 2000);
 
-  return () => { offs.forEach((f) => f()); co2Chart.destroy(); envChart.destroy(); };
+  return () => {
+    active = false;
+    seq++;
+    clearInterval(refreshSim);
+    clearInterval(refreshFreshness);
+    offs.forEach((f) => f());
+    co2Chart.destroy();
+    envChart.destroy();
+  };
 }
