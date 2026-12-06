@@ -1,0 +1,10 @@
+flowchart LR
+  A[ESP32 y sensores de referencia — sin validación física] --> M[Broker MQTT autorizado]
+  H[Fuente HTTP autenticada] --> P[Pipeline Node.js]
+  S[Simulador operativo] --> P
+  M --> P
+  P --> D[(SQLite)]
+  P --> W[WebSocket]
+  D --> R[REST]
+  W --> U[Dashboard]
+  R --> U

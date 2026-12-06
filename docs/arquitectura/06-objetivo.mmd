@@ -1,0 +1,8 @@
+flowchart LR
+  A[Ventana y calidad — disponible] --> B[Contrato de predicción]
+  B -.-> C[Modelo entrenado — futuro]
+  B --> D[Persistencia y tendencia convencionales]
+  C -.->|no disponible o vencido| D
+  D --> E[Concentraciones a 5, 10, 15 y 20 minutos]
+  E --> F[Decisión en cualquier horizonte]
+  A --> G[Aviso reactivo independiente del pronóstico]

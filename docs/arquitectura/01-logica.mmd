@@ -1,0 +1,10 @@
+flowchart LR
+  subgraph L["Capa local — referencia, pendiente física"]
+    A[Adquisición y validación] --> B[Aviso reactivo y actuación]
+  end
+  subgraph R["Capa remota — implementada en Aire CO₂"]
+    C[Recepción y calidad] --> D[Analítica y decisión]
+    D --> E[Eventos, evidencia operativa y panel]
+  end
+  A -->|telemetría, no imprescindible para B| C
+  X[Evaluación científica transversal] -.-> D

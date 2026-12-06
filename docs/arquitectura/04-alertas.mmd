@@ -1,0 +1,9 @@
+flowchart TD
+  A[Última observación elegible] --> B{Alcanza el umbral}
+  B -->|Sí| C[Aviso reactivo]
+  B -->|No| D{Ventana válida y cruce estimado dentro del horizonte}
+  D -->|Sí| E[Alerta preventiva]
+  D -->|No| F[Sin alerta preventiva]
+  C --> G[Evento y actuación]
+  E --> G
+  F --> H[Cerrar evento cuando corresponda]

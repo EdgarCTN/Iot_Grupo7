@@ -1,0 +1,7 @@
+flowchart TD
+  A[Adaptador] --> B[Identidad, esquema, rango, fecha]
+  B -->|inválida o duplicada| X[Rechazo]
+  B -->|válida tardía o vencida| Y[Archivo histórico]
+  B -->|válida vigente| C[Actualizar ventana y evaluar]
+  C --> D[Transacción SQLite]
+  D --> E[Publicar después de confirmar]
