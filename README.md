@@ -214,7 +214,7 @@ El reloj del backend se inyecta (`config.now`) para publicar mediciones espaciad
 
 ## Disponibilidad del código
 
-El código fuente, las pruebas y la evidencia de evaluación están disponibles en: **[URL DEL REPOSITORIO]**.
+El código fuente, las pruebas y la evidencia de evaluación están disponibles en: **https://github.com/EdgarCTN/Iot_Grupo7.git**.
 
 Para reproducir: clonar el repositorio, ejecutar `npm ci` y `npm test` (consulta [Pruebas](#pruebas)); el resumen de las fases y su evidencia está en [PROGRESS.md](PROGRESS.md).
 
