@@ -18,7 +18,12 @@ El panel distingue histórico, proyección lineal, Ridge y referencia de 1.000 p
 | Pruebas offline dirigidas | **20 aprobadas**, 0 fallidas, 0 omitidas en la corrida final. Incluyen artefacto alterado/ausente, expiración, ventanas inválidas, respaldo, discrepancia sin actuación, trayecto SQLite → handler REST/emisor WS sin sockets, reproducción y series del gráfico. |
 | Simulador sin servidor | Acumulación, cambio de pendiente, estabilización y ventilación repentina: cada pasada con 24 lecturas, 22 pronósticos lineales y 21 Ridge. Con interrupción: 20 lecturas, 16 lineales y 14 Ridge; dos reinicios de ventana, incluido el inicio de escenario. |
 | Reproducción de extractos reales | 48/48 filas aceptadas por fuente. Bangladesh: 46 lineales y 45 Ridge. Castellón: 40 lineales y 36 Ridge. Prueba de reloj verifica que todavía no se entrega la fila siguiente durante un hueco. |
-| Servidor, WS de red y navegador | **Pendientes.** No se inició el producto ni `npm test` completo: el entorno no ofrece el [aislamiento con loopback](FASE_1_1_CIERRE.md#5-verificación-funcional-registro-real). Se confirmó que WSL no tiene distribución instalada y que no hay ejecutor de Windows Sandbox disponible. Los dobles de gráfico/WS no son una prueba visual ni de red. |
+| Suite completa `npm test` | **58 pruebas aprobadas, 0 fallidas, 0 omitidas** (49 de nivel superior más subpruebas), corrida del 2026-12-09 tras `npm ci` limpio (Node 22.23.5, npm 10.9.9). Incluye la prueba MQTT de extremo a extremo (4 de las 58). Línea base previa a los cambios de esta revisión: 54 aprobadas. |
+| Pruebas Python | `python -m unittest discover -s ml/tests`: **23 aprobadas**, 0 fallidas (Python 3.12.3, numpy 2.5.4, pandas 3.0.6, scikit-learn 1.9.1; no son las versiones fijadas en `ml/requirements*.txt`). |
+| Servidor y API | Arranque con simulador (`PORT=3100`, `DB_PATH` temporal, `SIM_INTERVAL_SECONDS=1`): `GET /api/health` respondió `ok: true`, `data_source: simulator`, `ridge.ready: true` con SHA-256 `8d00d85b…`. Tras activar `acelerada` en lazo cerrado, `GET /api/readings/latest` siguió entregando decimales (p. ej. `co2_ppm: 832.954577145673`): el formato es solo de visualización. |
+| WebSocket y MQTT de red | La suite abre sockets reales en loopback: `test/api.test.js` conecta a `/ws` y recibe `settings`; `test/mqtt-e2e.test.js` levanta un broker `aedes` en el mismo proceso, arranca el backend con `DATA_SOURCE=mqtt` y publica en `iot/grupo07/aire/<device>/telemetria` con `ts` espaciados 5 min: lecturas válidas aceptadas, 9000 ppm descartado y visible en `/api/discards`, estados según la regla, y Ridge abstenido con espaciado irregular o cadencia distinta de 300 s. Con `mosquitto_pub` no se probó: no hay Mosquitto en el entorno; se usó un adaptador con la librería `mqtt` para ejecutar los comandos del README contra el backend. |
+| Navegador | **Verificado en Chromium 158 headless con Playwright 1.63**, a 1366 y 375 px, tema predeterminado, vistas Dashboard, Historial, Alertas, Indicadores y Configuración: sin errores de consola; sin desborde horizontal de página ni de tarjetas; CO₂ mostrado como `1104` / `1253` con el escenario `acelerada`; tarjeta ETA "Superado · 1000 ppm alcanzado" con CO₂ ≥ umbral. Capturas y métricas (antes y después) en [`qa/`](qa/). **No** se probó Microsoft Edge, Firefox ni Safari. |
+| Pendiente de verificación | Navegadores distintos de Chromium; tema oscuro; teclado y contraste; los demás escenarios de la guía (`constante`, `cambio_pendiente`, `estabilizacion`, `ventilacion_repentina`, `interrupcion`) y pausa/pérdida de conexión en navegador; reproducción de extractos con servidor; todas las pruebas físicas. |
 
 Casos trazables en [`test/fixtures/phase6-parity.json`](../../test/fixtures/phase6-parity.json) (`21efef433ea35d2e04e5591f5c69a414a6a69dea34df541c08d843229c594a15`), atribuidos a los depósitos CC BY 4.0 del [cierre de Fase 4](FASE_4_CIERRE.md). Se verifica la salida del modelo congelado, sin revaluar su desempeño. Desde la raíz:
 
@@ -30,9 +35,9 @@ $oracle = Join-Path $env:TEMP ('ridge-oracle-' + [guid]::NewGuid() + '.json')
 Get-FileHash $oracle, test/fixtures/phase6-parity.json
 ```
 
-## Demostración y verificación pendiente
+## Demostración y verificación
 
-En un ejecutor autorizado con loopback, dependencias disponibles y almacenamiento temporal, correr `npm test` y luego iniciar el producto. Ejemplo PowerShell para que la demostración no toque la base operativa:
+`npm test`, el arranque del servidor y la revisión visual a 1366 y 375 px ya se ejecutaron (tabla anterior). Lo que sigue sirve para repetirlo o para completar lo pendiente; con loopback, dependencias disponibles y almacenamiento temporal, correr `npm test` y luego iniciar el producto. Ejemplo PowerShell para que la demostración no toque la base operativa:
 
 ```powershell
 $env:APP_MODE = 'local'
@@ -43,7 +48,7 @@ $env:DB_PATH = ':memory:'
 npm start
 ```
 
-Abrir `http://127.0.0.1:3000`. En otra consola, consultar `Invoke-RestMethod http://127.0.0.1:3000/api/health` y `Invoke-RestMethod http://127.0.0.1:3000/api/readings/latest`. En el navegador, confirmar los mensajes `reading` de `/ws`, las etiquetas/ETA de ambas curvas y los estados desconectado/vencido. Verificar teclado, contraste y ancho de 375 px en ambos temas. En el simulador elegir `constante`, `cambio_pendiente`, `estabilizacion` y `ventilacion_repentina`; después `constante` con `interrupcion`. Tras reanudarse el flujo, la tendencia estará lista con tres lecturas continuas y Ridge con cuatro. Probar pausa y pérdida de conexión: el panel debe retirar las proyecciones al vencer.
+Abrir `http://127.0.0.1:3000`. En otra consola, consultar `Invoke-RestMethod http://127.0.0.1:3000/api/health` y `Invoke-RestMethod http://127.0.0.1:3000/api/readings/latest`. En el navegador, confirmar los mensajes `reading` de `/ws`, las etiquetas/ETA de ambas curvas y los estados desconectado/vencido. Verificar teclado, contraste y ancho de 375 px en ambos temas (el ancho de 375 px en el tema predeterminado ya se revisó con `python docs/audit/qa/qa_visual.py`). En el simulador elegir `constante`, `cambio_pendiente`, `estabilizacion` y `ventilacion_repentina`; después `constante` con `interrupcion`. Tras reanudarse el flujo, la tendencia estará lista con tres lecturas continuas y Ridge con cuatro. Probar pausa y pérdida de conexión: el panel debe retirar las proyecciones al vencer.
 
 Para reproducción, partir de los `phase4-a` locales o regenerarlos según el cierre de Fase 4. El exportador escribe **una sola serie**, conserva la marca observada y su referencia causal, nunca rellena valores, y omite filas incompatibles con el filtro operativo. La base de reproducción es siempre en memoria. Ningún dataset se sirve como archivo estático.
 
@@ -61,4 +66,4 @@ npm start
 
 El adaptador entrega una fila cada `SIM_INTERVAL_SECONDS` por paso de 5 min y conserva los huecos. Al terminar cesan las emisiones; el panel no reutiliza sus pronósticos. MQTT/HTTP representan telemetría no verificada, no datos físicos propios. La cadencia real con jitter puede dejar Ridge indisponible aunque la tendencia siga operativa.
 
-**Preparación para Fase 7:** el flujo en paralelo, la paridad, el respaldo y los DTO están listos para validación de producto. Antes de cualquier activación operativa quedan la verificación de red/navegador y las pruebas físicas de cadencia, calibración, latencia y operación. No se inició la Fase 7.
+**Preparación para Fase 7:** el flujo en paralelo, la paridad, el respaldo y los DTO están listos para validación de producto. Antes de cualquier activación operativa quedan la verificación en otros navegadores, el tema oscuro y la accesibilidad, y las pruebas físicas de cadencia, calibración, latencia y operación. No se inició la Fase 7.

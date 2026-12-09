@@ -1,0 +1,129 @@
+{
+ "api_latest_co2_ppm": 1044.878558676594,
+ "views": [
+  {
+   "vw": 1366,
+   "docScrollWidth": 1366,
+   "cards": 6,
+   "cardsOverflowing": 0,
+   "co2Card": "1104",
+   "etaCard": "Superado",
+   "etaSub": "1000 ppm alcanzado",
+   "banner": "Aviso reactivo: se alcanzó el umbral configurado (1104 ppm).",
+   "view": "dashboard",
+   "width": 1366
+  },
+  {
+   "vw": 1366,
+   "docScrollWidth": 1366,
+   "cards": 0,
+   "cardsOverflowing": 0,
+   "co2Card": null,
+   "etaCard": null,
+   "etaSub": null,
+   "banner": null,
+   "view": "historial",
+   "width": 1366
+  },
+  {
+   "vw": 1366,
+   "docScrollWidth": 1366,
+   "cards": 0,
+   "cardsOverflowing": 0,
+   "co2Card": null,
+   "etaCard": null,
+   "etaSub": null,
+   "banner": null,
+   "view": "alertas",
+   "width": 1366
+  },
+  {
+   "vw": 1366,
+   "docScrollWidth": 1366,
+   "cards": 6,
+   "cardsOverflowing": 0,
+   "co2Card": null,
+   "etaCard": null,
+   "etaSub": null,
+   "banner": null,
+   "view": "kpis",
+   "width": 1366
+  },
+  {
+   "vw": 1366,
+   "docScrollWidth": 1366,
+   "cards": 0,
+   "cardsOverflowing": 0,
+   "co2Card": null,
+   "etaCard": null,
+   "etaSub": null,
+   "banner": null,
+   "view": "config",
+   "width": 1366
+  },
+  {
+   "vw": 375,
+   "docScrollWidth": 375,
+   "cards": 6,
+   "cardsOverflowing": 0,
+   "co2Card": "1253",
+   "etaCard": "Superado",
+   "etaSub": "1000 ppm alcanzado",
+   "banner": "Aviso reactivo: se alcanzó el umbral configurado (1253 ppm).",
+   "view": "dashboard",
+   "width": 375
+  },
+  {
+   "vw": 375,
+   "docScrollWidth": 375,
+   "cards": 0,
+   "cardsOverflowing": 0,
+   "co2Card": null,
+   "etaCard": null,
+   "etaSub": null,
+   "banner": null,
+   "view": "historial",
+   "width": 375
+  },
+  {
+   "vw": 375,
+   "docScrollWidth": 375,
+   "cards": 0,
+   "cardsOverflowing": 0,
+   "co2Card": null,
+   "etaCard": null,
+   "etaSub": null,
+   "banner": null,
+   "view": "alertas",
+   "width": 375
+  },
+  {
+   "vw": 375,
+   "docScrollWidth": 375,
+   "cards": 6,
+   "cardsOverflowing": 0,
+   "co2Card": null,
+   "etaCard": null,
+   "etaSub": null,
+   "banner": null,
+   "view": "kpis",
+   "width": 375
+  },
+  {
+   "vw": 375,
+   "docScrollWidth": 375,
+   "cards": 0,
+   "cardsOverflowing": 0,
+   "co2Card": null,
+   "etaCard": null,
+   "etaSub": null,
+   "banner": null,
+   "view": "config",
+   "width": 375
+  }
+ ],
+ "console_errors": {
+  "1366": [],
+  "375": []
+ }
+}

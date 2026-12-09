@@ -75,8 +75,9 @@ input:focus-visible, select:focus-visible, button:focus-visible, a:focus-visible
 .cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(170px, 1fr)); gap: .75rem; }
 .card { background: var(--panel); border: 1px solid var(--border); border-radius: var(--radius); padding: .85rem 1rem; box-shadow: var(--shadow); border-left: 4px solid var(--border); }
 .card.ok { border-left-color: var(--ok); } .card.warn { border-left-color: var(--warn); } .card.bad { border-left-color: var(--bad); }
+.card { min-width: 0; }
 .card-label { color: var(--muted); font-size: .8rem; font-weight: 500; }
-.card-value { font-size: 1.9rem; font-weight: 650; line-height: 1.2; font-variant-numeric: tabular-nums; }
+.card-value { font-size: 1.9rem; font-weight: 650; line-height: 1.2; font-variant-numeric: tabular-nums; overflow-wrap: anywhere; }
 .card-value small { font-size: .85rem; font-weight: 500; color: var(--muted); margin-left: .25rem; }
 .card.ok .card-value.tint { color: var(--ok); } .card.warn .card-value.tint { color: var(--warn); } .card.bad .card-value.tint { color: var(--bad); }
 .card-sub { color: var(--muted); font-size: .8rem; min-height: 1.2em; }

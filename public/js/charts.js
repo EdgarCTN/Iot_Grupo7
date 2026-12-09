@@ -1,5 +1,5 @@
 /* global Chart */
-import { fmtDate } from './store.js';
+import { fmtDate, num } from './store.js';
 
 const css = (n) => getComputedStyle(document.documentElement).getPropertyValue(n).trim();
 const statusColor = (s) => css(s === 'Alerta temprana' ? '--bad' : s === 'En ascenso' ? '--warn' : '--ok');
@@ -11,14 +11,17 @@ function tick(v, span) {
     : d.toLocaleTimeString('es-PE', { hour: '2-digit', minute: '2-digit', hour12: false });
 }
 
-function baseOptions() {
+function baseOptions(tooltipValue) {
   const muted = css('--muted');
   return {
     responsive: true, maintainAspectRatio: false, animation: false, parsing: false, normalized: true,
     interaction: { mode: 'nearest', axis: 'x', intersect: false },
     plugins: {
       legend: { labels: { color: muted, usePointStyle: true, boxWidth: 8 } },
-      tooltip: { callbacks: { title: (items) => fmtDate(items[0].parsed.x, true) } },
+      tooltip: { callbacks: {
+        title: (items) => fmtDate(items[0].parsed.x, true),
+        label: (item) => `${item.dataset.label}: ${tooltipValue(item)}`,
+      } },
     },
     scales: {
       x: {
@@ -47,7 +50,7 @@ function retheme(chart, colors) {
 const trim = (arr, minX) => { while (arr.length && arr[0].x < minX) arr.shift(); };
 
 export function makeCo2Chart(canvas) {
-  const opts = baseOptions();
+  const opts = baseOptions((item) => `${num(item.parsed.y, 0)} ppm`);
   opts.normalized = false;
   opts.scales.y = yScale('ppm', { suggestedMin: 400 });
   const co2 = [];
@@ -98,7 +101,7 @@ export function makeCo2Chart(canvas) {
 }
 
 export function makeEnvChart(canvas) {
-  const opts = baseOptions();
+  const opts = baseOptions((item) => num(item.parsed.y, item.datasetIndex === 0 ? 1 : 0));
   opts.scales.y = yScale('°C', { position: 'left' });
   opts.scales.y1 = yScale('% HR', { position: 'right', grid: { drawOnChartArea: false } });
   const chart = new Chart(canvas, {

@@ -20,7 +20,7 @@ export function mount(root) {
     try {
       const r = await api.get('/api/alerts', { device_id: $('#dev').value || undefined, limit: 200 });
       if (my !== seq) return;
-      $('#tbl tbody').innerHTML = r.items.map((a) => `<tr><td>${fmtDate(a.start_ts)}</td><td>${a.open ? '<span class="badge bad">En curso</span>' : fmtDate(a.end_ts)}</td><td>${fmtDur(a.duration_min)}</td><td>${a.co2_start}</td><td><strong>${a.co2_max}</strong>${a.co2_max >= a.threshold_ppm ? ` <span class="badge bad">≥ ${a.threshold_ppm}</span>` : ''}</td><td>${a.eta_initial_min === null ? '—' : `${num(a.eta_initial_min)} min`}</td><td>${esc(a.device_id)}</td></tr>`).join('');
+      $('#tbl tbody').innerHTML = r.items.map((a) => `<tr><td>${fmtDate(a.start_ts)}</td><td>${a.open ? '<span class="badge bad">En curso</span>' : fmtDate(a.end_ts)}</td><td>${fmtDur(a.duration_min)}</td><td>${num(a.co2_start, 0)}</td><td><strong>${num(a.co2_max, 0)}</strong>${a.co2_max >= a.threshold_ppm ? ` <span class="badge bad">≥ ${a.threshold_ppm}</span>` : ''}</td><td>${a.eta_initial_min === null ? '—' : `${num(a.eta_initial_min, 1)} min`}</td><td>${esc(a.device_id)}</td></tr>`).join('');
       $('#msg').className = r.items.length ? 'hidden' : 'state-box';
       $('#msg').textContent = 'Todavía no se registraron alertas.';
       $('#tbl').classList.toggle('hidden', !r.items.length);

@@ -13,7 +13,7 @@ const MEMBERS = ['Espinoza Llacma Karim Andre', 'Victoria Escudero Raul Antonio'
 
 const box = (x, w, t, s, hl) => `<rect class="${hl ? 'hl' : ''}" x="${x}" y="30" width="${w}" height="64" rx="10"/><text x="${x + w / 2}" y="58">${t}</text><text class="s" x="${x + w / 2}" y="77">${s}</text>`;
 const arrow = (x1, x2) => `<path d="M${x1} 62H${x2 - 4}"/>`;
-const DIAGRAM = `<svg viewBox="0 0 880 124" role="img" aria-label="Arquitectura: ESP32, Wi-Fi, MQTT o HTTP, Backend, Dashboard"><defs><marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="var(--muted)" stroke="none"/></marker></defs>${box(10, 140, 'ESP32', 'MH-Z19B · DHT22 · MQ-135')}${arrow(150, 190)}${box(190, 100, 'Wi-Fi', 'red local')}${arrow(290, 330)}${box(330, 140, 'MQTT / HTTP', 'JSON de telemetría')}${arrow(470, 510)}${box(510, 170, 'Backend (Node.js)', 'filtro · tendencia · SQLite', true)}${arrow(680, 720)}${box(720, 150, 'Dashboard', 'WebSocket · Chart.js')}</svg>`;
+const DIAGRAM = `<svg viewBox="0 0 880 124" role="img" aria-label="Arquitectura: simulador o reproducción de datos reales, pipeline, SQLite, REST y WebSocket, dashboard"><defs><marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="var(--muted)" stroke="none"/></marker></defs>${box(10, 140, 'Fuente de datos', 'simulador · reproducción')}${arrow(150, 190)}${box(190, 140, 'Pipeline', 'filtro · tendencia · Ridge', true)}${arrow(330, 370)}${box(370, 140, 'SQLite', 'persistencia local')}${arrow(510, 550)}${box(550, 140, 'REST / WebSocket', 'API en tiempo real')}${arrow(690, 730)}${box(730, 140, 'Dashboard', 'Chart.js')}</svg>`;
 
 export function mount(root) {
   const S = store.state;
@@ -29,7 +29,7 @@ export function mount(root) {
     <form id="f"><div class="form-grid">${FIELDS.map(([k, l, h, min, max, step]) => `<label class="field">${l}<input type="number" name="${k}" min="${min}" max="${max}" step="${step}" value="${cur[k]}" required><small>${h}</small></label>`).join('')}</div>
     <p class="actions" style="margin:1rem 0 0"><button class="btn primary" type="submit">Guardar cambios</button><button class="btn" type="button" id="reset">Valores por defecto</button><span id="err" class="hint" style="margin:0"></span></p></form></section>
 
-  <section class="panel"><h3>Datos de conexión para el ESP32</h3>
+  <section class="panel"><h3>Datos de conexión para un ESP32 (integración futura)</h3>
     <p class="hint" style="margin-top:-.4rem">Modo actual del backend: <strong>${esc(c.data_source)}</strong>. Se cambia con <code>DATA_SOURCE</code> en <code>.env</code>.</p>
     <dl class="kv">
       <dt>Broker MQTT</dt><dd><code>${esc(c.mqtt.broker)}</code></dd>
@@ -41,7 +41,7 @@ export function mount(root) {
       <dt>JSON de ejemplo</dt><dd><div class="copy"><pre id="ex">${esc(example)}</pre>${copy('ex')}</div></dd>
     </dl></section>
 
-  <section class="panel"><h3>Arquitectura</h3><div class="diagram">${DIAGRAM}</div></section>
+  <section class="panel"><h3>Arquitectura</h3><div class="diagram">${DIAGRAM}</div><p class="hint">El nodo ESP32 es una integración futura por MQTT o HTTP: el sketch de referencia no se ha compilado ni validado en hardware.</p></section>
 
   <section class="panel"><h3>Acerca de</h3>
     <p><strong>Monitoreo y alerta temprana de la calidad del aire (CO₂) en ambientes cerrados</strong><br>

@@ -56,12 +56,12 @@ export function mount(root) {
     <h3 id="prediction-title">Pronóstico de CO₂</h3>
     <p id="prediction-status" role="status"></p>
     <p class="hint" id="prediction-comparison" aria-live="polite"></p>
-    <table class="forecast-table">
+    <div class="table-wrap"><table class="forecast-table">
       <caption>Concentración futura (ppm). Ridge es experimental y no controla actuadores.</caption>
       <thead><tr><th scope="col">Horizonte</th><th scope="col">Tendencia lineal</th><th scope="col">Ridge</th></tr></thead>
       <tbody>${HORIZONS.map((h) => `<tr><th scope="row">${h} min</th><td id="linear-${h}">—</td><td id="ridge-${h}">—</td></tr>`).join('')}
         <tr><th scope="row">ETA estimada</th><td id="linear-eta">—</td><td id="ridge-eta">—</td></tr></tbody>
-    </table>
+    </table></div>
     <details class="model-evidence">
       <summary>Evidencia científica de la Fase 5</summary>
       <p>Ridge Regression · 15 min de historial · 5, 10, 15 y 20 min de pronóstico. Evaluación retrospectiva de terceros a 20 min:</p>
@@ -138,7 +138,7 @@ export function mount(root) {
       b.className = 'banner bad';
       const reactive = r.decision ? r.decision === 'reactive' : r.co2_ppm >= thr();
       b.textContent = reactive
-        ? `Aviso reactivo: se alcanzó el umbral configurado (${r.co2_ppm} ppm).`
+        ? `Aviso reactivo: se alcanzó el umbral configurado (${num(r.co2_ppm, 0)} ppm).`
         : `Alerta preventiva: tiempo estimado al umbral ~${Math.round(r.eta_min)} min.`;
     } else if (r?.temporal_quality === 'gap' || r?.temporal_quality === 'irregular') {
       b.className = 'banner idle';
@@ -159,12 +159,14 @@ export function mount(root) {
       $('#meta').textContent = 'Esperando datos del dispositivo…';
     } else {
       const t = r.trend_ppm_min;
-      set('co2', r.co2_ppm, `Umbral: ${thr()} ppm`);
+      set('co2', num(r.co2_ppm, 0), `Umbral: ${thr()} ppm`);
       set('temp', num(r.temp_c));
       set('hum', num(r.hum_pct, 0));
-      set('mq', r.mq135 ?? '—', 'Valor crudo ADC');
+      set('mq', num(r.mq135, 0), 'Valor crudo ADC');
       set('trend', `${t > 0 ? '+' : ''}${num(t, 2)}`, t > 0.5 ? '↑ subiendo' : t < -0.5 ? '↓ bajando' : '→ estable');
-      set('eta', r.eta_min === null ? '—' : r.eta_min === 0 ? 'Superado' : `${Math.round(r.eta_min)} min`, r.eta_min === null ? 'Sin tendencia al alza' : `hasta ${thr()} ppm`);
+      const reached = r.co2_ppm >= thr(); // el umbral ya superado tiene prioridad sobre "sin tendencia"
+      set('eta', reached || r.eta_min === 0 ? 'Superado' : r.eta_min === null ? '—' : `${Math.round(r.eta_min)} min`,
+        reached ? `${thr()} ppm alcanzado` : r.eta_min === null ? 'Sin tendencia al alza' : `hasta ${thr()} ppm`);
       const provenance = r.replay ? `Reproducción de terceros: ${r.replay.dataset_id} · ${r.replay.series_id} · observada ${fmtDate(r.replay.observed_at, true)}` : r.simulation
         ? `Simulación ambiental: ${r.simulation.scenario.replaceAll('_', ' ')} · ${r.simulation.mode === 'closed' ? 'lazo cerrado' : 'lazo abierto'}`
         : isSim ? 'Simulación' : `Telemetría vía ${SOURCE_LABEL[r.source] ?? r.source} · origen físico no verificado`;

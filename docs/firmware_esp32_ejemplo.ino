@@ -3,6 +3,19 @@
   Sensores: MH-Z19B (UART2), DHT22, MQ-135 (analogico, opcional)
   Actuadores locales: LED, buzzer, rele (ventilador)
   Librerias: PubSubClient, DHT sensor library (Adafruit), Adafruit Unified Sensor
+
+  ESTADO: SKETCH DE REFERENCIA, NO COMPILADO NI VALIDADO FISICAMENTE.
+  Nunca se compilo ni se monto en hardware; no hay mediciones de sensores, de latencia ni de
+  consumo con este codigo. Es una integracion futura del proyecto Aire CO2, no su flujo principal
+  (que es el simulador / la reproduccion de datos reales).
+
+  MQTT SIN TLS: se conecta con PubSubClient + WiFiClient por el puerto 1883 (sin cifrado), asi que
+  solo puede hablar con un broker de la red local. El backend exige mqtts:// (TLS) y credenciales
+  para cualquier broker remoto, por lo que este sketch no sirve tal cual para uno remoto.
+
+  DIFERENCIAS CON EL NODO DEL ARTICULO: el nodo de referencia descrito en el articulo usa
+  MH-Z19B, DHT22, LED y buzzer. Este sketch incluye ademas un MQ-135 (opcional) y un rele para un
+  ventilador, que NO forman parte de ese nodo.
 */
 #include <WiFi.h>
 #include <PubSubClient.h>

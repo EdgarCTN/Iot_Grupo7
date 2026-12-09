@@ -46,7 +46,7 @@ export function mount(root) {
       const r = await api.get('/api/readings', { ...p, limit: PAGE, offset: page * PAGE, order: 'desc' });
       if (my !== seq) return;
       total = r.total;
-      $('#tbl tbody').innerHTML = r.items.map((x) => `<tr><td>${fmtDate(x.ts, true)}</td><td>${esc(x.device_id)}</td><td><strong>${x.co2_ppm}</strong></td><td>${num(x.temp_c)}</td><td>${num(x.hum_pct, 0)}</td><td>${x.mq135 ?? '—'}</td><td>${num(x.trend_ppm_min, 2)}</td><td>${x.eta_min ?? '—'}</td><td>${badge(x.status)}</td><td>${esc(x.source)}</td></tr>`).join('');
+      $('#tbl tbody').innerHTML = r.items.map((x) => `<tr><td>${fmtDate(x.ts, true)}</td><td>${esc(x.device_id)}</td><td><strong>${num(x.co2_ppm, 0)}</strong></td><td>${num(x.temp_c)}</td><td>${num(x.hum_pct, 0)}</td><td>${num(x.mq135, 0)}</td><td>${num(x.trend_ppm_min, 2)}</td><td>${num(x.eta_min, 1)}</td><td>${badge(x.status)}</td><td>${esc(x.source)}</td></tr>`).join('');
       msg.className = r.items.length ? 'hidden' : 'state-box';
       msg.textContent = 'Sin lecturas para los filtros seleccionados.';
       $('#tbl').classList.toggle('hidden', !r.items.length);
